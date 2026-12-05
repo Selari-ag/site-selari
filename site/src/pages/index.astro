@@ -13,6 +13,7 @@ import Final from '../components/home/Final.astro';
 import { nichos } from '../data/nichos';
 import { zapBase, whatsapp } from '../data/site';
 import codigo from '../scripts/home.js?raw';
+import noite from '../scripts/noite.js?raw';
 
 // Dados invisíveis para o Google e as IAs: quem é a Selari e o que ela vende, com preço.
 // Mudou preço ou plano? Muda aqui também.
@@ -64,6 +65,6 @@ const dadosGoogle = {
   <Duvidas />
   <Final />
   <Fragment slot="depois">
-    <script is:inline set:html={`var nichos = ${JSON.stringify(nichos)}; var zapBase = ${JSON.stringify(zapBase)};\n${codigo}`}></script>
+    <script is:inline set:html={`var nichos = ${JSON.stringify(nichos)}; var zapBase = ${JSON.stringify(zapBase)};\n${codigo}\n${noite}`}></script>
   </Fragment>
 </Base>
