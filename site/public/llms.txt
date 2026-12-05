@@ -34,4 +34,6 @@ A Selari é feita para profissionais e pequenos comércios que hoje dependem só
 ## Páginas
 
 - [Página inicial](https://selari.com.br/): planos, preços, como funciona, exemplo de site entregue e dúvidas.
+- [Site para nutricionista](https://selari.com.br/site-para-nutricionista): o que entra no site de uma nutricionista, regras do CFN (sem antes e depois, sem promessa de resultado) e dúvidas comuns.
+- [Política de privacidade](https://selari.com.br/privacidade/): como a Selari trata dados de visitantes e clientes.
 - [Exemplo de site entregue](https://nutricionistacamilakutzner.com/): Camila Kutzner, nutricionista em Joinville.

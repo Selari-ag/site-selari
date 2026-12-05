@@ -1,0 +1,222 @@
+---
+// Página de nicho: site para nutricionista.
+// Fala com a nutricionista (quem compra), não com o paciente. A Selari continua escura; os exemplos mostram o site claro dela.
+// Regras do CFN conferidas em 2026-12-05 (Código de Ética e de Conduta do Nutricionista, 2018, art. 58). O CFN discute um código novo: revisar esta página quando sair.
+import Base from '../layouts/Base.astro';
+import FundoVivo from '../components/home/FundoVivo.astro';
+import Planos from '../components/home/Planos.astro';
+import ComoFunciona from '../components/home/ComoFunciona.astro';
+import Final from '../components/home/Final.astro';
+import { zap } from '../data/site';
+import noite from '../scripts/noite.js?raw';
+
+const msg = 'Oi, sou nutricionista, vi a página da Selari e quero o meu site. Meu Instagram é @';
+
+// O que a paciente procura antes de marcar, e como isso aparece no site.
+// Cards em bento (tamanhos diferentes) com o mesmo encaixe da home: x/y/g = de onde o card vem e quanto vem girado; luz = cor do brilho no canto.
+const ic = {
+  folha: '<path d="M5 19c0-8 6-14 14-14 0 8-6 14-14 14z"/><path d="M5 19l7-7"/>',
+  tela: '<rect x="3" y="4.5" width="18" height="12" rx="2"/><path d="M8.5 20h7M12 16.5V20"/>',
+  cartao: '<rect x="3" y="6" width="18" height="12.5" rx="2.2"/><path d="M3 10.2h18M7 15h3"/>',
+  relogio: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>',
+  selo: '<circle cx="12" cy="9" r="5.2"/><path d="M9.2 13.4 8 21l4-2.2 4 2.2-1.2-7.6"/>',
+  conversa: '<path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.6-4.2A8.5 8.5 0 1 1 20.5 11.5z"/>',
+};
+const amarelo = '255,228,92', lua = '201,209,230';
+const blocos = [
+  { classe: 'bento-largo', topo: 'Especialidade', titulo: 'Sua especialidade em destaque', texto: 'Gestantes, esportiva, emagrecimento, infantil. Quem pesquisa "nutricionista para gestantes" <b>precisa ver que é com você</b>.', ic: ic.folha, pilula: 'Gestantes, esportiva...', x: -340, y: 220, g: -28, luz: amarelo },
+  { classe: 'bento-alto', topo: 'Onde atende', titulo: 'Online ou presencial', texto: 'Online, o site diz que <b>atende em todo o Brasil</b>. Presencial, mostra o endereço e o mapa do consultório.', ic: ic.tela, pilula: 'Brasil ou consultório', x: 360, y: -60, g: 32, luz: lua },
+  { classe: '', topo: 'Convênio', titulo: 'Convênio ou particular', texto: 'Quais convênios aceita e se emite <b>recibo para reembolso</b>.', ic: ic.cartao, pilula: 'Reembolso', x: -220, y: 340, g: 24, luz: lua },
+  { classe: '', topo: 'Consulta', titulo: 'Como é a consulta', texto: 'Duração, retorno, plano alimentar. <b>Menos pergunta repetida</b> no WhatsApp.', ic: ic.relogio, pilula: 'Retorno incluso?', x: 260, y: 300, g: -34, luz: amarelo },
+  { classe: '', topo: 'Confiança', titulo: 'Formação e CRN', texto: 'Especializações e o <b>número do CRN à vista</b> para quem ainda não conhece você.', ic: ic.selo, pilula: 'CRN', x: -300, y: 260, g: 30, luz: amarelo },
+  { classe: '', topo: 'Agendamento', titulo: 'Agendar sem sair do site', texto: 'Botão do WhatsApp com a mensagem pronta em todo o site. No Crescimento, <b>agenda online</b> no próprio site.', ic: ic.conversa, pilula: 'WhatsApp ou agenda', x: 320, y: 280, g: -26, luz: lua },
+];
+
+const duvidas = [
+  {
+    pergunta: 'Posso colocar fotos de antes e depois dos meus pacientes?',
+    resposta: 'Não. O Código de Ética do Nutricionista (CFN, art. 58) proíbe divulgar imagem corporal, sua ou de pacientes, atribuindo resultado ao seu trabalho, mesmo com autorização. O seu site sai sem antes e depois e sem promessa de resultado.',
+  },
+  {
+    pergunta: 'Atendo só online. O site serve para mim?',
+    resposta: 'Serve. O site mostra que você atende online em todo o Brasil, explica como funciona a consulta por vídeo e leva a pessoa direto para o seu WhatsApp.',
+  },
+  {
+    pergunta: 'Já tenho Instagram e Linktree. Preciso de site?',
+    resposta: 'O Instagram é ótimo para quem já segue você. Quem pesquisa "nutricionista" no Google normalmente vê sites e o mapa com perfis de empresa. O site e o perfil no Google colocam você ali, e o site fica com a cara do seu Instagram.',
+  },
+  {
+    pergunta: 'O meu site vai ser escuro como o da Selari?',
+    resposta: 'Não. O seu site sai com as cores do seu consultório e do seu Instagram. O da Camila Kutzner, por exemplo, é claro, em tons de creme, com as cores dela.',
+  },
+  {
+    pergunta: 'Dá para mostrar os convênios que eu atendo?',
+    resposta: 'Dá. O site lista os convênios, se você emite recibo para reembolso e como funciona a consulta particular.',
+  },
+  {
+    pergunta: 'Quanto custa?',
+    resposta: 'No Presença, R$ 400 para criar o site e R$ 129 por mês, com a primeira mensalidade 30 dias depois do site no ar. Prefere pagar uma vez só? A Página custa R$ 597: R$ 297 no Pix para começar e R$ 300 com o site no ar.',
+  },
+];
+
+const dadosFaq = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: duvidas.map((d) => ({ '@type': 'Question', name: d.pergunta, acceptedAnswer: { '@type': 'Answer', text: d.resposta } })),
+};
+const dadosServico = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  name: 'Site para nutricionista',
+  serviceType: 'Criação de site para nutricionista',
+  url: 'https://selari.com.br/site-para-nutricionista',
+  provider: { '@type': 'ProfessionalService', name: 'Selari', url: 'https://selari.com.br/' },
+  areaServed: { '@type': 'Country', name: 'Brasil' },
+  audience: { '@type': 'Audience', audienceType: 'Nutricionistas' },
+};
+---
+<Base
+  titulo="Site para nutricionista: no Google e no WhatsApp | Selari"
+  descricao="Site para nutricionista com a cara do seu Instagram, no Google e com agendamento pelo WhatsApp. Dentro das regras do CFN. Pronto em até 3 dias úteis."
+>
+  <script slot="cabeca" type="application/ld+json" set:html={JSON.stringify(dadosServico)} />
+  <div class="ceu" id="ceu" aria-hidden="true"></div>
+
+  <section class="hero lit nutri-hero" aria-labelledby="h-hero">
+    <FundoVivo />
+    <div class="wrap">
+      <div class="hero-texto">
+        <h1 id="h-hero"><span class="nicho">Sites para <b>nutricionistas</b></span> Seu paciente pesquisou <span class="termo">“nutricionista perto de mim”.</span> Achou <em>outra nutri</em>.</h1>
+        <p class="hero-sub">Seu site com a cara do seu Instagram, no Google e com agendamento pelo WhatsApp. Pronto em até 3 dias úteis.</p>
+        <div class="acoes">
+          <a class="btn btn-principal" data-zap="nutri-hero" href={zap(msg)} target="_blank" rel="noopener">Quero meu site</a>
+          <a class="btn btn-sec" href="#preco">Ver planos</a>
+        </div>
+        <p class="seguranca">R$ 400 de entrada e R$ 129/mês. Prefere pagar uma vez só? R$ 597.</p>
+      </div>
+      <figure class="nutri-vitrine">
+        <a href="https://nutricionistacamilakutzner.com/" target="_blank" rel="noopener"><picture><source type="image/avif" srcset="/exemplos/camila-kutzner-560.avif 560w, /exemplos/camila-kutzner-1120.avif 1120w" sizes="(max-width: 900px) 92vw, 520px" /><img src="/exemplos/camila-kutzner.webp" width="1120" height="700" decoding="async" fetchpriority="high" alt="Site da nutricionista Camila Kutzner, de Joinville, feito pela Selari" /></picture></a>
+        <figcaption><b>Site de cliente, no ar.</b> Camila Kutzner, nutricionista em Joinville. Claro, nas cores dela.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-entra">
+    <div class="wrap">
+      <div class="cabeca">
+        <h2 id="h-entra">O que a paciente quer saber antes de marcar</h2>
+        <p>Cada pergunta respondida no site é uma mensagem a menos no seu WhatsApp e um agendamento a mais.</p>
+      </div>
+      <div class="numero-cartoes nutri-cartoes">
+        <div class="bento nutri-bento" id="bento-nutri">
+          {blocos.map((b) => (
+            <article class={`cartao ${b.classe}`} style={`--x:${b.x}px;--y:${b.y}px;--g:${b.g}deg;--luz:${b.luz}`}>
+              <header class="c-topo"><span>{b.topo}</span></header>
+              <div class="c-corpo"><h3>{b.titulo}</h3><p set:html={b.texto} /></div>
+              <footer class="c-pe"><svg class="c-ic" viewBox="0 0 24 24" aria-hidden="true" set:html={b.ic} /><span class="c-pilula">{b.pilula}</span></footer>
+            </article>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="nutri-cfn-sec" aria-labelledby="h-cfn">
+    <div class="wrap">
+      <div class="nutri-cfn">
+        <div class="cabeca">
+          <h2 id="h-cfn">Dentro das regras do CFN</h2>
+          <p>Site de nutricionista tem regra que site de loja não tem. O seu já sai do jeito que o Código de Ética pede.</p>
+        </div>
+        <ul class="nutri-regras">
+          <li><b>Sem antes e depois.</b> O art. 58 do Código de Ética proíbe divulgar imagem corporal atribuindo resultado ao seu trabalho, mesmo com autorização do paciente.</li>
+          <li><b>Sem promessa de resultado.</b> Nada de "perca 10 kg em 30 dias". O site fala do seu acompanhamento, não de números.</li>
+          <li><b>Sem depoimento de resultado.</b> Os conselhos regionais tratam depoimento de paciente sobre emagrecimento como propaganda. O site mostra quem você é e como atende.</li>
+          <li><b>CRN à vista.</b> Seu nome e o número do CRN aparecem no site, como pede a profissão.</li>
+        </ul>
+        <p class="nutri-nota">O CFN está revisando o Código de Ética. Quando as regras mudarem, a gente ajusta o seu site: no Presença, entra nas alterações do mês.</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-caso">
+    <div class="wrap">
+      <div class="cabeca">
+        <h2 id="h-caso">Um site de nutricionista, no ar</h2>
+        <p>A Selari é escura. O site da Camila é claro, em tons de creme, com a cara do consultório dela. O seu sai com a sua.</p>
+      </div>
+      <div class="exemplos um">
+        <article class="exemplo">
+          <a class="exemplo-foto" href="https://nutricionistacamilakutzner.com/" target="_blank" rel="noopener"><picture><source type="image/avif" srcset="/exemplos/camila-kutzner-560.avif 560w, /exemplos/camila-kutzner-1120.avif 1120w" sizes="(max-width: 760px) 88vw, 760px" /><img src="/exemplos/camila-kutzner.webp" width="1120" height="700" loading="lazy" decoding="async" alt="Site da nutricionista Camila Kutzner, de Joinville" /></picture></a>
+          <div class="exemplo-info"><blockquote class="depo"><p>“Gostei muito do meu site, ficou interativo, com um design moderno e com a minha cara. Gostei do atendimento, foram bem atenciosos e me deram todo o suporte que precisava para tirar as dúvidas. Super recomendo.”</p><cite>Camila Kutzner, nutricionista</cite></blockquote><p><strong>Camila Kutzner, nutricionista em Joinville.</strong> Site de cliente, no ar.</p><a class="btn btn-sec btn-peq" href="https://nutricionistacamilakutzner.com/" target="_blank" rel="noopener">Ver o site</a><a class="btn btn-sec btn-peq" data-zap="nutri-exemplo" href={zap('Oi, sou nutricionista, vi o site da Camila e quero um assim. Meu Instagram é @')} target="_blank" rel="noopener">Quero um assim</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <Planos />
+  <ComoFunciona />
+
+  <section id="duvidas" aria-labelledby="h-faq">
+    <script type="application/ld+json" set:html={JSON.stringify(dadosFaq)} />
+    <div class="wrap">
+      <div class="cabeca">
+        <h2 id="h-faq">Dúvidas de nutricionista</h2>
+      </div>
+      <div class="faq">
+        {duvidas.map((d) => <details><summary>{d.pergunta}</summary><p>{d.resposta}</p></details>)}
+      </div>
+      <div class="cta-meio">
+        <p>Outras dúvidas (fidelidade, domínio, alterações) estão na <a href="/#duvidas">página inicial</a>.</p>
+        <a class="btn btn-sec" data-zap="nutri-duvidas" href={zap('Oi, sou nutricionista e tenho uma dúvida sobre o site: ')} target="_blank" rel="noopener">Pergunta no WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <Final quem="seu paciente" mensagem={msg} origem="nutri-final" />
+  <Fragment slot="depois">
+    <script is:inline set:html={noite}></script>
+  </Fragment>
+</Base>
+
+<script>
+  // Encaixe dos cards preso ao scroll, igual ao da home (scripts/encaixe.ts)
+  import { encaixa } from '../scripts/encaixe';
+  encaixa(document.querySelector('.nutri-cartoes'), document.getElementById('bento-nutri'));
+</script>
+
+<style>
+  /* Título: a busca entre aspas começa linha própria, com as aspas penduradas para fora da margem (a letra fica alinhada) */
+  .nutri-hero h1 .termo { display: block; text-indent: -0.42em; }
+  .nutri-hero h1 { font-size: clamp(44px, 6.4vw, 80px); }
+
+  /* Respiro menor entre as seções desta página (o conteúdo de cada uma é mais curto que o da home) */
+  :global(#noite > section:not(.hero):not(.final)) { padding-block: clamp(48px, 7vw, 88px); }
+
+  .nutri-vitrine { margin: 0; display: grid; gap: 14px; }
+  .nutri-vitrine a { display: block; border-radius: var(--r-g); overflow: hidden; border: 1px solid var(--border); box-shadow: 0 30px 80px -30px rgba(0, 0, 0, .8); }
+  .nutri-vitrine img { display: block; width: 100%; height: auto; aspect-ratio: 8 / 5; object-fit: cover; }
+  .nutri-vitrine figcaption { font-size: 14px; color: var(--apoio); }
+  .nutri-vitrine figcaption b { color: var(--lua); font-weight: 600; }
+
+  /* 6 cards em 4 colunas e 2 linhas (cabe na tela, então trava e encaixa como na home):
+     largo + pequeno + alto em cima; três pequenos embaixo. Em tela média, 2 colunas. */
+  .nutri-bento { grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: 1120px; }
+  .nutri-bento .bento-alto { grid-column: 4; grid-row: 1 / 3; }
+  @media (max-width: 1000px) { .nutri-bento { grid-template-columns: repeat(2, minmax(0, 1fr)); } .nutri-bento .bento-alto { grid-column: auto; grid-row: auto; } }
+  @media (max-width: 560px) { .nutri-bento { grid-template-columns: 1fr; } .nutri-bento .bento-largo { grid-column: auto; } }
+  .nutri-cartoes { margin-top: 0; }
+
+  .nutri-cfn { border: 1px solid var(--border); border-radius: var(--r-g); padding: clamp(28px, 5vw, 56px); background: var(--raised); }
+  .nutri-cfn .cabeca { margin-bottom: 32px; }
+  .nutri-regras { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 32px; }
+  .nutri-regras li { color: var(--apoio); font-size: 16px; line-height: 1.55; padding-left: 18px; border-left: 2px solid var(--vagalume); }
+  .nutri-regras b { display: block; color: var(--lua); font-weight: 600; font-size: 17px; margin-bottom: 4px; }
+  .nutri-nota { margin-top: 28px; font-size: 15px; color: var(--neblina); }
+
+  #duvidas .cta-meio a:not(.btn) { color: var(--vagalume); text-underline-offset: 3px; }
+
+  @media (max-width: 640px) {
+    .nutri-regras { grid-template-columns: minmax(0, 1fr); }
+  }
+</style>

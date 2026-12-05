@@ -33,7 +33,7 @@ const rival = n.rival.split('|').pop()!.trim();
 
 <script is:inline>
 (function () {
-  var j = document.getElementById('jornada'), mapa = document.getElementById('j-mapa'), ceu = document.getElementById('ceu');
+  var j = document.getElementById('jornada'), mapa = document.getElementById('j-mapa');
   if (!j) return;
   var rivais = [].slice.call(j.querySelectorAll('.j-rival')), casa = j.querySelector('.j-casa'), voce = j.querySelector('.j-voce');
   var legs = [].slice.call(j.querySelectorAll('.j-leg')), m = [].slice.call(j.querySelectorAll('.j-marcas i'));
@@ -87,8 +87,6 @@ const rival = n.rival.split('|').pop()!.trim();
     var cn = p < .3 ? 1 : p < .64 ? 2 : 3;
     legs.forEach(function (l) { l.classList.toggle('on', +l.getAttribute('data-c') === cn); });
     set(m[0], '--m', f(p, 0, .3)); set(m[1], '--m', f(p, .3, .64)); set(m[2], '--m', f(p, .64, 1));
-    // céu: a noite clareia até um amanhecer no fim da página
-    if (ceu) { var tot = document.documentElement.scrollHeight - vh; set(document.documentElement, '--ceu', (Math.pow(c(scrollY / tot), 1.6) * .9).toFixed(3)); }
   }
   function pede() { if (!pend) { pend = true; requestAnimationFrame(quadro); } }
   addEventListener('scroll', pede, { passive: true });

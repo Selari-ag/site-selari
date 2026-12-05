@@ -1,14 +1,17 @@
 ---
 import { zap } from '../../data/site';
 import Rua from './Rua.astro';
+// As páginas de nicho trocam "seu cliente" por quem é o cliente delas (ex.: "seu paciente") e a mensagem do WhatsApp.
+interface Props { quem?: string; mensagem?: string; origem?: string }
+const { quem = 'seu cliente', mensagem = 'Oi, vi o site da Selari e quero o meu. Meu Instagram é @', origem = 'final' } = Astro.props;
 ---
 <!-- Final -->
 <section class="final" aria-labelledby="h-final">
   <div class="wrap">
     <div class="s-lugar" id="s-lugar" aria-hidden="true"></div>
-    <h2 id="h-final">Você leu até aqui. <em>Imagina seu cliente lendo o seu.</em></h2>
+    <h2 id="h-final">Você leu até aqui. <em>Imagina {quem} lendo o seu.</em></h2>
     <p>Seu negócio, aceso.</p>
-    <a class="btn btn-principal" data-zap="final" href={zap("Oi, vi o site da Selari e quero o meu. Meu Instagram é @")} target="_blank" rel="noopener">Quero meu site</a>
+    <a class="btn btn-principal" data-zap={origem} href={zap(mensagem)} target="_blank" rel="noopener">Quero meu site</a>
     <p class="seguranca">Pronto em até 3 dias úteis. O site é sempre seu.</p>
   </div>
   <Rua />

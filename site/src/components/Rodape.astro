@@ -1,5 +1,7 @@
 ---
 import { segmentos, whatsappLegivel } from '../data/site';
+// Segmentos que já têm página própria
+const paginas: Record<string, string> = { nutricionistas: '/site-para-nutricionista' };
 ---
 <footer>
   <div class="wrap">
@@ -13,7 +15,7 @@ import { segmentos, whatsappLegivel } from '../data/site';
     <details class="segmentos">
       <summary>Ver todos os segmentos</summary>
       <ul>
-        {segmentos.map((s) => <li>Sites para {s}</li>)}
+        {segmentos.map((s) => paginas[s] ? <li><a href={paginas[s]}>Sites para {s}</a></li> : <li>Sites para {s}</li>)}
       </ul>
     </details>
     <div class="rodape-linha">
