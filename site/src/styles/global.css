@@ -96,7 +96,7 @@ p { margin: 0; }
   :root { --gutter-l: max(30px, env(safe-area-inset-left, 0px)); --gutter-r: max(22px, env(safe-area-inset-right, 0px)); }
 }
 
-section { position: relative; z-index: 2; padding-block: clamp(72px, 10vw, 128px); }
+section { position: relative; z-index: 2; padding-block: clamp(48px, 7vw, 88px); }
 .cabeca { display: grid; gap: 18px; max-width: 760px; margin-bottom: 48px; }
 .cabeca h2 { font-size: clamp(34px, 5vw, 56px); }
 .cabeca p { color: var(--apoio); font-size: 18px; max-width: 62ch; }
@@ -368,7 +368,7 @@ footer .wrap { padding-block: 48px 40px; display: grid; gap: 28px; }
 
 /* Celular: página mais curta (tabela vira cartões, menos espaço entre seções, cartões 2 a 2) */
 @media (max-width: 700px) {
-  section { padding-block: 56px; }
+  section { padding-block: 44px; }
   .hero { padding-block: 40px 56px; }
   .cabeca { margin-bottom: 28px; gap: 14px; }
   .tabela-box { border: 0; overflow: visible; border-radius: 0; }

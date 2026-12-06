@@ -55,7 +55,7 @@ const duvidas = [
   },
   {
     pergunta: 'Quanto custa?',
-    resposta: 'No Presença, R$ 400 para criar o site e R$ 129 por mês, com a primeira mensalidade 30 dias depois do site no ar. Prefere pagar uma vez só? A Página custa R$ 597: R$ 297 no Pix para começar e R$ 300 com o site no ar.',
+    resposta: 'No Presença, R$ 400 para criar o site e R$ 129 por mês, com a primeira mensalidade 30 dias depois do site no ar. Se preferir pagar uma vez só, a Página custa R$ 597: R$ 297 no Pix para começar e R$ 300 com o site no ar.',
   },
 ];
 
@@ -92,7 +92,7 @@ const dadosServico = {
           <a class="btn btn-principal" data-zap="nutri-hero" href={zap(msg)} target="_blank" rel="noopener">Quero meu site</a>
           <a class="btn btn-sec" href="#preco">Ver planos</a>
         </div>
-        <p class="seguranca">R$ 400 de entrada e R$ 129/mês. Prefere pagar uma vez só? R$ 597.</p>
+        <p class="seguranca">R$ 400 de entrada e R$ 129/mês, ou R$ 597 pagos uma vez.</p>
       </div>
       <figure class="nutri-vitrine">
         <a href="https://nutricionistacamilakutzner.com/" target="_blank" rel="noopener"><picture><source type="image/avif" srcset="/exemplos/camila-kutzner-560.avif 560w, /exemplos/camila-kutzner-1120.avif 1120w" sizes="(max-width: 900px) 92vw, 520px" /><img src="/exemplos/camila-kutzner.webp" width="1120" height="700" decoding="async" fetchpriority="high" alt="Site da nutricionista Camila Kutzner, de Joinville, feito pela Selari" /></picture></a>
@@ -190,8 +190,6 @@ const dadosServico = {
   .nutri-hero h1 .termo { display: block; text-indent: -0.42em; }
   .nutri-hero h1 { font-size: clamp(44px, 6.4vw, 80px); }
 
-  /* Respiro menor entre as seções desta página (o conteúdo de cada uma é mais curto que o da home) */
-  :global(#noite > section:not(.hero):not(.final)) { padding-block: clamp(48px, 7vw, 88px); }
 
   .nutri-vitrine { margin: 0; display: grid; gap: 14px; }
   .nutri-vitrine a { display: block; border-radius: var(--r-g); overflow: hidden; border: 1px solid var(--border); box-shadow: 0 30px 80px -30px rgba(0, 0, 0, .8); }
