@@ -8,8 +8,8 @@ const ok = '<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ok"/></svg>'
 <section id="preco" class="planos-sec" aria-labelledby="h-preco">
   <div class="wrap">
     <div class="cabeca">
-      <h2 id="h-preco">Comece pelo site. <span>Fique pelo cuidado.</span></h2>
-      <p>Na Página, você tem um site. No Presença, você tem alguém cuidando dele.</p>
+      <h2 id="h-preco">Pague uma vez <span>ou por mês</span></h2>
+      <p>A Página você paga uma vez e o site é seu. No Presença e no Crescimento, a gente atualiza o site e o seu perfil no Google todo mês.</p>
     </div>
 
     <div class="pl-pista">
@@ -30,12 +30,12 @@ const ok = '<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ok"/></svg>'
         </article>
 
         <article class="pl-card pl-destaque" style="--lado:0;--rf:0deg;--yf:0px;--m:4deg">
-          <header class="pl-topo"><h3>Presença</h3><span class="pl-selo">Recomendado</span></header>
+          <header class="pl-topo"><h3>Presença</h3></header>
           <p class="pl-preco"><small>R$</small><b class="odo" data-valor="129">129</b><span>/mês</span></p>
           <p class="pl-sobre"><b>R$ 400</b> para criar o site. A primeira mensalidade vence 30 dias depois do site no ar.</p>
           <ul class="lista">
             <li set:html={ok + 'Tudo da Página'} />
-            <li set:html={ok + 'Mudou algo? A gente troca (até 2 por mês)'} />
+            <li set:html={ok + 'Até 2 alterações por mês'} />
             <li set:html={ok + 'Seu perfil no Google configurado e atualizado'} />
             <li set:html={ok + 'Backup e site sempre no ar'} />
             <li set:html={ok + 'Relatório de visitas todo mês'} />
@@ -139,7 +139,6 @@ const ok = '<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ok"/></svg>'
   }
   .pl-topo { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
   .pl-topo h3 { font-size: 22px; letter-spacing: -0.02em; }
-  .pl-selo { font-family: var(--mono); font-size: 12px; color: var(--breu); background: var(--vagalume); border-radius: var(--r-pilula); padding: 4px 12px; }
   .pl-preco { font-family: var(--display); font-weight: 700; font-size: 64px; letter-spacing: -0.05em; line-height: 1; display: flex; align-items: baseline; gap: 6px; margin: 0; }
   .pl-preco > small, .pl-preco > span { font-family: var(--sans); font-weight: 400; font-size: 17px; letter-spacing: 0; color: var(--neblina); }
   .pl-sobre { color: var(--apoio); font-size: 15px; margin: 0; }
