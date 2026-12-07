@@ -1,7 +1,7 @@
 ---
 // Lista do blog: posts mais novos primeiro. Enquanto não houver post publicado, a página existe mas o Google não a mostra (noindex).
 import Base from '../../layouts/Base.astro';
-import { posts, dataLonga } from '../../data/blog';
+import { posts, dataLonga, semQuebra } from '../../data/blog';
 
 const lista = await posts();
 const publicados = lista.filter((p) => !p.data.rascunho).length;
@@ -26,7 +26,7 @@ const publicados = lista.filter((p) => !p.data.rascunho).length;
             <li>
               <a class="post" href={`/blog/${p.id}`}>
                 <span class="rotulo">{p.data.rascunho ? 'Rascunho · ' : ''}{dataLonga(p.data.atualizado ?? p.data.publicado)}</span>
-                <h2>{p.data.curto ?? p.data.titulo}</h2>
+                <h2>{semQuebra(p.data.curto ?? p.data.titulo)}</h2>
                 <p>{p.data.descricao}</p>
                 <span class="autor">Por {p.data.autor}</span>
               </a>
