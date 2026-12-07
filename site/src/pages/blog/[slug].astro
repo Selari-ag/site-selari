@@ -1,0 +1,175 @@
+---
+// Página de cada post do blog. O texto vem do arquivo .md em src/content/blog/.
+// No topo: título, data, data da coleta (quando houver) e a resposta curta. No fim: chamada para a Selari e "leia também" do mesmo tema.
+import Base from '../../layouts/Base.astro';
+import { render } from 'astro:content';
+import { posts, dataLonga, dataIso } from '../../data/blog';
+import { zap } from '../../data/site';
+
+export async function getStaticPaths() {
+  const lista = await posts();
+  return lista.map((post) => ({ params: { slug: post.id }, props: { post, lista } }));
+}
+
+const { post, lista } = Astro.props;
+const { Content } = await render(post);
+const d = post.data;
+const endereco = new URL(`/blog/${post.id}`, Astro.site).href;
+const tambem = d.tema ? lista.filter((p) => p.id !== post.id && p.data.tema === d.tema).slice(0, 4) : [];
+
+// Dados para o Google e as IAs: é um artigo, de quem, quando saiu e quando mudou
+const selari = { '@type': 'Organization', name: 'Selari', url: 'https://selari.com.br/', logo: 'https://selari.com.br/favicon.svg' };
+const dadosGoogle = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BlogPosting',
+    headline: d.titulo,
+    description: d.descricao,
+    datePublished: dataIso(d.publicado),
+    dateModified: dataIso(d.atualizado ?? d.publicado),
+    author: d.autor === 'Selari' ? selari : { '@type': 'Person', name: d.autor },
+    publisher: selari,
+    mainEntityOfPage: endereco,
+    image: 'https://selari.com.br/og.jpg',
+    inLanguage: 'pt-BR',
+  },
+  ...(d.perguntas?.length ? [{
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: d.perguntas.map((q) => ({ '@type': 'Question', name: q.pergunta, acceptedAnswer: { '@type': 'Answer', text: q.resposta } })),
+  }] : []),
+  ...(d.dados ? [{
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    name: d.curto ?? d.titulo,
+    description: d.descricao,
+    creator: selari,
+    license: 'https://creativecommons.org/licenses/by/4.0/',
+    datePublished: dataIso(d.coleta ?? d.publicado),
+    distribution: { '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: new URL(d.dados, Astro.site).href },
+  }] : []),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Selari', item: 'https://selari.com.br/' },
+      { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://selari.com.br/blog' },
+      { '@type': 'ListItem', position: 3, name: d.curto ?? d.titulo, item: endereco },
+    ],
+  },
+];
+---
+<Base titulo={`${d.titulo} | Selari`} descricao={d.descricao} tipo="article" indexar={!d.rascunho}>
+  <script slot="cabeca" type="application/ld+json" set:html={JSON.stringify(dadosGoogle)} />
+  <article class="artigo">
+    <div class="wrap">
+      <nav class="trilha" aria-label="Você está em">
+        <a href="/blog">Blog</a> <span aria-hidden="true">/</span> <span>{d.curto ?? d.titulo}</span>
+      </nav>
+
+      <header class="art-topo">
+        {d.rascunho && <p class="aviso-rascunho">Rascunho: só aparece no computador, não vai para o site no ar.</p>}
+        <h1>{d.titulo}</h1>
+        <p class="meta">
+          Por {d.autor} · <time datetime={dataIso(d.publicado)}>{dataLonga(d.publicado)}</time>
+          {d.atualizado && <> · atualizado em <time datetime={dataIso(d.atualizado)}>{dataLonga(d.atualizado)}</time></>}
+          {d.coleta && <> · dados coletados em <time datetime={dataIso(d.coleta)}>{dataLonga(d.coleta)}</time></>}
+        </p>
+        <div class="resposta">
+          <span class="rotulo">Resposta curta</span>
+          <p>{d.resposta}</p>
+        </div>
+      </header>
+
+      <div class="texto">
+        <Content />
+      </div>
+
+      {d.perguntas?.length && (
+        <section class="perguntas" aria-labelledby="h-perguntas">
+          <h2 id="h-perguntas">Perguntas frequentes</h2>
+          {d.perguntas.map((q) => (
+            <details>
+              <summary>{q.pergunta}</summary>
+              <p>{q.resposta}</p>
+            </details>
+          ))}
+        </section>
+      )}
+
+      {(d.coleta || d.dados) && (
+        <p class="fonte-dados">
+          {d.coleta && <>Dados coletados em {dataLonga(d.coleta)}. Revisamos os preços a cada 3 meses.</>}
+          {d.dados && <> <a href={d.dados} download>Baixar os dados (CSV)</a>, livres para usar citando a Selari.</>}
+        </p>
+      )}
+
+      <aside class="chamada" aria-label="Site com a Selari">
+        <h2>Quer um site sem dor de cabeça?</h2>
+        <p>A Selari faz o seu site de uma página com perfil no Google e botão de WhatsApp, pronto em até 3 dias úteis. R$ 597 pagos uma vez, ou R$ 400 de entrada e R$ 129 por mês com a gente atualizando.</p>
+        <a class="btn btn-principal" data-zap={`blog-${post.id}`} href={zap('Oi, li o blog da Selari e quero o meu site. Meu Instagram é @')} target="_blank" rel="noopener">Quero meu site</a>
+      </aside>
+
+      {tambem.length > 0 && (
+        <nav class="tambem" aria-labelledby="h-tambem">
+          <h2 id="h-tambem">Leia também</h2>
+          <ul>
+            {tambem.map((p) => <li><a href={`/blog/${p.id}`}>{p.data.curto ?? p.data.titulo}</a></li>)}
+          </ul>
+        </nav>
+      )}
+    </div>
+  </article>
+</Base>
+
+<style>
+  .artigo { padding: clamp(40px, 7vw, 88px) 0 clamp(56px, 8vw, 96px); }
+  .artigo .wrap { max-width: 760px; }
+  .trilha { font-family: var(--mono); font-size: 13px; color: var(--neblina); margin-bottom: 24px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .trilha a { color: var(--asa); text-underline-offset: 3px; }
+  .art-topo { display: grid; gap: 16px; margin-bottom: 36px; }
+  .art-topo h1 { font-size: clamp(36px, 5.6vw, 60px); line-height: 1.05; }
+  .meta { font-size: 14px; color: var(--neblina); }
+  .aviso-rascunho { font-family: var(--mono); font-size: 13px; color: var(--breu); background: var(--vagalume); border-radius: var(--r-p); padding: 8px 12px; justify-self: start; }
+  .resposta { display: grid; gap: 8px; padding: 22px 24px; border: 1px solid rgba(255, 228, 92, .35); border-left: 3px solid var(--vagalume); border-radius: var(--r-m); background: var(--raised); }
+  .resposta p { font-size: 18px; line-height: 1.6; color: var(--lua); }
+
+  /* Texto do post (vem do .md, por isso :global) */
+  .texto :global(h2) { font-size: clamp(26px, 3.6vw, 34px); margin: 48px 0 14px; }
+  .texto :global(h3) { font-size: clamp(20px, 2.6vw, 24px); margin: 32px 0 10px; }
+  .texto :global(p), .texto :global(li) { color: var(--asa); font-size: 18px; line-height: 1.7; }
+  .texto :global(p + p), .texto :global(p + ul), .texto :global(p + ol), .texto :global(ul + p), .texto :global(ol + p) { margin-top: 14px; }
+  .texto :global(ul), .texto :global(ol) { padding-left: 1.3em; display: grid; gap: 8px; margin: 0; }
+  .texto :global(li::marker) { color: var(--vagalume); }
+  .texto :global(strong) { color: var(--lua); }
+  .texto :global(a) { color: var(--vagalume); text-underline-offset: 3px; }
+  .texto :global(blockquote) { margin: 24px 0; padding: 4px 0 4px 20px; border-left: 3px solid var(--border); }
+  .texto :global(blockquote p) { color: var(--apoio); font-style: italic; }
+  .texto :global(hr) { border: 0; border-top: 1px solid var(--border); margin: 40px 0; }
+  .texto :global(code) { font-family: var(--mono); font-size: .88em; background: var(--raised); padding: 2px 6px; border-radius: 6px; }
+  /* Tabelas de preço: rolam de lado no celular em vez de apertar */
+  .texto :global(table) { display: block; overflow-x: auto; width: 100%; margin: 24px 0; border-collapse: collapse; font-size: 15px; border: 1px solid var(--border); border-radius: var(--r-m); }
+  .texto :global(th), .texto :global(td) { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--border); white-space: nowrap; }
+  .texto :global(th) { font-family: var(--mono); font-size: 12px; font-weight: 500; letter-spacing: .04em; text-transform: uppercase; color: var(--neblina); background: var(--raised); }
+  .texto :global(td) { color: var(--asa); }
+  .texto :global(tr:last-child td) { border-bottom: 0; }
+
+  .perguntas { margin-top: 48px; display: grid; gap: 10px; }
+  .perguntas h2 { font-size: clamp(26px, 3.6vw, 34px); margin-bottom: 6px; }
+  .perguntas details { border: 1px solid var(--border); border-radius: var(--r-m); background: var(--raised); padding: 0 20px; }
+  .perguntas summary { cursor: pointer; padding: 16px 0; font-weight: 600; color: var(--lua); list-style-position: outside; }
+  .perguntas details p { color: var(--asa); padding-bottom: 18px; line-height: 1.65; }
+  .fonte-dados { margin-top: 32px; font-size: 15px; color: var(--neblina); }
+  .fonte-dados a { color: var(--vagalume); text-underline-offset: 3px; }
+  .chamada { margin-top: 56px; display: grid; gap: 14px; justify-items: start; padding: clamp(24px, 4vw, 36px); border: 1px solid var(--border); border-radius: var(--r-g); background: var(--noite); }
+  .chamada h2 { font-size: clamp(24px, 3.2vw, 30px); }
+  .chamada p { color: var(--apoio); }
+  .tambem { margin-top: 48px; display: grid; gap: 14px; }
+  .tambem h2 { font-size: 24px; }
+  .tambem ul { margin: 0; padding-left: 1.2em; display: grid; gap: 8px; }
+  .tambem li::marker { color: var(--vagalume); }
+  .tambem a { color: var(--asa); text-underline-offset: 3px; }
+  .tambem a:hover { color: var(--vagalume); }
+  /* o vagalume que voa depende do código da home */
+  :global(.voo) { display: none !important; }
+</style>

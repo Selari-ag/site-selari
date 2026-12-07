@@ -1,0 +1,56 @@
+---
+// Lista do blog: posts mais novos primeiro. Enquanto não houver post publicado, a página existe mas o Google não a mostra (noindex).
+import Base from '../../layouts/Base.astro';
+import { posts, dataLonga } from '../../data/blog';
+
+const lista = await posts();
+const publicados = lista.filter((p) => !p.data.rascunho).length;
+---
+<Base
+  titulo="Blog da Selari: preço de site, Google e WhatsApp para pequenos negócios"
+  descricao="Quanto custa um site, como aparecer no Google e como receber clientes pelo WhatsApp: guias e pesquisas da Selari para pequenos negócios, com dados e fontes."
+  indexar={publicados > 0}
+>
+  <section class="blog">
+    <div class="wrap">
+      <header class="blog-topo">
+        <h1>Blog da Selari</h1>
+        <p>Quanto custa ter um site, como aparecer no Google e como transformar visita em conversa no WhatsApp. Com preços coletados nas fontes e a data de cada coleta.</p>
+      </header>
+
+      {lista.length === 0 ? (
+        <p class="vazio">Os primeiros artigos estão sendo escritos.</p>
+      ) : (
+        <ul class="posts">
+          {lista.map((p) => (
+            <li>
+              <a class="post" href={`/blog/${p.id}`}>
+                <span class="rotulo">{p.data.rascunho ? 'Rascunho · ' : ''}{dataLonga(p.data.atualizado ?? p.data.publicado)}</span>
+                <h2>{p.data.curto ?? p.data.titulo}</h2>
+                <p>{p.data.descricao}</p>
+                <span class="autor">Por {p.data.autor}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  </section>
+</Base>
+
+<style>
+  .blog { padding: clamp(48px, 9vw, 110px) 0 clamp(56px, 8vw, 96px); }
+  .blog-topo { display: grid; gap: 16px; max-width: 760px; margin-bottom: clamp(32px, 5vw, 56px); }
+  .blog-topo h1 { font-size: clamp(42px, 7vw, 80px); }
+  .blog-topo p { color: var(--apoio); font-size: 18px; line-height: 1.6; }
+  .vazio { color: var(--neblina); }
+  .posts { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 16px; }
+  .post { height: 100%; display: grid; grid-template-rows: auto auto 1fr auto; gap: 12px; padding: 26px; border: 1px solid var(--border); border-radius: var(--r-m); background: var(--raised); text-decoration: none; transition: border-color .25s, transform .25s; }
+  .post:hover { border-color: rgba(255, 228, 92, .45); transform: translateY(-2px); }
+  .post h2 { font-size: clamp(22px, 2.4vw, 26px); line-height: 1.12; }
+  .post p { color: var(--apoio); font-size: 15px; line-height: 1.55; }
+  .autor { font-size: 14px; color: var(--neblina); }
+  /* o vagalume que voa depende do código da home */
+  :global(.voo) { display: none !important; }
+  @media (prefers-reduced-motion: reduce) { .post { transition: none; } .post:hover { transform: none; } }
+</style>

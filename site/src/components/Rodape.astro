@@ -1,5 +1,8 @@
 ---
 import { segmentos, whatsappLegivel } from '../data/site';
+import { posts } from '../data/blog';
+// O link do blog só aparece quando houver pelo menos um post publicado
+const temBlog = (await posts()).length > 0;
 // Segmentos que já têm página própria
 const paginas: Record<string, string> = { nutricionistas: '/site-para-nutricionista' };
 ---
@@ -19,7 +22,7 @@ const paginas: Record<string, string> = { nutricionistas: '/site-para-nutricioni
       </ul>
     </details>
     <div class="rodape-linha">
-      <p>Selari · <a href="/privacidade">Política de Privacidade</a></p>
+      <p>Selari ·{temBlog && <> <a href="/blog">Blog</a> ·</>} <a href="/privacidade">Política de Privacidade</a></p>
     </div>
   </div>
 </footer>
