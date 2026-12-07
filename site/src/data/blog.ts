@@ -10,3 +10,6 @@ export const dataLonga = (d: Date) =>
   d.toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 
 export const dataIso = (d: Date) => d.toISOString().slice(0, 10);
+
+// "R$" nunca fica numa linha e o número na outra
+export const semQuebra = (t: string) => t.replace(/R\$ /g, 'R$ ');

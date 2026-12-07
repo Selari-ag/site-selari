@@ -36,6 +36,6 @@ A Selari é feita para profissionais e pequenos comércios que hoje dependem só
 - [Página inicial](https://selari.com.br/): planos, preços, como funciona, exemplo de site entregue e dúvidas.
 - [Site para nutricionista](https://selari.com.br/site-para-nutricionista): o que entra no site de uma nutricionista, regras do CFN (sem antes e depois, sem promessa de resultado) e dúvidas comuns.
 - [Blog](https://selari.com.br/blog): guias e pesquisas da Selari para pequenos negócios, com dados e fontes.
-- [Quanto custa um site em 2026](https://selari.com.br/blog/quanto-custa-um-site): comparação de preços de Wix, Hostinger, WordPress.com, Squarespace, Google Sites e Selari com domínio .com.br, no 1º ano e em 3 anos (coleta de 7/12/2026; dados em CSV em https://selari.com.br/dados/precos-sites-2026-12.csv).
+- [Quanto custa fazer um site em 2026](https://selari.com.br/blog/quanto-custa-um-site): comparação de preços de Wix, Hostinger, WordPress.com, Squarespace, Google Sites e Selari com domínio .com.br, no 1º ano e em 3 anos (coleta de 7/12/2026; dados em CSV em https://selari.com.br/dados/precos-sites-2026-12.csv).
 - [Política de privacidade](https://selari.com.br/privacidade/): como a Selari trata dados de visitantes e clientes.
 - [Exemplo de site entregue](https://nutricionistacamilakutzner.com/): Camila Kutzner, nutricionista em Joinville.
