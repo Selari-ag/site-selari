@@ -12,8 +12,10 @@ interface Props {
   titulo: string;
   descricao: string;
   abertura?: boolean; // vinheta do vagalume (só a home usa)
+  tipo?: 'website' | 'article'; // artigo do blog usa 'article'
+  indexar?: boolean; // false = o Google não mostra esta página (ex.: blog ainda vazio)
 }
-const { titulo, descricao, abertura = false } = Astro.props;
+const { titulo, descricao, abertura = false, tipo = 'website', indexar = true } = Astro.props;
 // Endereço oficial desta página (evita o Google contar a mesma página duas vezes)
 const endereco = new URL(Astro.url.pathname, Astro.site).href;
 ---
@@ -25,8 +27,9 @@ const endereco = new URL(Astro.url.pathname, Astro.site).href;
     <title>{titulo}</title>
     <meta name="description" content={descricao} />
     <link rel="canonical" href={endereco} />
+    {!indexar && <meta name="robots" content="noindex" />}
     <!-- Prévia do link no WhatsApp e nas redes -->
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={tipo} />
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:site_name" content="Selari" />
     <meta property="og:title" content={titulo} />

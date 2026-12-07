@@ -6,8 +6,8 @@ A Selari é feita para profissionais e pequenos comércios que hoje dependem só
 
 ## Planos e preços (em reais)
 
-- Página: R$ 597, pago uma vez (R$ 297 para começar e R$ 300 com o site no ar). Site de uma página feito para celular, com serviços, fotos, mapa e botão de WhatsApp. Domínio do 1º ano incluso; hospedagem inclusa enquanto o site estiver com a Selari. Alterações depois da entrega: R$ 80 cada. Sem mensalidade.
-- Presença (o recomendado): R$ 400 para criar o site e R$ 129 por mês. A primeira mensalidade vence 30 dias depois do site no ar. Inclui tudo da Página, até 2 alterações por mês, perfil no Google configurado e atualizado, backup, site sempre no ar e relatório de visitas todo mês. Fidelidade de 6 meses.
+- Página: R$ 597, pago uma vez (R$ 297 para começar e R$ 300 com o site no ar). Site de uma página feito para celular, com serviços, fotos, mapa e botão de WhatsApp. Domínio do 1º ano incluso; hospedagem inclusa enquanto o site estiver com a Selari. 1 alteração grátis depois que o site vai ao ar, sem prazo; as próximas, R$ 80 cada (alteração é trocar preço, horário, texto ou foto). Sem mensalidade.
+- Presença: R$ 400 para criar o site e R$ 129 por mês. A primeira mensalidade vence 30 dias depois do site no ar. Inclui tudo da Página, até 2 alterações por mês, perfil no Google configurado e atualizado, backup, site sempre no ar e relatório de visitas todo mês. Fidelidade de 6 meses.
 - Crescimento: R$ 600 para criar o site e R$ 249 por mês. Inclui tudo do Presença, até 4 alterações por mês, agendamento online no site e pedido de avaliação no Google depois do atendimento. Fidelidade de 6 meses.
 - Sob medida: loja virtual (Nuvemshop ou Shopify), painel interno, integração entre ferramentas ou site com várias páginas. Escopo fechado por escrito antes de começar; projetos grandes são entregues em fases. Preço sob consulta.
 
@@ -35,5 +35,7 @@ A Selari é feita para profissionais e pequenos comércios que hoje dependem só
 
 - [Página inicial](https://selari.com.br/): planos, preços, como funciona, exemplo de site entregue e dúvidas.
 - [Site para nutricionista](https://selari.com.br/site-para-nutricionista): o que entra no site de uma nutricionista, regras do CFN (sem antes e depois, sem promessa de resultado) e dúvidas comuns.
+- [Blog](https://selari.com.br/blog): guias e pesquisas da Selari para pequenos negócios, com dados e fontes.
+- [Quanto custa um site em 2026](https://selari.com.br/blog/quanto-custa-um-site): comparação de preços de Wix, Hostinger, WordPress.com, Squarespace, Google Sites e Selari com domínio .com.br, no 1º ano e em 3 anos (coleta de 7/12/2026; dados em CSV em https://selari.com.br/dados/precos-sites-2026-12.csv).
 - [Política de privacidade](https://selari.com.br/privacidade/): como a Selari trata dados de visitantes e clientes.
 - [Exemplo de site entregue](https://nutricionistacamilakutzner.com/): Camila Kutzner, nutricionista em Joinville.
