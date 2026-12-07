@@ -149,7 +149,9 @@ const dadosGoogle = [
   .texto :global(code) { font-family: var(--mono); font-size: .88em; background: var(--raised); padding: 2px 6px; border-radius: 6px; }
   /* Tabelas de preço: rolam de lado no celular em vez de apertar */
   .texto :global(table) { display: block; overflow-x: auto; width: 100%; margin: 24px 0; border-collapse: collapse; font-size: 15px; border: 1px solid var(--border); border-radius: var(--r-m); }
-  .texto :global(th), .texto :global(td) { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--border); white-space: nowrap; }
+  .texto :global(th), .texto :global(td) { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
+  .texto :global(th) { white-space: nowrap; }
+  .texto :global(td) { min-width: 7.5em; }
   .texto :global(th) { font-family: var(--mono); font-size: 12px; font-weight: 500; letter-spacing: .04em; text-transform: uppercase; color: var(--neblina); background: var(--raised); }
   .texto :global(td) { color: var(--asa); }
   .texto :global(tr:last-child td) { border-bottom: 0; }

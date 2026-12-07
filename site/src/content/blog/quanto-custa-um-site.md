@@ -100,7 +100,7 @@ O preço da plataforma é só uma parte do custo. A outra é o tempo de quem mon
 
 ## Onde a Selari entra nessa comparação
 
-A Selari faz sites de uma página para pequenos negócios, com perfil no Google e botão de WhatsApp, prontos em até 3 dias úteis. Fomos nós que fizemos esta pesquisa.
+A Selari faz sites de uma página para pequenos negócios, com botão de WhatsApp, prontos em até 3 dias úteis. Fomos nós que fizemos esta pesquisa.
 
 Em 3 anos, com a mesma conta da tabela, o plano Página da Selari custa R$ 677:
 
@@ -113,9 +113,33 @@ Em 3 anos, com a mesma conta da tabela, o plano Página da Selari custa R$ 677:
 | Google Sites + Workspace | R$ 1.494,24 | Você |
 | Squarespace | R$ 1.524,00 | Você |
 
-São R$ 17 a mais que o Wix e menos da metade do Squarespace, com o site feito por nós: textos, montagem, domínio, perfil no Google e botão de WhatsApp. Só no 1º ano montar sozinho sai mais barato: de R$ 40 a R$ 520, contra R$ 597 da Selari, que já inclui o domínio do 1º ano e a hospedagem.
+São R$ 17 a mais que o Wix e menos da metade do Squarespace. Só no 1º ano montar sozinho sai mais barato: de R$ 40 a R$ 520, contra R$ 597 da Selari, que já inclui o domínio do 1º ano e a hospedagem.
 
-Uma diferença a favor dos construtores: neles, você mesmo muda o site quando quiser, sem pagar. No plano Página, a primeira alteração depois que o site vai ao ar é grátis, sem prazo, e as próximas custam R$ 80 cada. Se você quer alguém atualizando o site e o perfil no Google todo mês, existem os planos mensais: Presença (R$ 400 de entrada e R$ 129 por mês, até 2 alterações por mês) e Crescimento (R$ 600 de entrada e R$ 249 por mês, até 4).
+### O que os R$ 17 a mais pagam
+
+Num construtor, o preço é da ferramenta e o trabalho é seu. No plano Página, o preço já inclui o trabalho:
+
+| Tarefa | No construtor | No plano Página da Selari |
+|---|---|---|
+| Escolher e adaptar o modelo | Você | A Selari, com a cara do seu Instagram |
+| Escrever os textos: serviços, preços, endereço e horário | Você | A Selari, a partir do que você manda |
+| Separar e cortar as fotos | Você | A Selari |
+| Registrar e apontar o domínio .com.br | Você | A Selari, com o 1º ano incluso |
+| Botão de WhatsApp e mapa | Você | A Selari |
+| Preparar o site para o Google | Você, nas configurações da ferramenta | A Selari |
+| Testar no celular | Você | A Selari |
+| Quando fica pronto | Quando você terminar | Em até 3 dias úteis |
+
+Preparar o site para o Google é a parte que mais fica para trás quando o dono monta sozinho. No site da Selari, isso quer dizer:
+
+- **título e descrição** escritos para a busca que o seu cliente faz, como "nutricionista em Joinville";
+- **os dados do negócio marcados** para o Google e as IAs entenderem o que é, onde fica e em que cidade atende;
+- **site leve, que abre rápido no celular**, onde acontece a maior parte das buscas por negócio local;
+- **imagem de compartilhamento** pronta, para o link aparecer bonito quando alguém manda o site no WhatsApp.
+
+Ninguém pode garantir o primeiro lugar no Google, e a gente também não promete. O que dá para garantir é que o site sai pronto para ser encontrado, sem você precisar aprender nada disso.
+
+Uma diferença a favor dos construtores: neles, você mesmo muda o site quando quiser, sem pagar. No plano Página, a primeira alteração depois que o site vai ao ar é grátis, sem prazo, e as próximas custam R$ 80 cada. O perfil da empresa no Google, aquele que aparece no Maps, não entra no plano Página. Se você quer alguém cuidando dele e atualizando o site todo mês, existem os planos mensais: Presença (R$ 400 de entrada e R$ 129 por mês, até 2 alterações por mês) e Crescimento (R$ 600 de entrada e R$ 249 por mês, até 4).
 
 - **Tem mensalidade?** No plano Página, não: R$ 597 pagos uma vez, com o domínio do 1º ano incluso. Do 2º ano em diante, a renovação do domínio (R$ 40 por ano) fica com você. Os planos Presença (R$ 129 por mês) e Crescimento (R$ 249 por mês) têm.
 - **O site é meu?** Sim, mesmo se você cancelar um plano mensal.
