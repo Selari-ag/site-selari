@@ -40,7 +40,7 @@ perguntas:
 | Hostinger | Premium | R$ 519,52 ³ ⁴ | R$ 599,52 | [hostinger.com](https://www.hostinger.com/br/criador-de-sites) |
 | **Selari, site pronto** ⁵ | **Página** | **R$ 597** | **R$ 677** | [selari.com.br](/#preco) |
 
-Todos os valores já somam o endereço .com.br, R$ 40 por ano no [Registro.br](https://registro.br/). Quer o detalhe de uma delas? Veja quanto custa [o Wix](/blog/quanto-custa-o-wix), [a Hostinger](/blog/quanto-custa-a-hostinger) e [o WordPress.com](/blog/quanto-custa-o-wordpress-com).
+Todos os valores já somam o endereço .com.br, R$ 40 por ano no [Registro.br](https://registro.br/). Quer o detalhe de uma delas? Veja quanto custa [o Wix](/blog/quanto-custa-o-wix), [a Hostinger](/blog/quanto-custa-a-hostinger), [o WordPress.com](/blog/quanto-custa-o-wordpress-com) e [o Squarespace](/blog/quanto-custa-o-squarespace).
 
 1. O Google Sites não cobra nada. Você paga só o endereço .com.br.
 2. O site não mostra quanto custa renovar. Repetimos o preço de hoje.
@@ -102,7 +102,7 @@ Em 3 anos, isso dá R$ 677. Veja como fica do lado das outras opções:
 | Google Sites + Workspace | R$ 1.494,24 | Você |
 | Squarespace | R$ 1.524 | Você |
 
-São R$ 17 a mais que o Wix e menos da metade do Squarespace. Só no 1º ano montar sozinho sai mais barato.
+São R$ 17 a mais que o Wix e menos da metade do [Squarespace](/blog/quanto-custa-o-squarespace). Só no 1º ano montar sozinho sai mais barato.
 
 ### O que os R$ 17 a mais pagam
 
