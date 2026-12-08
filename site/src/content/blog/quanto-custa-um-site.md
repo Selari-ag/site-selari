@@ -5,7 +5,7 @@
 titulo: "Quanto custa fazer um site em 2026: de R$ 40 a R$ 520 no 1º ano"
 curto: "Quanto custa fazer um site em 2026"
 descricao: "Quanto custa fazer um site simples com endereço .com.br no Wix, Hostinger, WordPress.com, Squarespace e Google Sites. Valores conferidos em 7/12/2026."
-resposta: "Fazer um site simples com endereço .com.br custa de R$ 40 a R$ 520 no primeiro ano, se você mesmo montar no Wix, Hostinger, WordPress.com, Squarespace ou Google Sites. Em 3 anos, fica entre R$ 120 e R$ 1.524. Os valores foram conferidos nos sites oficiais em 7/12/2026."
+resposta: "Fazer um site simples com endereço .com.br custa de R$ 40 a R$ 520 no primeiro ano, se você mesmo montar no Wix, Hostinger, WordPress.com, Squarespace ou Google Sites. Em 3 anos, fica entre R$ 120 e R$ 1.524. Os valores foram conferidos nos sites oficiais em 7/12/2026. Um site pronto da Selari sai R$ 597 pagos uma vez: R$ 677 em 3 anos, e você não monta nada."
 publicado: 2026-12-07
 coleta: 2026-12-07
 tema: preco
@@ -24,7 +24,7 @@ perguntas:
     resposta: "Se você mesmo montar, de R$ 40 a R$ 520 no 1º ano. Se quiser o site pronto, feito por alguém, a Selari cobra R$ 597 uma vez pelo site de uma página, com o endereço .com.br do 1º ano e a hospedagem inclusos."
 ---
 
-*Pesquisa feita pela Selari, que também vende sites. Nosso preço aparece separado e não entra na faixa do título.*
+*Pesquisa feita pela Selari, que também vende sites. Nosso preço aparece na última linha da tabela e não entra na faixa do título. Quer o site pronto? Veja [quanto custa um site feito por alguém](#quanto-custa-um-site-pronto-feito-por-alguém).*
 
 ## Quanto custa fazer um site?
 
@@ -38,13 +38,15 @@ perguntas:
 | Google Sites + Workspace | Business Starter | R$ 432,64 ³ | R$ 1.494,24 | [Google Workspace](https://workspace.google.com/intl/pt-BR/pricing) |
 | Squarespace | Básico | R$ 508 | R$ 1.524 ² | [squarespace.com](https://pt.squarespace.com/precos) |
 | Hostinger | Premium | R$ 519,52 ³ ⁴ | R$ 599,52 | [hostinger.com](https://www.hostinger.com/br/criador-de-sites) |
+| **Selari, site pronto** ⁵ | **Página** | **R$ 597** | **R$ 677** | [selari.com.br](/#preco) |
 
-Todos os valores já somam o endereço .com.br, R$ 40 por ano no [Registro.br](https://registro.br/).
+Todos os valores já somam o endereço .com.br, R$ 40 por ano no [Registro.br](https://registro.br/). Quer o detalhe de uma delas? Veja [quanto custa o Wix](/blog/quanto-custa-o-wix).
 
 1. O Google Sites não cobra nada. Você paga só o endereço .com.br.
 2. O site não mostra quanto custa renovar. Repetimos o preço de hoje.
 3. Preço de promoção. Depois sobe (veja abaixo).
 4. A Hostinger só vende esse preço em 4 anos pagos de uma vez: R$ 479,52.
+5. Feito pela Selari, sem você montar nada. Pago uma vez, com o 1º ano do endereço incluso. Não entra na faixa do título.
 
 ## Dá para fazer um site de graça?
 
@@ -153,6 +155,10 @@ Na Selari, o site é seu, mesmo se você cancelar um plano mensal.
 7. colocar o botão de WhatsApp e o mapa;
 8. criar ou arrumar o perfil da empresa no Google;
 9. testar tudo no celular.
+
+A tarefa 6 é a que mais trava quem nunca fez. Ligar o endereço não é só digitar o nome: você registra o .com.br no Registro.br, entra nas configurações da plataforma, volta ao Registro.br para trocar as configurações do endereço pelos dados que a plataforma mostra e espera o endereço começar a abrir o site. O passo a passo no Wix está em [quanto custa o Wix](/blog/quanto-custa-o-wix).
+
+Na Selari, as 9 tarefas já estão no preço de R$ 597.
 
 ## Como fizemos essa pesquisa
 
