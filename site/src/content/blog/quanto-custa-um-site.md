@@ -40,7 +40,7 @@ perguntas:
 | Hostinger | Premium | R$ 519,52 ³ ⁴ | R$ 599,52 | [hostinger.com](https://www.hostinger.com/br/criador-de-sites) |
 | **Selari, site pronto** ⁵ | **Página** | **R$ 597** | **R$ 677** | [selari.com.br](/#preco) |
 
-Todos os valores já somam o endereço .com.br, R$ 40 por ano no [Registro.br](https://registro.br/). Quer o detalhe de uma delas? Veja quanto custa [o Wix](/blog/quanto-custa-o-wix), [a Hostinger](/blog/quanto-custa-a-hostinger), [o WordPress.com](/blog/quanto-custa-o-wordpress-com) e [o Squarespace](/blog/quanto-custa-o-squarespace).
+Todos os valores já somam o endereço .com.br, R$ 40 por ano no [Registro.br](https://registro.br/). Quer o detalhe de uma delas? Veja quanto custa [o Wix](/blog/quanto-custa-o-wix), [a Hostinger](/blog/quanto-custa-a-hostinger), [o WordPress.com](/blog/quanto-custa-o-wordpress-com), [o Squarespace](/blog/quanto-custa-o-squarespace) e [o Google Sites](/blog/quanto-custa-o-google-sites).
 
 1. O Google Sites não cobra nada. Você paga só o endereço .com.br.
 2. O site não mostra quanto custa renovar. Repetimos o preço de hoje.
@@ -50,7 +50,7 @@ Todos os valores já somam o endereço .com.br, R$ 40 por ano no [Registro.br](h
 
 ## Dá para fazer um site de graça?
 
-**Dá, com o Google Sites.** O Google não cobra pela ferramenta. Para o site ter o seu nome, como `seunegocio.com.br`, você paga só o endereço: R$ 40 por ano.
+**Dá, com o Google Sites.** O Google não cobra pela ferramenta ([veja a conta completa](/blog/quanto-custa-o-google-sites)). Para o site ter o seu nome, como `seunegocio.com.br`, você paga só o endereço: R$ 40 por ano.
 
 A diferença é que no Google Sites você monta tudo sozinho e tem menos opções de visual que nas plataformas pagas.
 
