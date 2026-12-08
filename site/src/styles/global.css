@@ -366,6 +366,11 @@ footer .wrap { padding-block: 48px 40px; display: grid; gap: 28px; }
 .segmentos ul { list-style: none; padding: 16px 0 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px 20px; }
 .segmentos li { font-size: 14px; color: var(--apoio); }
 .segmentos li a { color: var(--asa); text-underline-offset: 3px; }
+/* Ícones do Instagram e do WhatsApp no rodapé: desenho cheio, em branco, sem caixa em volta */
+.redes { display: flex; gap: 4px; margin-right: -8px; }
+.rede { width: 40px; height: 40px; display: grid; place-items: center; color: var(--lua); transition: color .25s; }
+.rede:hover { color: var(--vagalume); }
+.rede svg { width: 24px; height: 24px; fill: currentColor; }
 .selo { font-family: var(--mono); font-size: 12px; color: var(--neblina); letter-spacing: .06em; }
 
 /* Celular: página mais curta (tabela vira cartões, menos espaço entre seções, cartões 2 a 2) */
