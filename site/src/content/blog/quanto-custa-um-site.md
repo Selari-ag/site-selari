@@ -40,7 +40,7 @@ perguntas:
 | Hostinger | Premium | R$ 519,52 ³ ⁴ | R$ 599,52 | [hostinger.com](https://www.hostinger.com/br/criador-de-sites) |
 | **Selari, site pronto** ⁵ | **Página** | **R$ 597** | **R$ 677** | [selari.com.br](/#preco) |
 
-Todos os valores já somam o endereço .com.br, R$ 40 por ano no [Registro.br](https://registro.br/). Quer o detalhe de uma delas? Veja quanto custa [o Wix](/blog/quanto-custa-o-wix), [a Hostinger](/blog/quanto-custa-a-hostinger), [o WordPress.com](/blog/quanto-custa-o-wordpress-com), [o Squarespace](/blog/quanto-custa-o-squarespace) e [o Google Sites](/blog/quanto-custa-o-google-sites).
+Todos os valores já somam o endereço .com.br, R$ 40 por ano no [Registro.br](https://registro.br/) ([veja quanto custa o .com.br](/blog/quanto-custa-um-dominio-com-br)). Quer o detalhe de uma delas? Veja quanto custa [o Wix](/blog/quanto-custa-o-wix), [a Hostinger](/blog/quanto-custa-a-hostinger), [o WordPress.com](/blog/quanto-custa-o-wordpress-com), [o Squarespace](/blog/quanto-custa-o-squarespace) e [o Google Sites](/blog/quanto-custa-o-google-sites).
 
 1. O Google Sites não cobra nada. Você paga só o endereço .com.br.
 2. O site não mostra quanto custa renovar. Repetimos o preço de hoje.
@@ -56,7 +56,7 @@ A diferença é que no Google Sites você monta tudo sozinho e tem menos opçõe
 
 ## Quanto custa o endereço .com.br do site?
 
-**R$ 40 por ano, no Registro.br.** É o mesmo valor para renovar todo ano. Pode registrar quem tem CPF ou CNPJ.
+**R$ 40 por ano, no Registro.br.** É o mesmo valor para renovar todo ano. Pode registrar quem tem CPF ou CNPJ ([veja o guia do .com.br](/blog/quanto-custa-um-dominio-com-br)).
 
 O endereço (também chamado de domínio) é o nome do site, como `seunegocio.com.br`. Algumas plataformas dão o domínio grátis no 1º ano, mas nenhuma diz na página de preço que vale para .com.br.
 
