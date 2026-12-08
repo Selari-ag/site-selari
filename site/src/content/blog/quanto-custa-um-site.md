@@ -40,7 +40,7 @@ perguntas:
 | Hostinger | Premium | R$ 519,52 ³ ⁴ | R$ 599,52 | [hostinger.com](https://www.hostinger.com/br/criador-de-sites) |
 | **Selari, site pronto** ⁵ | **Página** | **R$ 597** | **R$ 677** | [selari.com.br](/#preco) |
 
-Todos os valores já somam o endereço .com.br, R$ 40 por ano no [Registro.br](https://registro.br/). Quer o detalhe de uma delas? Veja [quanto custa o Wix](/blog/quanto-custa-o-wix) e [quanto custa a Hostinger](/blog/quanto-custa-a-hostinger).
+Todos os valores já somam o endereço .com.br, R$ 40 por ano no [Registro.br](https://registro.br/). Quer o detalhe de uma delas? Veja quanto custa [o Wix](/blog/quanto-custa-o-wix), [a Hostinger](/blog/quanto-custa-a-hostinger) e [o WordPress.com](/blog/quanto-custa-o-wordpress-com).
 
 1. O Google Sites não cobra nada. Você paga só o endereço .com.br.
 2. O site não mostra quanto custa renovar. Repetimos o preço de hoje.
@@ -85,7 +85,7 @@ Wix e Squarespace não mostram na página quanto custa renovar. Na Hostinger, a 
 
 ## Qual é o jeito mais barato de ter um site?
 
-**O Google Sites, com R$ 40 por ano do endereço.** Entre as plataformas pagas, a mais barata é o WordPress.com: R$ 184 no 1º ano e R$ 552 em 3 anos.
+**O Google Sites, com R$ 40 por ano do endereço.** Entre as plataformas pagas, a mais barata é o WordPress.com: R$ 184 no 1º ano e R$ 552 em 3 anos ([veja a conta completa](/blog/quanto-custa-o-wordpress-com)).
 
 ## Quanto custa um site pronto, feito por alguém?
 
