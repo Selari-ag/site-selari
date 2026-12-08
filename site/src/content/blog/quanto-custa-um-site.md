@@ -40,7 +40,7 @@ perguntas:
 | Hostinger | Premium | R$ 519,52 ³ ⁴ | R$ 599,52 | [hostinger.com](https://www.hostinger.com/br/criador-de-sites) |
 | **Selari, site pronto** ⁵ | **Página** | **R$ 597** | **R$ 677** | [selari.com.br](/#preco) |
 
-Todos os valores já somam o endereço .com.br, R$ 40 por ano no [Registro.br](https://registro.br/). Quer o detalhe de uma delas? Veja [quanto custa o Wix](/blog/quanto-custa-o-wix).
+Todos os valores já somam o endereço .com.br, R$ 40 por ano no [Registro.br](https://registro.br/). Quer o detalhe de uma delas? Veja [quanto custa o Wix](/blog/quanto-custa-o-wix) e [quanto custa a Hostinger](/blog/quanto-custa-a-hostinger).
 
 1. O Google Sites não cobra nada. Você paga só o endereço .com.br.
 2. O site não mostra quanto custa renovar. Repetimos o preço de hoje.
@@ -81,7 +81,7 @@ Se você escolher pagar mês a mês, fica mais caro: o WordPress.com passa de R$
 | Google Workspace | R$ 32,72 por mês no 1º ano | R$ 40,90 por mês |
 | WordPress.com | R$ 12 por mês | R$ 12 por mês (não sobe) |
 
-Wix e Squarespace não mostram na página quanto custa renovar.
+Wix e Squarespace não mostram na página quanto custa renovar. Na Hostinger, a renovação cobra mais 48 meses de uma vez: [veja a conta](/blog/quanto-custa-a-hostinger).
 
 ## Qual é o jeito mais barato de ter um site?
 

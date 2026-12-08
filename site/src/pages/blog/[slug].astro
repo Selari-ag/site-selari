@@ -120,6 +120,8 @@ const dadosGoogle = [
       )}
     </div>
   </article>
+  <!-- Põe cada tabela do texto numa caixa: no celular a caixa rola de lado e a tabela não deixa espaço vazio -->
+  <script is:inline>document.querySelectorAll('.texto table').forEach((t) => { const d = document.createElement('div'); d.className = 'tabela'; t.before(d); d.append(t); });</script>
 </Base>
 
 <style>
@@ -151,6 +153,9 @@ const dadosGoogle = [
   /* No computador a tabela ocupa a largura toda; no celular vira caixa que rola de lado */
   .texto :global(table) { width: 100%; margin: 24px 0; border-collapse: separate; border-spacing: 0; font-size: 15px; border: 1px solid var(--border); border-radius: var(--r-m); overflow: hidden; }
   @media (max-width: 640px) { .texto :global(table) { display: block; overflow-x: auto; } }
+  /* Com a caixa (.tabela, criada pelo script do fim): a tabela sempre ocupa a largura toda e só a caixa rola de lado */
+  .texto :global(.tabela) { overflow-x: auto; margin: 24px 0; border: 1px solid var(--border); border-radius: var(--r-m); }
+  .texto :global(.tabela table) { display: table; margin: 0; border: 0; border-radius: 0; overflow: visible; }
   .texto :global(th), .texto :global(td) { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
   .texto :global(th) { white-space: nowrap; }
   .texto :global(td) { min-width: 7.5em; }

@@ -38,5 +38,6 @@ A Selari é feita para profissionais e pequenos comércios que hoje dependem só
 - [Blog](https://selari.com.br/blog): guias e pesquisas da Selari para pequenos negócios, com dados e fontes.
 - [Quanto custa fazer um site em 2026](https://selari.com.br/blog/quanto-custa-um-site): comparação de preços de Wix, Hostinger, WordPress.com, Squarespace, Google Sites e Selari com domínio .com.br, no 1º ano e em 3 anos (coleta de 7/12/2026; dados em CSV em https://selari.com.br/dados/precos-sites-2026-12.csv).
 - [Quanto custa o Wix em 2026](https://selari.com.br/blog/quanto-custa-o-wix): planos do Wix em reais (Inicial R$ 15/mês no anual, R$ 220 no 1º ano e R$ 660 em 3 anos com .com.br), o cupom de domínio grátis e a comparação com um site pronto da Selari (coleta de 7/12/2026).
+- [Quanto custa a Hostinger em 2026](https://selari.com.br/blog/quanto-custa-a-hostinger): criador de sites da Hostinger em reais (Premium R$ 38,99/mês fora da promoção, cobrado em 48 meses: R$ 1.871,52; entrada com desconto de R$ 9,99/mês, R$ 479,52 à vista), conta de 1, 3 e 5 anos com .com.br e comparação com um site pronto da Selari (valores de 8/12/2026).
 - [Política de privacidade](https://selari.com.br/privacidade/): como a Selari trata dados de visitantes e clientes.
 - [Exemplo de site entregue](https://nutricionistacamilakutzner.com/): Camila Kutzner, nutricionista em Joinville.
