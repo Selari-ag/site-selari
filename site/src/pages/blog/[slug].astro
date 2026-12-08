@@ -148,7 +148,9 @@ const dadosGoogle = [
   .texto :global(hr) { border: 0; border-top: 1px solid var(--border); margin: 40px 0; }
   .texto :global(code) { font-family: var(--mono); font-size: .88em; background: var(--raised); padding: 2px 6px; border-radius: 6px; }
   /* Tabelas de preço: rolam de lado no celular em vez de apertar */
-  .texto :global(table) { display: block; overflow-x: auto; width: 100%; margin: 24px 0; border-collapse: collapse; font-size: 15px; border: 1px solid var(--border); border-radius: var(--r-m); }
+  /* No computador a tabela ocupa a largura toda; no celular vira caixa que rola de lado */
+  .texto :global(table) { width: 100%; margin: 24px 0; border-collapse: separate; border-spacing: 0; font-size: 15px; border: 1px solid var(--border); border-radius: var(--r-m); overflow: hidden; }
+  @media (max-width: 640px) { .texto :global(table) { display: block; overflow-x: auto; } }
   .texto :global(th), .texto :global(td) { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
   .texto :global(th) { white-space: nowrap; }
   .texto :global(td) { min-width: 7.5em; }

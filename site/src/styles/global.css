@@ -305,12 +305,12 @@ section { position: relative; z-index: 2; padding-block: clamp(48px, 7vw, 88px);
 
 /* Comparação */
 .tabela-box { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--r-m); }
-table { width: 100%; min-width: 720px; border-collapse: collapse; font-size: 15px; }
-th, td { text-align: left; padding: 16px 18px; border-bottom: 1px solid var(--border); vertical-align: top; }
-thead th { font-family: var(--mono); font-weight: 500; font-size: 12px; letter-spacing: .02em; color: var(--neblina); background: var(--noite); }
-tbody th { font-weight: 500; color: var(--lua); }
-td { color: var(--apoio); }
-tr:last-child th, tr:last-child td { border-bottom: 0; }
+.tabela-box table { width: 100%; min-width: 720px; border-collapse: collapse; font-size: 15px; }
+.tabela-box :is(th, td) { text-align: left; padding: 16px 18px; border-bottom: 1px solid var(--border); vertical-align: top; }
+.tabela-box thead th { font-family: var(--mono); font-weight: 500; font-size: 12px; letter-spacing: .02em; color: var(--neblina); background: var(--noite); }
+.tabela-box tbody th { font-weight: 500; color: var(--lua); }
+.tabela-box td { color: var(--apoio); }
+.tabela-box tr:last-child :is(th, td) { border-bottom: 0; }
 tr.selari th, tr.selari td { background: rgba(255, 228, 92, 0.06); color: var(--lua); }
 tr.selari th { color: var(--vagalume); }
 
@@ -374,15 +374,15 @@ footer .wrap { padding-block: 48px 40px; display: grid; gap: 28px; }
   .hero { padding-block: 40px 56px; }
   .cabeca { margin-bottom: 28px; gap: 14px; }
   .tabela-box { border: 0; overflow: visible; border-radius: 0; }
-  table { min-width: 0; }
-  thead { display: none; }
-  table, tbody, tbody th, td { display: block; }
-  tbody tr { border: 1px solid var(--border); border-radius: var(--r-m); padding: 14px 16px; margin-bottom: 10px; background: var(--raised); }
-  tbody th { padding: 0 0 6px; border: 0; font-size: 17px; }
-  tbody tr { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 14px; }
-  tbody th { grid-column: 1 / -1; padding: 0; }
-  td { padding: 0; border: 0; font-size: 14px; line-height: 1.35; }
-  td::before { content: attr(data-rotulo); display: block; font-family: var(--mono); font-size: 10px; letter-spacing: .02em; color: var(--neblina); margin-bottom: 2px; }
+  .tabela-box table { min-width: 0; }
+  .tabela-box thead { display: none; }
+  .tabela-box :is(table, tbody, tbody th, td) { display: block; }
+  .tabela-box tbody tr { border: 1px solid var(--border); border-radius: var(--r-m); padding: 14px 16px; margin-bottom: 10px; background: var(--raised); }
+  .tabela-box tbody th { padding: 0 0 6px; border: 0; font-size: 17px; }
+  .tabela-box tbody tr { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 14px; }
+  .tabela-box tbody th { grid-column: 1 / -1; padding: 0; }
+  .tabela-box td { padding: 0; border: 0; font-size: 14px; line-height: 1.35; }
+  .tabela-box td::before { content: attr(data-rotulo); display: block; font-family: var(--mono); font-size: 10px; letter-spacing: .02em; color: var(--neblina); margin-bottom: 2px; }
   .exemplo-capa { height: 120px; }
   .plano { gap: 16px; padding: 22px; }
   .plano .valor { font-size: 52px; }
