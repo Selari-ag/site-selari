@@ -25,7 +25,7 @@ const ok = '<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ok"/></svg>'
             <li set:html={ok + 'Hospedagem inclusa enquanto o site estiver com a gente'} />
             <li set:html={ok + '1 alteração grátis depois que o site vai ao ar; as próximas, R$ 80 cada'} />
           </ul>
-          <p class="parcelas"><b>R$ 297</b> para começar e <b>R$ 300</b> com o site no ar.</p>
+          <p class="parcelas"><b>R$ 297</b> para começar. Os outros <b>R$ 300</b>, só depois que você aprovar e o site estiver no ar.</p>
           <a class="btn btn-sec" data-zap="plano-pagina" href={zap("Oi, vi o site da Selari e quero o plano Página. Meu Instagram é @")} target="_blank" rel="noopener">Quero a Página</a>
         </article>
 
@@ -107,6 +107,8 @@ const ok = '<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ok"/></svg>'
 </section>
 
 <style>
+  /* Os cards tortos passavam da tela no celular e cortavam o botão flutuante. clip (e não hidden) mantém o sticky do leque. */
+  .planos-sec { overflow-x: clip; }
   .planos-sec h2 span { color: var(--neblina); display: block; }
   .pl-pista { position: relative; }
   .pl-leque {
