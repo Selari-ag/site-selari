@@ -58,12 +58,24 @@ import { zap } from '../../data/site';
         </article>
       </div>
     </div>
+    <!-- Trecho do depoimento da Camila, palavra por palavra. O texto inteiro fica em Exemplos.astro. -->
+    <figure class="prova">
+      <blockquote>“Gostei muito do meu site, ficou interativo, com um design moderno e com a minha cara.”</blockquote>
+      <figcaption>Camila Kutzner, nutricionista em Joinville. <a href="#exemplos">Ver o site</a></figcaption>
+    </figure>
     <div class="cta-meio centro">
       <a class="btn btn-sec" data-zap="numero" href={zap("Oi, vi o site da Selari e quero o meu. Meu Instagram é @")} target="_blank" rel="noopener">Quero o meu</a>
       <p>Ou R$ 597 pagos uma vez, sem mensalidade, no plano Página.</p>
     </div>
   </div>
 </section>
+
+<style>
+  .prova { max-width: 620px; margin: 56px auto 0; text-align: center; display: grid; gap: 14px; }
+  .prova blockquote { margin: 0; color: var(--lua); font-family: var(--display); font-size: clamp(21px, 2.6vw, 28px); line-height: 1.35; letter-spacing: -0.02em; text-wrap: balance; }
+  .prova figcaption { color: var(--apoio); font-size: 15px; }
+  .prova a { white-space: nowrap; color: var(--lua); text-decoration: underline; text-underline-offset: 3px; }
+</style>
 
 <script>
   import '../../scripts/odometro';
