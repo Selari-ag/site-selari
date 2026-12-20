@@ -10,7 +10,7 @@ publicado: 2026-12-20
 coleta: 2026-12-20
 tema: salao
 dados: /dados/sites-beleza-2026-12.csv
-rascunho: true
+rascunho: false
 perguntas:
   - pergunta: "Quantos salões de beleza têm site?"
     resposta: "Não dá para saber por este estudo. No OpenStreetMap há 9.717 negócios de beleza no Brasil, e 379 informam algum link. Desses, 194 apontam para um site próprio; os outros levam para Instagram, Facebook ou páginas de agenda. Campo vazio no mapa não quer dizer que o salão não tem site."
