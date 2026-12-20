@@ -3,6 +3,7 @@
 # Próxima revisão: 1ª semana de jan/2027 (fim da Black Friday da Hostinger) e depois a cada 3 meses (07/03/2027).
 # Jeito de escrever (igual AbacatePay): cada subtítulo é a pergunta que a pessoa digita no Google; a 1ª frase já responde, com o número.
 titulo: "Quanto custa fazer um site em 2026: de R$ 40 a R$ 520 no 1º ano"
+tituloGoogle: "Quanto custa fazer um site em 2026: de R$ 40 a R$ 520"
 curto: "Quanto custa fazer um site em 2026"
 descricao: "Quanto custa fazer um site simples com endereço .com.br no Wix, Hostinger, WordPress.com, Squarespace e Google Sites. Valores conferidos em 7/12/2026."
 resposta: "Fazer um site simples com endereço .com.br custa de R$ 40 a R$ 520 no primeiro ano, se você mesmo montar no Wix, Hostinger, WordPress.com, Squarespace ou Google Sites. Em 3 anos, fica entre R$ 120 e R$ 1.524. Os valores foram conferidos nos sites oficiais em 7/12/2026. Um site pronto da Selari sai R$ 597 pagos uma vez: R$ 677 em 3 anos, e você não monta nada."
@@ -40,7 +41,7 @@ perguntas:
 | Hostinger | Premium | R$ 519,52 ³ ⁴ | R$ 599,52 | [hostinger.com](https://www.hostinger.com/br/criador-de-sites) |
 | **Selari, site pronto** ⁵ | **Página** | **R$ 597** | **R$ 677** | [selari.com.br](/#preco) |
 
-Todos os valores já somam o endereço .com.br, R$ 40 por ano no [Registro.br](https://registro.br/) ([veja quanto custa o .com.br](/blog/quanto-custa-um-dominio-com-br)). Quer o detalhe de uma delas? Veja quanto custa [o Wix](/blog/quanto-custa-o-wix), [a Hostinger](/blog/quanto-custa-a-hostinger), [o WordPress.com](/blog/quanto-custa-o-wordpress-com), [o Squarespace](/blog/quanto-custa-o-squarespace) e [o Google Sites](/blog/quanto-custa-o-google-sites).
+Todos os valores já somam o endereço .com.br, R$ 40 por ano no [Registro.br](https://registro.br/) ([veja quanto custa o .com.br](/blog/quanto-custa-um-dominio-com-br/)). Quer o detalhe de uma delas? Veja quanto custa [o Wix](/blog/quanto-custa-o-wix/), [a Hostinger](/blog/quanto-custa-a-hostinger/), [o WordPress.com](/blog/quanto-custa-o-wordpress-com/), [o Squarespace](/blog/quanto-custa-o-squarespace/) e [o Google Sites](/blog/quanto-custa-o-google-sites/).
 
 1. O Google Sites não cobra nada. Você paga só o endereço .com.br.
 2. O site não mostra quanto custa renovar. Repetimos o preço de hoje.
@@ -50,13 +51,13 @@ Todos os valores já somam o endereço .com.br, R$ 40 por ano no [Registro.br](h
 
 ## Dá para fazer um site de graça?
 
-**Dá, com o Google Sites.** O Google não cobra pela ferramenta ([veja a conta completa](/blog/quanto-custa-o-google-sites)). Para o site ter o seu nome, como `seunegocio.com.br`, você paga só o endereço: R$ 40 por ano.
+**Dá, com o Google Sites.** O Google não cobra pela ferramenta ([veja a conta completa](/blog/quanto-custa-o-google-sites/)). Para o site ter o seu nome, como `seunegocio.com.br`, você paga só o endereço: R$ 40 por ano.
 
 A diferença é que no Google Sites você monta tudo sozinho e tem menos opções de visual que nas plataformas pagas.
 
 ## Quanto custa o endereço .com.br do site?
 
-**R$ 40 por ano, no Registro.br.** É o mesmo valor para renovar todo ano. Pode registrar quem tem CPF ou CNPJ ([veja o guia do .com.br](/blog/quanto-custa-um-dominio-com-br)).
+**R$ 40 por ano, no Registro.br.** É o mesmo valor para renovar todo ano. Pode registrar quem tem CPF ou CNPJ ([veja o guia do .com.br](/blog/quanto-custa-um-dominio-com-br/)).
 
 O endereço (também chamado de domínio) é o nome do site, como `seunegocio.com.br`. Algumas plataformas dão o domínio grátis no 1º ano, mas nenhuma diz na página de preço que vale para .com.br.
 
@@ -81,11 +82,11 @@ Se você escolher pagar mês a mês, fica mais caro: o WordPress.com passa de R$
 | Google Workspace | R$ 32,72 por mês no 1º ano | R$ 40,90 por mês |
 | WordPress.com | R$ 12 por mês | R$ 12 por mês (não sobe) |
 
-Wix e Squarespace não mostram na página quanto custa renovar. Na Hostinger, a renovação cobra mais 48 meses de uma vez: [veja a conta](/blog/quanto-custa-a-hostinger).
+Wix e Squarespace não mostram na página quanto custa renovar. Na Hostinger, a renovação cobra mais 48 meses de uma vez: [veja a conta](/blog/quanto-custa-a-hostinger/).
 
 ## Qual é o jeito mais barato de ter um site?
 
-**O Google Sites, com R$ 40 por ano do endereço.** Entre as plataformas pagas, a mais barata é o WordPress.com: R$ 184 no 1º ano e R$ 552 em 3 anos ([veja a conta completa](/blog/quanto-custa-o-wordpress-com)).
+**O Google Sites, com R$ 40 por ano do endereço.** Entre as plataformas pagas, a mais barata é o WordPress.com: R$ 184 no 1º ano e R$ 552 em 3 anos ([veja a conta completa](/blog/quanto-custa-o-wordpress-com/)).
 
 ## Quanto custa um site pronto, feito por alguém?
 
@@ -102,7 +103,7 @@ Em 3 anos, isso dá R$ 677. Veja como fica do lado das outras opções:
 | Google Sites + Workspace | R$ 1.494,24 | Você |
 | Squarespace | R$ 1.524 | Você |
 
-São R$ 17 a mais que o Wix e menos da metade do [Squarespace](/blog/quanto-custa-o-squarespace). Só no 1º ano montar sozinho sai mais barato.
+São R$ 17 a mais que o Wix e menos da metade do [Squarespace](/blog/quanto-custa-o-squarespace/). Só no 1º ano montar sozinho sai mais barato.
 
 ### O que os R$ 17 a mais pagam
 
@@ -142,7 +143,7 @@ Quando o endereço vem "grátis" com a plataforma, é ela quem registra. Vale co
 
 Na Selari, o site é seu, mesmo se você cancelar um plano mensal.
 
-Quer ver um pronto antes de decidir? Abra o [exemplo de site para salão de beleza](/site-para-salao-de-beleza).
+Quer ver um pronto antes de decidir? Abra o [exemplo de site para salão de beleza](/site-para-salao-de-beleza/).
 
 ## Quanto trabalho dá fazer um site sozinho?
 
@@ -158,7 +159,7 @@ Quer ver um pronto antes de decidir? Abra o [exemplo de site para salão de bele
 8. criar ou arrumar o perfil da empresa no Google;
 9. testar tudo no celular.
 
-A tarefa 6 é a que mais trava quem nunca fez. Ligar o endereço não é só digitar o nome: você registra o .com.br no Registro.br, entra nas configurações da plataforma, volta ao Registro.br para trocar as configurações do endereço pelos dados que a plataforma mostra e espera o endereço começar a abrir o site. O passo a passo no Wix está em [quanto custa o Wix](/blog/quanto-custa-o-wix).
+A tarefa 6 é a que mais trava quem nunca fez. Ligar o endereço não é só digitar o nome: você registra o .com.br no Registro.br, entra nas configurações da plataforma, volta ao Registro.br para trocar as configurações do endereço pelos dados que a plataforma mostra e espera o endereço começar a abrir o site. O passo a passo no Wix está em [quanto custa o Wix](/blog/quanto-custa-o-wix/).
 
 Na Selari, as 9 tarefas já estão no preço de R$ 597.
 

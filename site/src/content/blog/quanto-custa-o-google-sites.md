@@ -4,6 +4,7 @@
 # Revisar junto com o artigo principal (quanto-custa-um-site): a cada 3 meses, próxima em 07/03/2027.
 # Jeito de escrever: cada subtítulo é a pergunta que a pessoa digita no Google; a 1ª frase já responde, com o número. A Selari aparece desde o topo, com conta honesta.
 titulo: "Quanto custa o Google Sites em 2026: grátis, mas o .com.br custa R$ 40 por ano"
+tituloGoogle: "Quanto custa o Google Sites em 2026: grátis + R$ 40/ano"
 curto: "Quanto custa o Google Sites em 2026"
 descricao: "O Google Sites é de graça? Quanto custa usar um endereço .com.br, quando entra o Google Workspace e quanto sai em 3 anos. Valores conferidos em 8/12/2026."
 resposta: "O Google Sites não cobra nada na conta pessoal do Google: o Google não mostra preço nem plano para ele. Para o site ter o seu nome, como seunegocio.com.br, você paga só o endereço no Registro.br: R$ 40 por ano, R$ 120 em 3 anos. É a opção mais barata. Um site pronto da Selari sai R$ 597 pagos uma vez (R$ 677 em 3 anos): você paga mais, mas não monta nada. Valores de 8/12/2026."
@@ -123,7 +124,7 @@ Se você gosta de mexer nisso e tem tempo, o Google Sites é a forma mais barata
 
 O Google Sites ganha em três coisas: é a opção mais barata que existe, é do Google e você muda o site quando quiser, sem pagar. A Selari ganha no trabalho: alguém faz o site por você, com visual feito para o seu negócio, endereço ligado e perfil no Google, pronto em dias. Do 2º ano em diante, os dois custam a mesma coisa: R$ 40 por ano do endereço.
 
-Quer ver o Google Sites do lado das outras opções? Veja a comparação completa: [Quanto custa fazer um site em 2026](/blog/quanto-custa-um-site).
+Quer ver o Google Sites do lado das outras opções? Veja a comparação completa: [Quanto custa fazer um site em 2026](/blog/quanto-custa-um-site/).
 
 ## Como fizemos essa pesquisa
 

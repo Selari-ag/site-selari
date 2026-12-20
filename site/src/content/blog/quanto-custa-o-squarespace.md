@@ -3,6 +3,7 @@
 # Revisar junto com o artigo principal (quanto-custa-um-site): a cada 3 meses, próxima em 07/03/2027.
 # Jeito de escrever: cada subtítulo é a pergunta que a pessoa digita no Google; a 1ª frase já responde, com o número. A Selari aparece desde o topo, com conta honesta.
 titulo: "Quanto custa o Squarespace em 2026: R$ 39 por mês, R$ 508 no 1º ano"
+tituloGoogle: "Quanto custa o Squarespace em 2026: R$ 508 no 1º ano"
 curto: "Quanto custa o Squarespace em 2026"
 descricao: "Quanto custa o Squarespace por mês e por ano, se tem plano grátis, se o domínio grátis vale para .com.br e quanto sai em 3 anos. Valores conferidos em 8/12/2026."
 resposta: "O plano mais barato do Squarespace é o Básico: R$ 39 por mês, pago o ano todo de uma vez (R$ 468), ou R$ 56 pagando mês a mês. Somando o endereço .com.br (R$ 40 por ano), o 1º ano sai R$ 508 e 3 anos saem R$ 1.524. Um site pronto da Selari sai R$ 597 pagos uma vez: em 3 anos, R$ 677, menos da metade, e você não monta nada. Valores de 8/12/2026."
@@ -125,7 +126,7 @@ Se você gosta de mexer nisso e tem tempo, o Squarespace dá conta. Se não tem,
 
 O Squarespace ganha em três coisas: sai mais barato no 1º ano, tem modelos bonitos e você muda o site quando quiser, sem pagar. A Selari ganha no resto: alguém faz por você, o site fica pronto em dias, e do 2º ano em diante você paga só o endereço. Em 3 anos, isso dá R$ 847 a menos.
 
-Quer ver o Squarespace do lado das outras opções? Veja a comparação completa: [Quanto custa fazer um site em 2026](/blog/quanto-custa-um-site).
+Quer ver o Squarespace do lado das outras opções? Veja a comparação completa: [Quanto custa fazer um site em 2026](/blog/quanto-custa-um-site/).
 
 ## Como fizemos essa pesquisa
 

@@ -59,12 +59,12 @@ const dadosGoogle = [
   },
 ];
 ---
-<Base titulo={`${d.titulo} | Selari`} descricao={d.descricao} tipo="article" indexar={!d.rascunho}>
+<Base titulo={d.tituloGoogle ?? `${d.titulo} | Selari`} descricao={d.descricao} tipo="article" indexar={!d.rascunho}>
   <script slot="cabeca" type="application/ld+json" set:html={JSON.stringify(dadosGoogle)} />
   <article class="artigo">
     <div class="wrap">
       <nav class="trilha" aria-label="Você está em">
-        <a href="/blog">Blog</a> <span aria-hidden="true">/</span> <span>{d.curto ?? d.titulo}</span>
+        <a href="/blog/">Blog</a> <span aria-hidden="true">/</span> <span>{d.curto ?? d.titulo}</span>
       </nav>
 
       <header class="art-topo">
@@ -114,7 +114,7 @@ const dadosGoogle = [
         <nav class="tambem" aria-labelledby="h-tambem">
           <h2 id="h-tambem">Leia também</h2>
           <ul>
-            {tambem.map((p) => <li><a href={`/blog/${p.id}`}>{p.data.curto ?? p.data.titulo}</a></li>)}
+            {tambem.map((p) => <li><a href={`/blog/${p.id}/`}>{p.data.curto ?? p.data.titulo}</a></li>)}
           </ul>
         </nav>
       )}
