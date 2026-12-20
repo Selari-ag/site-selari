@@ -14,8 +14,10 @@ interface Props {
   abertura?: boolean; // vinheta do vagalume (só a home usa)
   tipo?: 'website' | 'article'; // artigo do blog usa 'article'
   indexar?: boolean; // false = o Google não mostra esta página (ex.: blog ainda vazio)
+  imagem?: string; // prévia do link, 1200×630 (padrão: a da home)
+  imagemAlt?: string;
 }
-const { titulo, descricao, abertura = false, tipo = 'website', indexar = true } = Astro.props;
+const { titulo, descricao, abertura = false, tipo = 'website', indexar = true, imagem = '/og.jpg', imagemAlt = 'Selari: Seu negócio, aceso. Site com a cara do seu Instagram, no Google e no WhatsApp.' } = Astro.props;
 // Endereço oficial desta página (evita o Google contar a mesma página duas vezes)
 const endereco = new URL(Astro.url.pathname, Astro.site).href;
 ---
@@ -36,11 +38,11 @@ const endereco = new URL(Astro.url.pathname, Astro.site).href;
     <meta property="og:description" content={descricao} />
     <meta property="og:url" content={endereco} />
     <!-- Imagem que aparece quando mandam o link (WhatsApp, Instagram, Facebook). 1200×630, feita a partir do og.html de rascunho -->
-    <meta property="og:image" content={new URL('/og.jpg', Astro.site).href} />
+    <meta property="og:image" content={new URL(imagem, Astro.site).href} />
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Selari: Seu negócio, aceso. Site com a cara do seu Instagram, no Google e no WhatsApp." />
+    <meta property="og:image:alt" content={imagemAlt} />
     <meta name="twitter:card" content="summary_large_image" />
     <slot name="cabeca" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
