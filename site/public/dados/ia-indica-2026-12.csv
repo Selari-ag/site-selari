@@ -1,0 +1,98 @@
+ia,ramo,cidade,posicao,nota_google,avaliacoes_google,link_na_ficha_google,indicado_pelas_duas_ias,data_coleta
+chatgpt,salão de beleza,Aracaju,1,4.9,438,instagram,0,2026-12-20
+chatgpt,salão de beleza,Aracaju,2,4.9,383,site,1,2026-12-20
+chatgpt,salão de beleza,Aracaju,3,5.0,384,instagram,0,2026-12-20
+chatgpt,salão de beleza,Joinville,1,4.9,387,instagram,0,2026-12-20
+chatgpt,salão de beleza,Joinville,2,5.0,164,nenhum,0,2026-12-20
+chatgpt,salão de beleza,Joinville,3,5.0,158,site,0,2026-12-20
+chatgpt,salão de beleza,Joinville,4,5.0,206,instagram,0,2026-12-20
+chatgpt,barbearia,Campinas,1,5.0,292,site,0,2026-12-20
+chatgpt,barbearia,Campinas,2,4.9,406,site,0,2026-12-20
+chatgpt,barbearia,Campinas,3,5.0,1189,site,1,2026-12-20
+chatgpt,barbearia,Campinas,4,4.9,984,site,1,2026-12-20
+chatgpt,barbearia,Recife,1,5.0,478,site,0,2026-12-20
+chatgpt,barbearia,Recife,2,5.0,431,link_bio,0,2026-12-20
+chatgpt,barbearia,Recife,3,5.0,313,instagram,0,2026-12-20
+chatgpt,nutricionista,Aracaju,1,5.0,82,site,0,2026-12-20
+chatgpt,nutricionista,Aracaju,2,5.0,149,site,0,2026-12-20
+chatgpt,nutricionista,Aracaju,3,5.0,85,nenhum,0,2026-12-20
+chatgpt,nutricionista,Aracaju,4,5.0,98,site,0,2026-12-20
+chatgpt,nutricionista,Joinville,1,5.0,113,instagram,0,2026-12-20
+chatgpt,nutricionista,Joinville,2,5.0,78,site,0,2026-12-20
+chatgpt,nutricionista,Joinville,3,5.0,59,link_bio,0,2026-12-20
+chatgpt,nutricionista,Joinville,4,5.0,73,site_da_clinica,0,2026-12-20
+chatgpt,dentista,Campinas,1,4.9,1362,site,0,2026-12-20
+chatgpt,dentista,Campinas,2,5.0,1089,site,1,2026-12-20
+chatgpt,dentista,Campinas,3,5.0,859,site,0,2026-12-20
+chatgpt,dentista,Campinas,4,5.0,1073,site,1,2026-12-20
+chatgpt,dentista,Recife,1,4.9,1736,site,0,2026-12-20
+chatgpt,dentista,Recife,2,5.0,713,site,0,2026-12-20
+chatgpt,dentista,Recife,3,5.0,465,site,1,2026-12-20
+chatgpt,dentista,Recife,4,5.0,472,site,1,2026-12-20
+chatgpt,clínica de estética,Aracaju,1,5.0,338,site,1,2026-12-20
+chatgpt,clínica de estética,Aracaju,2,4.9,124,site,0,2026-12-20
+chatgpt,clínica de estética,Aracaju,3,5.0,366,site,1,2026-12-20
+chatgpt,clínica de estética,Aracaju,4,5.0,236,nenhum,0,2026-12-20
+chatgpt,clínica de estética,Joinville,1,4.9,537,site,1,2026-12-20
+chatgpt,clínica de estética,Joinville,2,4.9,441,site,1,2026-12-20
+chatgpt,clínica de estética,Joinville,3,4.7,220,site,0,2026-12-20
+chatgpt,clínica de estética,Joinville,4,4.9,197,nenhum,0,2026-12-20
+gemini,salão de beleza,Aracaju,1,,,nao_conferido,1,2026-12-20
+gemini,salão de beleza,Aracaju,2,,,nao_conferido,0,2026-12-20
+gemini,salão de beleza,Aracaju,3,,,nao_conferido,0,2026-12-20
+gemini,salão de beleza,Aracaju,4,,,nao_conferido,0,2026-12-20
+gemini,salão de beleza,Aracaju,5,,,nao_conferido,0,2026-12-20
+gemini,salão de beleza,Joinville,1,,,nao_conferido,0,2026-12-20
+gemini,salão de beleza,Joinville,2,,,nao_conferido,0,2026-12-20
+gemini,salão de beleza,Joinville,3,,,nao_conferido,0,2026-12-20
+gemini,salão de beleza,Joinville,4,,,nao_conferido,0,2026-12-20
+gemini,salão de beleza,Joinville,5,,,nao_conferido,0,2026-12-20
+gemini,salão de beleza,Joinville,6,,,nao_conferido,0,2026-12-20
+gemini,barbearia,Campinas,1,,,nao_conferido,1,2026-12-20
+gemini,barbearia,Campinas,2,,,nao_conferido,0,2026-12-20
+gemini,barbearia,Campinas,3,,,nao_conferido,1,2026-12-20
+gemini,barbearia,Campinas,4,,,nao_conferido,0,2026-12-20
+gemini,barbearia,Campinas,5,,,nao_conferido,0,2026-12-20
+gemini,barbearia,Recife,1,,,nao_conferido,0,2026-12-20
+gemini,barbearia,Recife,2,,,nao_conferido,0,2026-12-20
+gemini,barbearia,Recife,3,,,nao_conferido,0,2026-12-20
+gemini,barbearia,Recife,4,,,nao_conferido,0,2026-12-20
+gemini,barbearia,Recife,5,,,nao_conferido,0,2026-12-20
+gemini,nutricionista,Aracaju,1,,,nao_conferido,0,2026-12-20
+gemini,nutricionista,Aracaju,2,,,nao_conferido,0,2026-12-20
+gemini,nutricionista,Aracaju,3,,,nao_conferido,0,2026-12-20
+gemini,nutricionista,Aracaju,4,,,nao_conferido,0,2026-12-20
+gemini,nutricionista,Aracaju,5,,,nao_conferido,0,2026-12-20
+gemini,nutricionista,Joinville,1,,,nao_conferido,0,2026-12-20
+gemini,nutricionista,Joinville,2,,,nao_conferido,0,2026-12-20
+gemini,nutricionista,Joinville,3,,,nao_conferido,0,2026-12-20
+gemini,nutricionista,Joinville,4,,,nao_conferido,0,2026-12-20
+gemini,nutricionista,Joinville,5,,,nao_conferido,0,2026-12-20
+gemini,dentista,Campinas,1,,,nao_conferido,0,2026-12-20
+gemini,dentista,Campinas,2,,,nao_conferido,0,2026-12-20
+gemini,dentista,Campinas,3,,,nao_conferido,0,2026-12-20
+gemini,dentista,Campinas,4,,,nao_conferido,0,2026-12-20
+gemini,dentista,Campinas,5,,,nao_conferido,0,2026-12-20
+gemini,dentista,Campinas,6,,,nao_conferido,0,2026-12-20
+gemini,dentista,Campinas,7,,,nao_conferido,1,2026-12-20
+gemini,dentista,Campinas,8,,,nao_conferido,1,2026-12-20
+gemini,dentista,Campinas,9,,,nao_conferido,0,2026-12-20
+gemini,dentista,Campinas,10,,,nao_conferido,0,2026-12-20
+gemini,dentista,Recife,1,,,nao_conferido,0,2026-12-20
+gemini,dentista,Recife,2,,,nao_conferido,0,2026-12-20
+gemini,dentista,Recife,3,,,nao_conferido,0,2026-12-20
+gemini,dentista,Recife,4,,,nao_conferido,0,2026-12-20
+gemini,dentista,Recife,5,,,nao_conferido,0,2026-12-20
+gemini,dentista,Recife,6,,,nao_conferido,1,2026-12-20
+gemini,dentista,Recife,7,,,nao_conferido,1,2026-12-20
+gemini,clínica de estética,Aracaju,1,,,nao_conferido,1,2026-12-20
+gemini,clínica de estética,Aracaju,2,,,nao_conferido,1,2026-12-20
+gemini,clínica de estética,Aracaju,3,,,nao_conferido,0,2026-12-20
+gemini,clínica de estética,Aracaju,4,,,nao_conferido,0,2026-12-20
+gemini,clínica de estética,Aracaju,5,,,nao_conferido,0,2026-12-20
+gemini,clínica de estética,Joinville,1,,,nao_conferido,0,2026-12-20
+gemini,clínica de estética,Joinville,2,,,nao_conferido,1,2026-12-20
+gemini,clínica de estética,Joinville,3,,,nao_conferido,1,2026-12-20
+gemini,clínica de estética,Joinville,4,,,nao_conferido,0,2026-12-20
+gemini,clínica de estética,Joinville,5,,,nao_conferido,0,2026-12-20
+gemini,clínica de estética,Joinville,6,,,nao_conferido,0,2026-12-20
