@@ -99,7 +99,7 @@ const dadosGoogle = [
 
       {(d.coleta || d.dados) && (
         <p class="fonte-dados">
-          {d.coleta && <>Dados coletados em {dataLonga(d.coleta)}. Revisamos os preços a cada 3 meses.</>}
+          {d.coleta && <>Dados coletados em {dataLonga(d.coleta)}.{d.tema === 'preco' && ' Revisamos os preços a cada 3 meses.'}</>}
           {d.dados && <> <a href={d.dados} download>Baixar os dados (CSV)</a>, livres para usar citando a Selari.</>}
         </p>
       )}
