@@ -142,6 +142,8 @@ Quando o endereço vem "grátis" com a plataforma, é ela quem registra. Vale co
 
 Na Selari, o site é seu, mesmo se você cancelar um plano mensal.
 
+Quer ver um pronto antes de decidir? Abra o [exemplo de site para salão de beleza](/site-para-salao-de-beleza).
+
 ## Quanto trabalho dá fazer um site sozinho?
 
 **São 9 tarefas, do endereço ao teste no celular:**
