@@ -9,6 +9,8 @@ const blog = defineCollection({
   schema: z.object({
     // Título que aparece no Google (até uns 60 caracteres). Número no título quando tiver: "Quanto custa o Wix em 2026: R$ X no 1º ano"
     titulo: z.string(),
+    // Título só da aba e do Google, quando o título do artigo passa de 60 caracteres (sem ele, usa "titulo | Selari")
+    tituloGoogle: z.string().optional(),
     // Título curto para a lista do blog (opcional; sem ele, usa o título)
     curto: z.string().optional(),
     // Descrição do Google e da prévia no WhatsApp (até uns 155 caracteres)

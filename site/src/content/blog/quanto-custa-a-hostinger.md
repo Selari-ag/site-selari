@@ -3,6 +3,7 @@
 # Revisar na 1ª semana de jan/2027 (fim da Black Friday) e depois junto com o artigo principal (07/03/2027).
 # Jeito de escrever: cada subtítulo é a pergunta que a pessoa digita no Google; a 1ª frase já responde, com o número. A Selari aparece desde o topo, com conta honesta.
 titulo: "Quanto custa a Hostinger em 2026: R$ 38,99 por mês fora da promoção"
+tituloGoogle: "Quanto custa a Hostinger em 2026: R$ 38,99/mês sem promoção"
 curto: "Quanto custa a Hostinger em 2026"
 descricao: "Quanto custa o criador de sites da Hostinger fora da promoção, por que R$ 9,99 por mês vira R$ 479,52 à vista e quanto sai em 5 anos. Valores de 8/12/2026."
 resposta: "Fora da promoção, o plano mais barato do criador de sites da Hostinger, o Premium, custa R$ 38,99 por mês: é o preço da renovação, cobrado em 48 meses de uma vez (R$ 1.871,52). Na entrada, a Hostinger dá desconto: hoje, R$ 9,99 por mês, também só em 48 meses pagos de uma vez (R$ 479,52). Um site pronto da Selari sai R$ 597 pagos uma vez, e você não monta nada. Valores de 8/12/2026."
@@ -135,7 +136,7 @@ Se você gosta de mexer nisso e tem tempo, a Hostinger dá conta. Se não tem, �
 
 A Hostinger ganha em quatro coisas: sai mais barata nos 4 primeiros anos, dá e-mail com o seu domínio no 1º ano, deixa ter até 3 sites e você muda o site quando quiser, sem pagar. A Selari ganha no resto: alguém faz por você, o site fica pronto em dias, e você não leva o susto da renovação. Do 2º ano em diante, você paga só o endereço.
 
-Quer ver a Hostinger do lado das outras opções? Veja a comparação completa: [Quanto custa fazer um site em 2026](/blog/quanto-custa-um-site).
+Quer ver a Hostinger do lado das outras opções? Veja a comparação completa: [Quanto custa fazer um site em 2026](/blog/quanto-custa-um-site/).
 
 ## Como fizemos essa pesquisa
 

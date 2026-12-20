@@ -7,7 +7,7 @@ const lista = await posts();
 const publicados = lista.filter((p) => !p.data.rascunho).length;
 ---
 <Base
-  titulo="Blog da Selari: preço de site, Google e WhatsApp para pequenos negócios"
+  titulo="Blog da Selari: preço de site, Google e WhatsApp"
   descricao="Quanto custa um site, como aparecer no Google e como receber clientes pelo WhatsApp: guias e pesquisas da Selari para pequenos negócios, com dados e fontes."
   indexar={publicados > 0}
 >
@@ -24,7 +24,7 @@ const publicados = lista.filter((p) => !p.data.rascunho).length;
         <ul class="posts">
           {lista.map((p) => (
             <li>
-              <a class="post" href={`/blog/${p.id}`}>
+              <a class="post" href={`/blog/${p.id}/`}>
                 <span class="rotulo">{p.data.rascunho ? 'Rascunho · ' : ''}{dataLonga(p.data.atualizado ?? p.data.publicado)}</span>
                 <h2>{semQuebra(p.data.curto ?? p.data.titulo)}</h2>
                 <p>{p.data.descricao}</p>

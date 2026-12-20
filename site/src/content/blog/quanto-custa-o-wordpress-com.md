@@ -3,6 +3,7 @@
 # Revisar junto com o artigo principal (quanto-custa-um-site): a cada 3 meses, próxima em 07/03/2027.
 # Jeito de escrever: cada subtítulo é a pergunta que a pessoa digita no Google; a 1ª frase já responde, com o número. A Selari aparece desde o topo, com conta honesta.
 titulo: "Quanto custa o WordPress.com em 2026: R$ 12 por mês, R$ 184 no 1º ano"
+tituloGoogle: "Quanto custa o WordPress.com em 2026: R$ 184 no 1º ano"
 curto: "Quanto custa o WordPress.com em 2026"
 descricao: "Quanto custa o WordPress.com por mês e por ano, se o domínio grátis vale para .com.br e quanto sai em 3 e 5 anos. Valores conferidos no site oficial em 8/12/2026."
 resposta: "O plano mais barato do WordPress.com para usar o seu próprio endereço é o Pessoal: R$ 12 por mês, pago o ano todo de uma vez, R$ 144, e renova pelo mesmo valor. Somando o endereço .com.br (R$ 40 por ano), o 1º ano sai R$ 184 e 3 anos saem R$ 552. Um site pronto da Selari sai R$ 597 pagos uma vez: em 3 anos, R$ 125 a mais, e você não monta nada. Valores de 8/12/2026, sem impostos."
@@ -138,7 +139,7 @@ Se você gosta de mexer nisso e tem tempo, o WordPress.com dá conta. Se não te
 
 O WordPress.com ganha em três coisas: é a plataforma paga mais barata, o preço não sobe na renovação e você muda o site quando quiser, sem pagar. Pagando 3 anos de uma vez, ele fica ainda mais barato: R$ 426 em 3 anos. A Selari ganha no resto: alguém faz por você, o site fica pronto em dias, e do 2º ano em diante você paga só o endereço.
 
-Quer ver o WordPress.com do lado das outras opções? Veja a comparação completa: [Quanto custa fazer um site em 2026](/blog/quanto-custa-um-site).
+Quer ver o WordPress.com do lado das outras opções? Veja a comparação completa: [Quanto custa fazer um site em 2026](/blog/quanto-custa-um-site/).
 
 ## Como fizemos essa pesquisa
 

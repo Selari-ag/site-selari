@@ -3,6 +3,7 @@
 # Revisar junto com o artigo principal (quanto-custa-um-site): a cada 3 meses, próxima em 07/03/2027.
 # Jeito de escrever: cada subtítulo é a pergunta que a pessoa digita no Google; a 1ª frase já responde, com o número.
 titulo: "Quanto custa o Wix em 2026: R$ 15 por mês, R$ 220 no 1º ano"
+tituloGoogle: "Quanto custa o Wix em 2026: R$ 15/mês, R$ 220 no 1º ano"
 curto: "Quanto custa o Wix em 2026"
 descricao: "Quanto custa o Wix por mês e por ano, se o domínio grátis vale para .com.br e quanto sai em 3 anos. Valores conferidos no site do Wix em 7/12/2026."
 resposta: "O plano mais barato do Wix para usar o seu próprio endereço é o Inicial: R$ 15 por mês, mas pago o ano todo de uma vez, R$ 180. Somando o endereço .com.br (R$ 40 por ano), o 1º ano sai R$ 220 e 3 anos saem R$ 660. Valores do site do Wix em 7/12/2026, sem impostos. Um site pronto da Selari sai R$ 597 pagos uma vez: em 3 anos, R$ 17 a mais que o Wix, e você não monta nada."
@@ -124,7 +125,7 @@ Se você gosta de mexer nisso e tem tempo, o Wix dá conta. Se não tem, é aí 
 
 O Wix ganha em duas coisas: sai mais barato no 1º ano e você muda o site quando quiser, sem pagar. A Selari ganha no resto: alguém faz por você, o site fica pronto em dias, e do 2º ano em diante você paga só o endereço, sem plano para renovar.
 
-Quer ver o Wix do lado das outras opções? Veja a comparação completa: [Quanto custa fazer um site em 2026](/blog/quanto-custa-um-site).
+Quer ver o Wix do lado das outras opções? Veja a comparação completa: [Quanto custa fazer um site em 2026](/blog/quanto-custa-um-site/).
 
 ## Como fizemos essa pesquisa
 

@@ -4,6 +4,7 @@
 # Revisar junto com o artigo principal (quanto-custa-um-site): a cada 3 meses, próxima em 07/03/2027.
 # Jeito de escrever: cada subtítulo é a pergunta que a pessoa digita no Google; a 1ª frase já responde, com o número. A Selari aparece desde o topo, com conta honesta.
 titulo: "Quanto custa um domínio .com.br em 2026: R$ 40 por ano no Registro.br"
+tituloGoogle: "Quanto custa um domínio .com.br em 2026: R$ 40 por ano"
 curto: "Quanto custa um domínio .com.br em 2026"
 descricao: "Quanto custa registrar um .com.br no Registro.br, quanto sai pagando vários anos de uma vez, quem pode registrar, como pagar e o que acontece se não renovar. Valores conferidos em 8/12/2026."
 resposta: "Um domínio .com.br custa R$ 40 por ano no Registro.br, que registra todos os endereços .br. Pagando vários anos de uma vez sai mais barato: R$ 112 por 3 anos e R$ 364 por 10 anos. Pode registrar quem tem CPF ou CNPJ no Brasil. No site pronto da Selari (R$ 597, pago uma vez), o 1º ano do .com.br já está incluso, no seu nome e ligado ao site. Valores de 8/12/2026."
@@ -87,11 +88,11 @@ O que dá para guardar: a cobrança verdadeira vem do sistema do Registro.br, po
 
 | Plataforma | O que a página diz do domínio grátis |
 |---|---|
-| [Wix](/blog/quanto-custa-o-wix) | Cupom de 1 ano na 1ª compra de plano anual, para domínio comprado no Wix |
-| [Squarespace](/blog/quanto-custa-o-squarespace) | 1 ano grátis no plano anual; depois, renova na taxa normal |
-| [WordPress.com](/blog/quanto-custa-o-wordpress-com) | 1 ano grátis nos planos anuais; o mensal não dá |
-| [Hostinger](/blog/quanto-custa-a-hostinger) | Grátis por 1 ano |
-| [Google Sites](/blog/quanto-custa-o-google-sites) | Não vende domínio na conta pessoal: só liga um que você já tem |
+| [Wix](/blog/quanto-custa-o-wix/) | Cupom de 1 ano na 1ª compra de plano anual, para domínio comprado no Wix |
+| [Squarespace](/blog/quanto-custa-o-squarespace/) | 1 ano grátis no plano anual; depois, renova na taxa normal |
+| [WordPress.com](/blog/quanto-custa-o-wordpress-com/) | 1 ano grátis nos planos anuais; o mensal não dá |
+| [Hostinger](/blog/quanto-custa-a-hostinger/) | Grátis por 1 ano |
+| [Google Sites](/blog/quanto-custa-o-google-sites/) | Não vende domínio na conta pessoal: só liga um que você já tem |
 
 Registrando no Registro.br, no seu CPF ou CNPJ, o endereço fica com você. Se um dia trocar de plataforma, o .com.br vai junto: você só muda para onde ele aponta, sem pagar nada por isso.
 
@@ -108,7 +109,7 @@ Registrando no Registro.br, no seu CPF ou CNPJ, o endereço fica com você. Se u
 | Hostinger Premium | R$ 519,52 | R$ 599,52 | Você |
 | **Selari, site pronto** | **R$ 597** | **R$ 677** | **A Selari** |
 
-Todas as linhas somam o .com.br a R$ 40 por ano, pagando ano a ano. A conta completa de cada uma está em [Quanto custa fazer um site em 2026](/blog/quanto-custa-um-site).
+Todas as linhas somam o .com.br a R$ 40 por ano, pagando ano a ano. A conta completa de cada uma está em [Quanto custa fazer um site em 2026](/blog/quanto-custa-um-site/).
 
 **Na Selari, o 1º ano do .com.br já está no preço de R$ 597**, e a gente faz a parte chata:
 
