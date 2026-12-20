@@ -1,6 +1,9 @@
 Exemplo de site para salão (Urucum)
 Pasta: site/public/exemplos/salao. Fica fora do Google (noindex) e é aberto pela página /site-para-salao-de-beleza.
 
+- Contador: contador.js manda as visitas para o contador do exemplo de arquitetura, com o prefixo "salao".
+  Link para cada lead: https://selari.com.br/exemplos/salao/?r=nome-da-lead
+  Ver as visitas: node visitas.mjs salao (na pasta exemplo-arquitetura).
 - Animação: GSAP e Lenis, guardados em vendor/.
 - Gravar vídeo: abra com ?gravacao=1 (só anda quando o gravador chama window.__passo(ms)).
 - Trocar a foto do celular na página de salão: fotos/celular.webp (640x1313).
