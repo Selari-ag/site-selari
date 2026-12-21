@@ -1,6 +1,6 @@
 ---
 # Artigo do Registro.br (domínio .com.br), tema "preço". Dados: registro.br/ajuda/pagamento-de-dominio (tabela de preços "desde 2017", formas de pagamento, cobrança, o que acontece se não pagar), registro.br/dominio/regras e registro.br/dominio/processo-de-liberacao, lidos em 08/12/2026.
-# Os valores das plataformas na tabela "domínio + site" são dos outros artigos da série (coleta de 07/12, conferida em 08/12/2026).
+# Os valores das plataformas na tabela "domínio + site" são dos outros artigos da série (coleta de 07/12, conferida em 08/12/2026; Hostinger atualizada em 21/12/2026).
 # Revisar junto com o artigo principal (quanto-custa-um-site): a cada 3 meses, próxima em 07/03/2027.
 # Jeito de escrever: cada subtítulo é a pergunta que a pessoa digita no Google; a 1ª frase já responde, com o número. A Selari aparece desde o topo, com conta honesta.
 titulo: "Quanto custa um domínio .com.br em 2026: R$ 40 por ano no Registro.br"
@@ -9,6 +9,7 @@ curto: "Quanto custa um domínio .com.br em 2026"
 descricao: "Quanto custa registrar um .com.br no Registro.br, quanto sai pagando vários anos de uma vez, quem pode registrar, como pagar e o que acontece se não renovar. Valores conferidos em 8/12/2026."
 resposta: "Um domínio .com.br custa R$ 40 por ano no Registro.br, que registra todos os endereços .br. Pagando vários anos de uma vez sai mais barato: R$ 112 por 3 anos e R$ 364 por 10 anos. Pode registrar quem tem CPF ou CNPJ no Brasil. No site pronto da Selari (R$ 597, pago uma vez), o 1º ano do .com.br já está incluso, no seu nome e ligado ao site. Valores de 8/12/2026."
 publicado: 2026-12-08
+atualizado: 2026-12-21
 coleta: 2026-12-08
 tema: preco
 dados: /dados/precos-sites-2026-12.csv
@@ -98,7 +99,7 @@ Registrando no Registro.br, no seu CPF ou CNPJ, o endereço fica com você. Se u
 
 ## Domínio + site: quanto custa tudo?
 
-**De R$ 40 a R$ 519,52 no 1º ano, se você mesmo montar o site.** O domínio sozinho não mostra nada: ele é só o endereço. Para alguém ver o seu negócio, ele precisa apontar para um site.
+**De R$ 40 a R$ 567,52 no 1º ano, se você mesmo montar o site.** O domínio sozinho não mostra nada: ele é só o endereço. Para alguém ver o seu negócio, ele precisa apontar para um site.
 
 | Domínio .com.br + | 1º ano | 3 anos | Quem monta |
 |---|---|---|---|
@@ -106,7 +107,7 @@ Registrando no Registro.br, no seu CPF ou CNPJ, o endereço fica com você. Se u
 | WordPress.com Pessoal | R$ 184 | R$ 552 | Você |
 | Wix Inicial | R$ 220 | R$ 660 | Você |
 | Squarespace Básico | R$ 508 | R$ 1.524 | Você |
-| Hostinger Premium | R$ 519,52 | R$ 599,52 | Você |
+| Hostinger Premium | R$ 567,52 | R$ 647,52 | Você |
 | **Selari, site pronto** | **R$ 597** | **R$ 677** | **A Selari** |
 
 Todas as linhas somam o .com.br a R$ 40 por ano, pagando ano a ano. A conta completa de cada uma está em [Quanto custa fazer um site em 2026](/blog/quanto-custa-um-site/).
@@ -123,5 +124,5 @@ Se você já tem um .com.br, a gente usa o seu.
 
 - **Onde:** só nas páginas oficiais do Registro.br: [preços e pagamento](https://registro.br/ajuda/pagamento-de-dominio/), [regras do domínio](https://registro.br/dominio/regras/) e [processo de liberação](https://registro.br/dominio/processo-de-liberacao/).
 - **Quando:** lemos em 8 de dezembro de 2026. Na coleta de 7 de dezembro, o valor de R$ 40 aparecia só na descrição do site; no dia 8, achamos a tabela completa na Ajuda do Registro.br.
-- **Plataformas:** os valores da tabela "domínio + site" vêm dos nossos artigos de cada plataforma, conferidos em 8/12/2026.
+- **Plataformas:** os valores da tabela "domínio + site" vêm dos nossos artigos de cada plataforma, conferidos em 8/12/2026 (a Hostinger, em 21/12/2026).
 - **Quem fez:** a Selari, que vende sites para pequenos negócios. Por isso o nosso preço aparece separado, no fim.

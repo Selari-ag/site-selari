@@ -1,35 +1,36 @@
 ---
 # Artigo principal do tema "preço". Dados: conteudo-selari/01-coleta-e-calculo.md (coleta de 07/12/2026).
-# Próxima revisão: 1ª semana de jan/2027 (fim da Black Friday da Hostinger) e depois a cada 3 meses (07/03/2027).
+# Hostinger atualizada em 21/12/2026 (R$ 10,99, fim da Black Friday). Próxima revisão: 07/03/2027, depois a cada 3 meses.
 # Jeito de escrever (igual AbacatePay): cada subtítulo é a pergunta que a pessoa digita no Google; a 1ª frase já responde, com o número.
-titulo: "Quanto custa fazer um site em 2026: de R$ 40 a R$ 520 no 1º ano"
-tituloGoogle: "Quanto custa fazer um site em 2026: de R$ 40 a R$ 520"
+titulo: "Quanto custa fazer um site em 2026: de R$ 40 a R$ 568 no 1º ano"
+tituloGoogle: "Quanto custa fazer um site em 2026: de R$ 40 a R$ 568"
 curto: "Quanto custa fazer um site em 2026"
-descricao: "Quanto custa fazer um site simples com endereço .com.br no Wix, Hostinger, WordPress.com, Squarespace e Google Sites. Valores conferidos em 7/12/2026."
-resposta: "Fazer um site simples com endereço .com.br custa de R$ 40 a R$ 520 no primeiro ano, se você mesmo montar no Wix, Hostinger, WordPress.com, Squarespace ou Google Sites. Em 3 anos, fica entre R$ 120 e R$ 1.524. Os valores foram conferidos nos sites oficiais em 7/12/2026. Um site pronto da Selari sai R$ 597 pagos uma vez: R$ 677 em 3 anos, e você não monta nada."
+descricao: "Quanto custa fazer um site simples com endereço .com.br no Wix, Hostinger, WordPress.com, Squarespace e Google Sites. Valores conferidos em dezembro de 2026."
+resposta: "Fazer um site simples com endereço .com.br custa de R$ 40 a R$ 568 no primeiro ano, se você mesmo montar no Wix, Hostinger, WordPress.com, Squarespace ou Google Sites. Em 3 anos, fica entre R$ 120 e R$ 1.524. Os valores foram conferidos nos sites oficiais em dezembro de 2026. Um site pronto da Selari sai R$ 597 pagos uma vez: R$ 677 em 3 anos, e você não monta nada."
 publicado: 2026-12-07
+atualizado: 2026-12-21
 coleta: 2026-12-07
 tema: preco
 dados: /dados/precos-sites-2026-12.csv
 rascunho: false
 perguntas:
   - pergunta: "Quanto custa um site simples?"
-    resposta: "Um site simples, de uma página, com endereço .com.br custa de R$ 184 a R$ 520 no 1º ano nas plataformas pagas (Wix, Hostinger, WordPress.com e Squarespace), se você mesmo montar. Feito pela Selari, sai R$ 597, pago uma vez. Valores de 7/12/2026."
+    resposta: "Um site simples, de uma página, com endereço .com.br custa de R$ 184 a R$ 568 no 1º ano nas plataformas pagas (Wix, Hostinger, WordPress.com e Squarespace), se você mesmo montar. Feito pela Selari, sai R$ 597, pago uma vez. Valores de dezembro de 2026."
   - pergunta: "Quanto custa manter um site por mês?"
-    resposta: "Nas plataformas, de R$ 9,99 a R$ 40,90 por mês nos planos mais baratos, mas quase sempre cobrado o ano todo (ou vários anos) de uma vez. Mais R$ 40 por ano do endereço .com.br. No plano Página da Selari não tem mensalidade: só o endereço, R$ 40 por ano, a partir do 2º ano."
+    resposta: "Nas plataformas, de R$ 10,99 a R$ 40,90 por mês nos planos mais baratos, mas quase sempre cobrado o ano todo (ou vários anos) de uma vez. Mais R$ 40 por ano do endereço .com.br. No plano Página da Selari não tem mensalidade: só o endereço, R$ 40 por ano, a partir do 2º ano."
   - pergunta: "O Wix é de graça?"
     resposta: "Para usar o seu próprio endereço, não. O plano mais barato do Wix com domínio próprio, o Inicial, custa R$ 15 por mês, pago o ano todo de uma vez: R$ 180. Com o .com.br, o 1º ano sai R$ 220 (valores de 7/12/2026)."
   - pergunta: "O domínio grátis das plataformas vale para .com.br?"
     resposta: "Nenhuma página de preço que lemos em 7/12/2026 confirma isso. Wix, Hostinger, WordPress.com e Squarespace dão domínio grátis no 1º ano, mas citam .com, .net e .org, ou não dizem quais. Por isso a nossa conta soma o .com.br do Registro.br, R$ 40 por ano, em todas."
   - pergunta: "Quanto custa um site para pequena empresa?"
-    resposta: "Se você mesmo montar, de R$ 40 a R$ 520 no 1º ano. Se quiser o site pronto, feito por alguém, a Selari cobra R$ 597 uma vez pelo site de uma página, com o endereço .com.br do 1º ano e a hospedagem inclusos."
+    resposta: "Se você mesmo montar, de R$ 40 a R$ 568 no 1º ano. Se quiser o site pronto, feito por alguém, a Selari cobra R$ 597 uma vez pelo site de uma página, com o endereço .com.br do 1º ano e a hospedagem inclusos."
 ---
 
 *Pesquisa feita pela Selari, que também vende sites. Nosso preço aparece na última linha da tabela e não entra na faixa do título. Quer o site pronto? Veja [quanto custa um site feito por alguém](#quanto-custa-um-site-pronto-feito-por-alguém).*
 
 ## Quanto custa fazer um site?
 
-**De R$ 40 a R$ 520 no 1º ano, e de R$ 120 a R$ 1.524 em 3 anos**, para um site simples com endereço .com.br que você mesmo monta.
+**De R$ 40 a R$ 568 no 1º ano, e de R$ 120 a R$ 1.524 em 3 anos**, para um site simples com endereço .com.br que você mesmo monta.
 
 | Onde fazer | Plano mais barato | Paga no 1º ano | Paga em 3 anos | Fonte |
 |---|---|---|---|---|
@@ -38,7 +39,7 @@ perguntas:
 | Wix | Inicial | R$ 220 | R$ 660 ² | [wix.com](https://pt.wix.com/pricing) |
 | Google Sites + Workspace | Business Starter | R$ 432,64 ³ | R$ 1.494,24 | [Google Workspace](https://workspace.google.com/intl/pt-BR/pricing) |
 | Squarespace | Básico | R$ 508 | R$ 1.524 ² | [squarespace.com](https://pt.squarespace.com/precos) |
-| Hostinger | Premium | R$ 519,52 ³ ⁴ | R$ 599,52 | [hostinger.com](https://www.hostinger.com/br/criador-de-sites) |
+| Hostinger | Premium | R$ 567,52 ³ ⁴ | R$ 647,52 | [hostinger.com](https://www.hostinger.com/br/criador-de-sites) |
 | **Selari, site pronto** ⁵ | **Página** | **R$ 597** | **R$ 677** | [selari.com.br](/#preco) |
 
 Todos os valores já somam o endereço .com.br, R$ 40 por ano no [Registro.br](https://registro.br/) ([veja quanto custa o .com.br](/blog/quanto-custa-um-dominio-com-br/)). Quer o detalhe de uma delas? Veja quanto custa [o Wix](/blog/quanto-custa-o-wix/), [a Hostinger](/blog/quanto-custa-a-hostinger/), [o WordPress.com](/blog/quanto-custa-o-wordpress-com/), [o Squarespace](/blog/quanto-custa-o-squarespace/) e [o Google Sites](/blog/quanto-custa-o-google-sites/).
@@ -46,7 +47,7 @@ Todos os valores já somam o endereço .com.br, R$ 40 por ano no [Registro.br](h
 1. O Google Sites não cobra nada. Você paga só o endereço .com.br.
 2. O site não mostra quanto custa renovar. Repetimos o preço de hoje.
 3. Preço de promoção. Depois sobe (veja abaixo).
-4. A Hostinger só vende esse preço em 4 anos pagos de uma vez: R$ 479,52.
+4. A Hostinger só vende esse preço em 4 anos pagos de uma vez: R$ 527,52.
 5. Feito pela Selari, sem você montar nada. Pago uma vez, com o 1º ano do endereço incluso. Não entra na faixa do título.
 
 ## Dá para fazer um site de graça?
@@ -78,7 +79,7 @@ Se você escolher pagar mês a mês, fica mais caro: o WordPress.com passa de R$
 
 | Onde | Preço de promoção | Preço depois |
 |---|---|---|
-| Hostinger | R$ 9,99 por mês (Black Friday) | R$ 38,99 por mês |
+| Hostinger | R$ 10,99 por mês | R$ 38,99 por mês |
 | Google Workspace | R$ 32,72 por mês no 1º ano | R$ 40,90 por mês |
 | WordPress.com | R$ 12 por mês | R$ 12 por mês (não sobe) |
 
@@ -97,7 +98,7 @@ Em 3 anos, isso dá R$ 677. Veja como fica do lado das outras opções:
 | Onde | Paga em 3 anos | Quem faz o site |
 |---|---|---|
 | WordPress.com | R$ 552 | Você |
-| Hostinger | R$ 599,52 | Você |
+| Hostinger | R$ 647,52 | Você |
 | Wix | R$ 660 | Você |
 | **Selari** | **R$ 677** | **A Selari** |
 | Google Sites + Workspace | R$ 1.494,24 | Você |
@@ -166,7 +167,7 @@ Na Selari, as 9 tarefas já estão no preço de R$ 597.
 ## Como fizemos essa pesquisa
 
 - **O que comparamos:** Wix, Hostinger, WordPress.com, Squarespace, Google Sites e o endereço .com.br no Registro.br. São plataformas que qualquer pessoa contrata sozinha, sem programador.
-- **Quando:** todos os valores foram conferidos em 7 de dezembro de 2026.
+- **Quando:** todos os valores foram conferidos em 7 de dezembro de 2026. A Hostinger foi conferida de novo em 21 de dezembro de 2026, quando a entrada passou de R$ 9,99 para R$ 10,99 por mês.
 - **Onde:** só nas páginas oficiais de preço de cada empresa, em reais. Os links estão na primeira tabela.
 - **Qual plano:** o mais barato de cada uma que deixa usar o seu próprio endereço.
 - **Como fizemos a conta:** 1º ano é o que sai do bolso nos primeiros 12 meses, plano mais endereço. 3 anos é o plano dos 3 anos mais 3 anos de endereço. Quando a página não mostra a renovação, repetimos o preço de hoje.
