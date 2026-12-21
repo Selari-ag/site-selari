@@ -29,7 +29,7 @@ const blocos = [
   { classe: '', topo: 'Convênio', titulo: 'Convênio ou particular', texto: 'Quais convênios aceita e se emite <b>recibo para reembolso</b>.', ic: ic.cartao, pilula: 'Reembolso', x: -220, y: 340, g: 24, luz: lua },
   { classe: '', topo: 'Consulta', titulo: 'Como é a consulta', texto: 'Duração, retorno, plano alimentar. <b>Menos pergunta repetida</b> no WhatsApp.', ic: ic.relogio, pilula: 'Retorno incluso?', x: 260, y: 300, g: -34, luz: amarelo },
   { classe: '', topo: 'Confiança', titulo: 'Formação e CRN', texto: 'Especializações e o <b>número do CRN à vista</b> para quem ainda não conhece você.', ic: ic.selo, pilula: 'CRN', x: -300, y: 260, g: 30, luz: amarelo },
-  { classe: '', topo: 'Agendamento', titulo: 'Agendar sem sair do site', texto: 'Botão do WhatsApp com a mensagem pronta em todo o site. No Crescimento, <b>agenda online</b> no próprio site.', ic: ic.conversa, pilula: 'WhatsApp ou agenda', x: 320, y: 280, g: -26, luz: lua },
+  { classe: '', topo: 'Agendamento', titulo: 'Agendar sem sair do site', texto: 'Botão do WhatsApp com a <b>mensagem pronta</b> em todo o site.', ic: ic.conversa, pilula: 'WhatsApp', x: 320, y: 280, g: -26, luz: lua },
 ];
 
 const duvidas = [
@@ -43,7 +43,7 @@ const duvidas = [
   },
   {
     pergunta: 'Já tenho Instagram e Linktree. Preciso de site?',
-    resposta: 'O Instagram é ótimo para quem já segue você. Quem pesquisa "nutricionista" no Google normalmente vê sites e o mapa com perfis de empresa. O site e o perfil no Google colocam você ali, e o site fica com a cara do seu Instagram.',
+    resposta: 'O Instagram é ótimo para quem já segue você. Quem pesquisa "nutricionista" no Google normalmente vê sites e o mapa com perfis de empresa. O site coloca você ali, e o site fica com a cara do seu Instagram.',
   },
   {
     pergunta: 'O meu site vai ser escuro como o da Selari?',
@@ -55,7 +55,7 @@ const duvidas = [
   },
   {
     pergunta: 'Quanto custa?',
-    resposta: 'No Presença, R$ 400 para criar o site e R$ 129 por mês, com a primeira mensalidade 30 dias depois do site no ar. Se preferir pagar uma vez só, a Página custa R$ 597: R$ 297 no Pix para começar e R$ 300 com o site no ar.',
+    resposta: 'R$ 597 pagos uma vez: R$ 297 no Pix para começar e R$ 300 com o site no ar. Sem mensalidade.',
   },
 ];
 
@@ -90,9 +90,9 @@ const dadosServico = {
         <p class="hero-sub">Seu site com a cara do seu Instagram, no Google e com agendamento pelo WhatsApp. Pronto em até 3 dias úteis.</p>
         <div class="acoes">
           <a class="btn btn-principal" data-zap="nutri-hero" href={zap(msg)} target="_blank" rel="noopener">Quero meu site</a>
-          <a class="btn btn-sec" href="#preco">Ver planos</a>
+          <a class="btn btn-sec" href="#preco">Ver preço</a>
         </div>
-        <p class="seguranca">R$ 400 de entrada e R$ 129/mês, ou R$ 597 pagos uma vez.</p>
+        <p class="seguranca">R$ 597 pagos uma vez, sem mensalidade.</p>
       </div>
       <figure class="nutri-vitrine">
         <a href="https://nutricionistacamilakutzner.com/" target="_blank" rel="noopener"><picture><source type="image/avif" srcset="/exemplos/camila-kutzner-560.avif 560w, /exemplos/camila-kutzner-1120.avif 1120w" sizes="(max-width: 900px) 92vw, 520px" /><img src="/exemplos/camila-kutzner.webp" width="1120" height="700" decoding="async" fetchpriority="high" alt="Site da nutricionista Camila Kutzner, de Joinville, feito pela Selari" /></picture></a>
@@ -134,7 +134,7 @@ const dadosServico = {
           <li><b>Sem depoimento de resultado.</b> Os conselhos regionais tratam depoimento de paciente sobre emagrecimento como propaganda. O site mostra quem você é e como atende.</li>
           <li><b>CRN à vista.</b> Seu nome e o número do CRN aparecem no site, como pede a profissão.</li>
         </ul>
-        <p class="nutri-nota">O CFN está revisando o Código de Ética. Quando as regras mudarem, a gente ajusta o seu site: no Presença, entra nas alterações do mês.</p>
+        <p class="nutri-nota">O CFN está revisando o Código de Ética. Quando as regras mudarem, a gente avisa e ajusta o seu site (conta como uma alteração).</p>
       </div>
     </div>
   </section>

@@ -133,11 +133,11 @@
       calcZap.href = zapBase + encodeURIComponent('Oi, vi o site da Selari e quero o meu. Meu Instagram é @');
       return;
     }
-    var q = Math.ceil(129 / v); // mensalidade do Presença
+    var q = Math.ceil(597 / v); // preço do site, pago uma vez
     n.textContent = q;
-    frase.textContent = q === 1 ? 'atendimento por mês paga a mensalidade do seu site.' : 'atendimentos por mês pagam a mensalidade do seu site.';
+    frase.textContent = q === 1 ? 'atendimento paga o seu site.' : 'atendimentos pagam o seu site.';
     // Botão no momento de maior vontade: repete o número da pessoa
-    calcZap.href = zapBase + encodeURIComponent('Oi, vi no site da Selari que ' + q + (q === 1 ? ' atendimento por mês paga' : ' atendimentos por mês pagam') + ' a mensalidade do site. Quero o meu. Meu Instagram é @');
+    calcZap.href = zapBase + encodeURIComponent('Oi, vi no site da Selari que ' + q + (q === 1 ? ' atendimento paga' : ' atendimentos pagam') + ' o site. Quero o meu. Meu Instagram é @');
   }
   campo.addEventListener('input', function () { calcula(); [].forEach.call(document.querySelectorAll('.atalhos button'), function (b) { b.classList.remove('ativo'); }); });
   [].forEach.call(document.querySelectorAll('.atalhos button'), function (b) {

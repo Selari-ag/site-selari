@@ -35,23 +35,21 @@ const dadosGoogle = {
   '@type': 'ProfessionalService',
   name: 'Selari',
   url: 'https://selari.com.br/',
-  description: 'Criação de site para pequenos negócios: site com a cara do Instagram, perfil no Google e botão de WhatsApp, pronto em 3 dias úteis.',
+  description: 'Criação de site para pequenos negócios: site com a cara do Instagram, pronto para o Google e com botão de WhatsApp, pronto em 3 dias úteis.',
   image: 'https://selari.com.br/og.jpg',
   telephone: '+' + whatsapp,
   sameAs: ['https://www.instagram.com/selari.ag/'],
   areaServed: { '@type': 'Country', name: 'Brasil' },
-  priceRange: 'R$ 129 a R$ 600',
+  priceRange: 'R$ 597',
   makesOffer: [
-    reais(400, 'Plano Presença', 'Site, hospedagem, domínio, perfil no Google e até 2 alterações por mês. A primeira mensalidade vence 30 dias depois do site no ar.', 129),
     reais(597, 'Página', 'Site de uma página, pago uma vez, sem mensalidade. Domínio do 1º ano e hospedagem inclusos.'),
-    reais(600, 'Plano Crescimento', 'Tudo do Presença, agendamento online, pedido de avaliação no Google e até 4 alterações por mês.', 249),
   ],
 };
 ---
 <Base
   abertura
   titulo="Criação de site para pequenos negócios | Selari"
-  descricao="Site com a cara do seu Instagram, seu negócio no Google e WhatsApp a um clique. R$ 400 de entrada e R$ 129/mês, ou R$ 597 uma vez. Pronto em 3 dias úteis."
+  descricao="Site com a cara do seu Instagram, pronto para o Google e com WhatsApp a um clique. R$ 597 pagos uma vez, sem mensalidade. Pronto em 3 dias úteis."
 >
   <script slot="cabeca" type="application/ld+json" set:html={JSON.stringify(dadosGoogle)} />
   <div class="ceu" id="ceu" aria-hidden="true"></div>

@@ -88,4 +88,4 @@ Depois de no ar, ainda falta o que a IA não faz: trocar as fotos pelas suas, cr
 - A IA muda de resposta de um dia para o outro. Outra pessoa, com outro pedido, pode receber outro resultado.
 - Não testamos os planos pagos do ChatGPT nem outras ferramentas de IA.
 
-Prefere receber o site pronto, no seu endereço e ligado ao Google? A Selari faz em até 3 dias úteis. Veja um [exemplo de site para salão de beleza](/site-para-salao-de-beleza/).
+Prefere receber o site pronto, no seu endereço e pronto para o Google? A Selari faz em até 3 dias úteis. Veja um [exemplo de site para salão de beleza](/site-para-salao-de-beleza/).

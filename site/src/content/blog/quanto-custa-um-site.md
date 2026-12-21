@@ -133,7 +133,7 @@ Ninguém pode garantir o primeiro lugar no Google, e a gente também não promet
 
 **A primeira mudança é grátis, sem prazo. As próximas custam R$ 80 cada.** Mudança é trocar preço, horário, texto ou foto, e você pede pelo WhatsApp. Na plataforma, você mesmo muda quando quiser, sem pagar.
 
-O perfil da empresa no Google, aquele que aparece no Maps, não entra no site de R$ 597. Se você quer alguém cuidando dele e mudando o site todo mês, existem os planos mensais: Presença (R$ 400 de entrada e R$ 129 por mês, até 2 mudanças por mês) e Crescimento (R$ 600 de entrada e R$ 249 por mês, até 4).
+O perfil da empresa no Google, aquele que aparece no Maps, não entra no site de R$ 597: você cria e cuida dele de graça, no próprio Google, e põe nele o link do site.
 
 ## O site fica no meu nome?
 
@@ -141,7 +141,7 @@ O perfil da empresa no Google, aquele que aparece no Maps, não entra no site de
 
 Quando o endereço vem "grátis" com a plataforma, é ela quem registra. Vale conferir em nome de quem ele fica e quanto custa renovar depois do 1º ano. Já o site montado numa plataforma fica dentro dela: antes de contratar, veja na ajuda se dá para levar o site para outro lugar.
 
-Na Selari, o site é seu, mesmo se você cancelar um plano mensal.
+Na Selari, o site e o endereço são seus.
 
 Quer ver um pronto antes de decidir? Abra o [exemplo de site para salão de beleza](/site-para-salao-de-beleza/).
 

@@ -1,14 +1,12 @@
 # Selari
 
-> A Selari faz site para pequenos negócios no Brasil: um site de uma página com a cara do Instagram do negócio, o perfil de empresa no Google configurado e o botão de WhatsApp. O site fica pronto em até 3 dias úteis e é sempre do cliente. Atendimento todo pelo WhatsApp.
+> A Selari faz site para pequenos negócios no Brasil: um site de uma página com a cara do Instagram do negócio, pronto para o Google e com o botão de WhatsApp, por R$ 597 pagos uma vez, sem mensalidade. O site fica pronto em até 3 dias úteis e é sempre do cliente. Atendimento todo pelo WhatsApp.
 
-A Selari é feita para profissionais e pequenos comércios que hoje dependem só do Instagram ou de um Linktree: nutricionistas, clínicas de estética, psicólogos, dentistas, advogados, barbearias, salões de beleza, personal trainers, fisioterapeutas e veterinários. O cliente manda o Instagram, fotos e informações pelo WhatsApp; a Selari monta o site, coloca o negócio no Google e cuida do site todo mês.
+A Selari é feita para profissionais e pequenos comércios que hoje dependem só do Instagram ou de um Linktree: nutricionistas, clínicas de estética, psicólogos, dentistas, advogados, barbearias, salões de beleza, personal trainers, fisioterapeutas e veterinários. O cliente manda o Instagram, fotos e informações pelo WhatsApp; a Selari monta o site e, depois, faz as mudanças que o cliente pedir.
 
 ## Planos e preços (em reais)
 
 - Página: R$ 597, pago uma vez (R$ 297 para começar e R$ 300 com o site no ar). Site de uma página feito para celular, com serviços, fotos, mapa e botão de WhatsApp. Domínio do 1º ano incluso; hospedagem inclusa enquanto o site estiver com a Selari. 1 alteração grátis depois que o site vai ao ar, sem prazo; as próximas, R$ 80 cada (alteração é trocar preço, horário, texto ou foto). Sem mensalidade.
-- Presença: R$ 400 para criar o site e R$ 129 por mês. A primeira mensalidade vence 30 dias depois do site no ar. Inclui tudo da Página, até 2 alterações por mês, perfil no Google configurado e atualizado, backup, site sempre no ar e relatório de visitas todo mês. Fidelidade de 6 meses.
-- Crescimento: R$ 600 para criar o site e R$ 249 por mês. Inclui tudo do Presença, até 4 alterações por mês, agendamento online no site e pedido de avaliação no Google depois do atendimento. Fidelidade de 6 meses.
 - Sob medida: loja virtual (Nuvemshop ou Shopify), painel interno, integração entre ferramentas ou site com várias páginas. Escopo fechado por escrito antes de começar; projetos grandes são entregues em fases. Preço sob consulta.
 
 ## Como funciona
@@ -19,9 +17,9 @@ A Selari é feita para profissionais e pequenos comércios que hoje dependem só
 
 ## Dúvidas comuns
 
-- O site é do cliente? Sim. Se cancelar, o site continua dele e passa para a conta dele.
-- O domínio fica no nome de quem? Sempre no nome do cliente. Nos planos com mensalidade está incluso; na Página, o 1º ano está incluso e a renovação custa cerca de R$ 40 por ano.
-- Tem fidelidade? Nos planos com mensalidade, 6 meses. Se cancelar antes, paga a diferença da entrada ou 2 mensalidades, o que for menor. Depois, cancela com 30 dias de aviso.
+- O site é do cliente? Sim. Se quiser levar o site para outro lugar, a Selari passa para a conta dele.
+- O domínio fica no nome de quem? Sempre no nome do cliente. O 1º ano está incluso e a renovação custa cerca de R$ 40 por ano.
+- Tem mensalidade ou fidelidade? Não. O site é pago uma vez.
 - Quem escreve os textos? A Selari organiza os textos a partir do Instagram e das informações do cliente. Texto escrito do zero entra no sob medida.
 - A Selari promete primeiro lugar no Google? Não. O site sai pronto para o Google encontrar; a posição depende de outros fatores, como a concorrência na cidade.
 

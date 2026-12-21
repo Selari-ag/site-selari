@@ -23,7 +23,7 @@ perguntas:
   - pergunta: "Quanto custa o Google Sites com .com.br em 3 anos?"
     resposta: "R$ 120: são R$ 40 por ano do endereço no Registro.br. Com o Google Workspace Starter, a conta sobe para R$ 1.494,24 em 3 anos."
   - pergunta: "Vale mais a pena o Google Sites ou pagar alguém para fazer o site?"
-    resposta: "No preço, o Google Sites ganha: R$ 120 em 3 anos, contra R$ 677 do site pronto da Selari. A diferença, R$ 557 em 3 anos, é o que custa alguém fazer tudo por você: textos, fotos, visual, endereço ligado e perfil no Google, pronto em até 3 dias úteis."
+    resposta: "No preço, o Google Sites ganha: R$ 120 em 3 anos, contra R$ 677 do site pronto da Selari. A diferença, R$ 557 em 3 anos, é o que custa alguém fazer tudo por você: textos, fotos, visual e endereço ligado, pronto em até 3 dias úteis."
 ---
 
 *Pesquisa feita pela Selari, que também vende sites. Quer ver o Google Sites lado a lado com um site pronto? Vá direto para [Google Sites ou site pronto](#google-sites-ou-site-pronto-o-que-compensa).*
@@ -122,7 +122,7 @@ Se você gosta de mexer nisso e tem tempo, o Google Sites é a forma mais barata
 | Pronto para o Google | Você configura | A Selari configura |
 | Mudar algo depois | Você mesmo, sem pagar | 1ª mudança grátis; depois, R$ 80 cada |
 
-O Google Sites ganha em três coisas: é a opção mais barata que existe, é do Google e você muda o site quando quiser, sem pagar. A Selari ganha no trabalho: alguém faz o site por você, com visual feito para o seu negócio, endereço ligado e perfil no Google, pronto em dias. Do 2º ano em diante, os dois custam a mesma coisa: R$ 40 por ano do endereço.
+O Google Sites ganha em três coisas: é a opção mais barata que existe, é do Google e você muda o site quando quiser, sem pagar. A Selari ganha no trabalho: alguém faz o site por você, com visual feito para o seu negócio e endereço ligado, pronto em dias. Do 2º ano em diante, os dois custam a mesma coisa: R$ 40 por ano do endereço.
 
 Quer ver o Google Sites do lado das outras opções? Veja a comparação completa: [Quanto custa fazer um site em 2026](/blog/quanto-custa-um-site/).
 

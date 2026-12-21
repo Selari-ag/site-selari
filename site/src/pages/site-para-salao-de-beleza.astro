@@ -28,7 +28,7 @@ const blocos = [
   { classe: '', topo: 'Preço', titulo: 'Quanto custa', texto: 'Preço fixo, "a partir de" ou sob avaliação. <b>Você escolhe</b>, serviço por serviço.', ic: ic.etiqueta, pilula: 'A partir de...', x: -220, y: 340, g: 24, luz: lua },
   { classe: '', topo: 'Endereço', titulo: 'Onde fica e quando abre', texto: 'Endereço, mapa, estacionamento e <b>se abre segunda ou feriado</b>.', ic: ic.relogio, pilula: 'Abre hoje?', x: 260, y: 300, g: -34, luz: amarelo },
   { classe: '', topo: 'Equipe', titulo: 'Quem vai atender', texto: 'Cada profissional com foto e <b>o que faz de melhor</b>.', ic: ic.pessoas, pilula: 'Quem faz cachos?', x: -300, y: 260, g: 30, luz: amarelo },
-  { classe: '', topo: 'Horário marcado', titulo: 'Marcar sem enrolação', texto: 'WhatsApp com a mensagem pronta. No Crescimento, <b>agenda online</b> no próprio site.', ic: ic.conversa, pilula: 'WhatsApp ou agenda', x: 320, y: 280, g: -26, luz: lua },
+  { classe: '', topo: 'Horário marcado', titulo: 'Marcar sem enrolação', texto: 'Botão do WhatsApp com a <b>mensagem pronta</b>: a cliente escolhe o serviço e chama.', ic: ic.conversa, pilula: 'WhatsApp', x: 320, y: 280, g: -26, luz: lua },
 ];
 
 const duvidas = [
@@ -46,7 +46,7 @@ const duvidas = [
   },
   {
     pergunta: 'A cliente consegue marcar horário pelo site?',
-    resposta: 'Consegue. Na Página e no Presença, o botão abre o seu WhatsApp com a mensagem já escrita. No Crescimento, o site tem agendamento online.',
+    resposta: 'Consegue. O botão abre o seu WhatsApp com a mensagem já escrita, e você confirma o horário por lá.',
   },
   {
     pergunta: 'Atendo sozinha, em casa ou em um espaço alugado. Serve para mim?',
@@ -58,11 +58,11 @@ const duvidas = [
   },
   {
     pergunta: 'E quando o preço ou a equipe mudar?',
-    resposta: 'Você manda no WhatsApp e a gente troca. No Presença são até 2 alterações por mês e no Crescimento, até 4. Na Página, a primeira alteração depois que o site vai ao ar é grátis e as próximas custam R$ 80 cada.',
+    resposta: 'Você manda no WhatsApp e a gente troca. A primeira alteração depois que o site vai ao ar é grátis e as próximas custam R$ 80 cada.',
   },
   {
     pergunta: 'Quanto custa um site para salão de beleza?',
-    resposta: 'Na Selari, R$ 597 pagos uma vez na Página: R$ 297 no Pix para começar e R$ 300 com o site no ar. No Presença, R$ 400 para criar o site e R$ 129 por mês, com a primeira mensalidade 30 dias depois do site no ar.',
+    resposta: 'Na Selari, R$ 597 pagos uma vez: R$ 297 no Pix para começar e R$ 300 com o site no ar. Sem mensalidade.',
   },
 ];
 
@@ -82,7 +82,6 @@ const dadosServico = {
   audience: { '@type': 'Audience', audienceType: 'Salões de beleza' },
   offers: [
     { '@type': 'Offer', name: 'Página', price: '597.00', priceCurrency: 'BRL', url: 'https://selari.com.br/site-para-salao-de-beleza#preco' },
-    { '@type': 'Offer', name: 'Presença', url: 'https://selari.com.br/site-para-salao-de-beleza#preco', description: 'R$ 400 para criar o site e R$ 129 por mês.', priceCurrency: 'BRL', price: '129.00', priceSpecification: { '@type': 'UnitPriceSpecification', price: '129.00', priceCurrency: 'BRL', unitText: 'mês' } },
   ],
 };
 const dadosCaminho = {
@@ -96,7 +95,7 @@ const dadosCaminho = {
 ---
 <Base
   titulo="Site para salão de beleza: exemplo e preços | Selari"
-  descricao="Veja um exemplo de site para salão de beleza, com serviços, preços e horário pelo WhatsApp. R$ 597 uma vez, ou R$ 400 + R$ 129/mês. Pronto em até 3 dias úteis."
+  descricao="Veja um exemplo de site para salão de beleza, com serviços, preços e horário pelo WhatsApp. R$ 597 pagos uma vez, sem mensalidade. Pronto em até 3 dias úteis."
   imagem="/og-salao.jpg"
   imagemAlt="Exemplo de site para salão de beleza feito pela Selari"
 >
@@ -112,9 +111,9 @@ const dadosCaminho = {
         <p class="hero-sub">Seus serviços, preços e fotos em um site com a cara do seu Instagram. A cliente escolhe e chama no WhatsApp. Pronto em até 3 dias úteis.</p>
         <div class="acoes">
           <a class="btn btn-principal" data-zap="salao-hero" href={zap(msg)} target="_blank" rel="noopener">Quero o site do salão</a>
-          <a class="btn btn-sec" href="#preco">Ver planos</a>
+          <a class="btn btn-sec" href="#preco">Ver preço</a>
         </div>
-        <p class="seguranca">R$ 400 de entrada e R$ 129/mês, ou R$ 597 pagos uma vez.</p>
+        <p class="seguranca">R$ 597 pagos uma vez, sem mensalidade.</p>
       </div>
       <figure class="salao-vitrine">
         <a class="celular" href="/exemplos/salao/" target="_blank" rel="noopener" aria-label="Abrir o exemplo de site para salão">

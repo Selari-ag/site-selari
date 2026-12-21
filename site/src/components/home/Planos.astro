@@ -1,20 +1,20 @@
 ---
 import { zap } from '../../data/site';
 // Planos (substitui a antiga seção de preço; mantém o id="preco" para o botão "Ver planos" do topo).
-// Três cards em leque ligados ao scroll: descendo, o leque abre; subindo, fecha atrás do Presença.
+// Um card só (a Página). O leque ligado ao scroll fica pronto para quando houver mais de um plano.
 // Valores vêm do doc "Escada de produtos e planos". Mudou preço? Muda aqui e no schema da index.astro.
 const ok = '<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ok"/></svg>';
 ---
 <section id="preco" class="planos-sec" aria-labelledby="h-preco">
   <div class="wrap">
     <div class="cabeca">
-      <h2 id="h-preco">Pague uma vez <span>ou por mês</span></h2>
-      <p>A Página você paga uma vez e o site é seu. No Presença e no Crescimento, a gente atualiza o site e o seu perfil no Google todo mês.</p>
+      <h2 id="h-preco">Um preço <span>pago uma vez</span></h2>
+      <p>Você paga uma vez e o site é seu. Sem mensalidade e sem fidelidade.</p>
     </div>
 
     <div class="pl-pista">
       <div class="pl-leque" id="leque">
-        <article class="pl-card" style="--lado:-1;--rf:-3deg;--yf:18px;--m:-5deg">
+        <article class="pl-card pl-destaque" style="--lado:0;--rf:0deg;--yf:0px;--m:3deg">
           <header class="pl-topo"><h3>Página</h3></header>
           <p class="pl-preco"><small>R$</small><b class="odo" data-valor="597">597</b><span>uma vez</span></p>
           <p class="pl-sobre">Pra quem quer o site e cuida do resto.</p>
@@ -26,37 +26,9 @@ const ok = '<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ok"/></svg>'
             <li set:html={ok + '1 alteração grátis depois que o site vai ao ar; as próximas, R$ 80 cada'} />
           </ul>
           <p class="parcelas"><b>R$ 297</b> para começar. Os outros <b>R$ 300</b>, só depois que você aprovar e o site estiver no ar.</p>
-          <a class="btn btn-sec" data-zap="plano-pagina" href={zap("Oi, vi o site da Selari e quero o plano Página. Meu Instagram é @")} target="_blank" rel="noopener">Quero a Página</a>
+          <a class="btn btn-principal" data-zap="plano-pagina" href={zap("Oi, vi o site da Selari e quero o plano Página. Meu Instagram é @")} target="_blank" rel="noopener">Quero a Página</a>
         </article>
 
-        <article class="pl-card pl-destaque" style="--lado:0;--rf:0deg;--yf:0px;--m:4deg">
-          <header class="pl-topo"><h3>Presença</h3></header>
-          <p class="pl-preco"><small>R$</small><b class="odo" data-valor="129">129</b><span>/mês</span></p>
-          <p class="pl-sobre"><b>R$ 400</b> para criar o site. A primeira mensalidade vence 30 dias depois do site no ar.</p>
-          <ul class="lista">
-            <li set:html={ok + 'Tudo da Página'} />
-            <li set:html={ok + 'Até 2 alterações por mês'} />
-            <li set:html={ok + 'Seu perfil no Google configurado e atualizado'} />
-            <li set:html={ok + 'Backup e site sempre no ar'} />
-            <li set:html={ok + 'Relatório de visitas todo mês'} />
-          </ul>
-          <p class="parcelas">Fidelidade de 6 meses. O site é seu, mesmo se cancelar.</p>
-          <a class="btn btn-principal" data-zap="plano-presenca" href={zap("Oi, vi o site da Selari e quero o plano Presença. Meu Instagram é @")} target="_blank" rel="noopener">Quero o Presença</a>
-        </article>
-
-        <article class="pl-card" style="--lado:1;--rf:2.5deg;--yf:8px;--m:5deg">
-          <header class="pl-topo"><h3>Crescimento</h3></header>
-          <p class="pl-preco"><small>R$</small><b class="odo" data-valor="249">249</b><span>/mês</span></p>
-          <p class="pl-sobre"><b>R$ 600</b> para criar o site. Pra quem quer a agenda cheia.</p>
-          <ul class="lista">
-            <li set:html={ok + 'Tudo do Presença'} />
-            <li set:html={ok + 'Até 4 alterações por mês'} />
-            <li set:html={ok + 'Agendamento online no site'} />
-            <li set:html={ok + 'Pedido de avaliação no Google depois do atendimento'} />
-          </ul>
-          <p class="parcelas">Fidelidade de 6 meses.</p>
-          <a class="btn btn-sec" data-zap="plano-crescimento" href={zap("Oi, vi o site da Selari e quero o plano Crescimento. Meu Instagram é @")} target="_blank" rel="noopener">Quero o Crescimento</a>
-        </article>
       </div>
     </div>
 
@@ -98,7 +70,7 @@ const ok = '<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ok"/></svg>'
             <tr><th scope="row">Linktree</th><td data-rotulo="No Google">Uma página de links</td><td data-rotulo="Quem cuida">Você</td><td data-rotulo="Quem monta">Você</td><td data-rotulo="Prazo">Na hora</td></tr>
             <tr><th scope="row">Fazer sozinho no Wix</th><td data-rotulo="No Google">Seu site</td><td data-rotulo="Quem cuida">Você, e o plano pago todo mês</td><td data-rotulo="Quem monta">Você</td><td data-rotulo="Prazo">O tempo que você tiver</td></tr>
             <tr><th scope="row">Agência tradicional</th><td data-rotulo="No Google">Seu site</td><td data-rotulo="Quem cuida">Varia, quase sempre cobrado à parte</td><td data-rotulo="Quem monta">A agência</td><td data-rotulo="Prazo">Varia</td></tr>
-            <tr class="selari"><th scope="row">Selari</th><td data-rotulo="No Google">Seu site e seu perfil no Google</td><td data-rotulo="Quem cuida">A gente, todo mês</td><td data-rotulo="Quem monta">A gente</td><td data-rotulo="Prazo">Até 3 dias úteis</td></tr>
+            <tr class="selari"><th scope="row">Selari</th><td data-rotulo="No Google">Seu site</td><td data-rotulo="Quem cuida">Você avisa, a gente muda (a 1ª é grátis)</td><td data-rotulo="Quem monta">A gente</td><td data-rotulo="Prazo">Até 3 dias úteis</td></tr>
           </tbody>
         </table>
       </div>
@@ -113,8 +85,8 @@ const ok = '<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ok"/></svg>'
   .pl-pista { position: relative; }
   .pl-leque {
     --k: 1;
-    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: stretch;
-    max-width: 1080px; margin-inline: auto;
+    display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; align-items: stretch;
+    max-width: 460px; margin-inline: auto;
   }
   /* Fechado (--k 0): os dos lados ficam inteiros atrás do Presença, um pouco menores.
      Abrindo: saem de trás e se inclinam para fora no meio do caminho (--b vai de 0 a 1 e volta a 0), como um leque.
@@ -219,7 +191,7 @@ const ok = '<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ok"/></svg>'
       pista.classList.remove('trava'); pista.style.height = '';
       // Trava em telas de computador. Se o leque não couber inteiro, ele trava encostado no topo
       // (a parte de cima dos cards, com nome e preço, é o que importa enquanto abre).
-      trava = !celular.matches && window.innerHeight >= 560;
+      trava = cards.length > 1 && !celular.matches && window.innerHeight >= 560;
       // a pista tem a altura do leque + 45% da tela: é o tempo que a tela fica parada terminando de abrir
       if (trava) { pista.style.setProperty('--topo', topoTrava() + 'px'); pista.style.height = Math.round(leque.offsetHeight + window.innerHeight * 0.45) + 'px'; }
       pista.classList.toggle('trava', trava);

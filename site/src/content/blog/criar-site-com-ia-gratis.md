@@ -86,4 +86,4 @@ Contamos o teste inteiro em [dá para fazer site com o ChatGPT?](/blog/da-para-f
 - criar e confirmar o perfil do negócio no **Google**, que é de onde o ChatGPT tira as indicações. Veja [como aparecer no ChatGPT e no Gemini](/blog/como-aparecer-no-chatgpt/);
 - manter o domínio pago todo ano. Domínio vencido é o motivo de [1 em 4 sites de beleza estarem fora do ar](/blog/por-que-o-site-do-salao-sai-do-ar/).
 
-Se você prefere não fazer nada disso, a Selari entrega o site pronto, no seu endereço e ligado ao Google, em até 3 dias úteis. Veja um [exemplo de site para salão de beleza](/site-para-salao-de-beleza/).
+Se você prefere não montar o site, a Selari entrega pronto, no seu endereço e com as suas fotos, em até 3 dias úteis. Veja um [exemplo de site para salão de beleza](/site-para-salao-de-beleza/).

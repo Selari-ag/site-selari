@@ -84,4 +84,4 @@ Texto que só existe dentro de uma imagem é mais difícil de ler para qualquer 
 
 O que dá para afirmar: os indicados tinham ficha forte no Google, e o Gemini leu e repetiu o que estava escrito nos sites.
 
-Quer um site que já sai com tudo isso escrito e ligado à sua ficha do Google? Veja o [exemplo de site para salão de beleza](/site-para-salao-de-beleza/).
+Quer um site que já sai com tudo isso escrito, pronto para pôr o link na sua ficha do Google? Veja o [exemplo de site para salão de beleza](/site-para-salao-de-beleza/).
