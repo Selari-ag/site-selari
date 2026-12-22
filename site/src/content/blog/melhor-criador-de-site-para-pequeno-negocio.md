@@ -48,7 +48,7 @@ perguntas:
 | [WordPress.com](/blog/quanto-custa-o-wordpress-com/) | Pessoal | R$ 184 | R$ 552 | R$ 920 |
 | [Wix](/blog/quanto-custa-o-wix/) | Inicial | R$ 220 | R$ 660 | R$ 1.100 |
 | [Squarespace](/blog/quanto-custa-o-squarespace/) | Básico | R$ 508 | R$ 1.524 | R$ 2.540 |
-| Nuvemshop | Essencial | R$ 846 | R$ 2.538 | R$ 4.230 |
+| [Nuvemshop](/blog/quanto-custa-a-nuvemshop/) | Essencial | R$ 846 | R$ 2.538 | R$ 4.230 |
 
 A Hostinger muda de lugar no 5º ano. Ela cobra 48 meses de uma vez (R$ 287,52) e renova por mais 48 a R$ 23,99 por mês: R$ 1.151,52 de uma vez. Quem fica só 3 ou 4 anos paga pouco. Quem fica 5 paga mais que no Wix.
 
