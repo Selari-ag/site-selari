@@ -1,0 +1,7 @@
+---
+// Vagalumes soltos nas laterais de uma seção. pontos = [esquerda %, topo %][]; em tela estreita vão para a beirada, fora do texto.
+const { pontos } = Astro.props as { pontos: number[][] };
+---
+<div class="ceu-ex" aria-hidden="true">
+  {pontos.map(([x, y], i) => <i class="luzinha" style={`left:${x}%;top:${y}%;animation-delay:${-i * 1.7}s`}></i>)}
+</div>

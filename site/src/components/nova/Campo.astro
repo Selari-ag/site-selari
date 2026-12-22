@@ -1,0 +1,11 @@
+---
+// Campo do Instagram: abre o WhatsApp com a mensagem pronta e o @ da pessoa
+import { whatsapp } from '../../data/site';
+const { msg, origem } = Astro.props;
+---
+<form class="campo" action={`https://wa.me/${whatsapp}`} method="get" target="_blank" data-zap={origem}>
+  <input type="hidden" name="text" value={msg} />
+  <span class="campo-arroba" aria-hidden="true">@</span>
+  <input class="campo-insta" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="seuinstagram" aria-label="Seu Instagram" />
+  <button type="submit">Quero meu site <span aria-hidden="true">→</span></button>
+</form>

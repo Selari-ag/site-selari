@@ -1,0 +1,16 @@
+---
+// A janela com o site (o da Camila, se nada for passado), o celular na frente e o vagalume espiando
+const {
+  href = 'https://nutricionistacamilakutzner.com/', rotulo = 'Abrir o site da Camila Kutzner', barra = 'nutricionistacamilakutzner.com',
+  site = '/exemplos/camila-kutzner', siteAlt = 'O site da Camila no computador',
+  celular = { avif: '/previa/camila-celular-330.avif', webp: '/previa/camila-celular.webp', w: 400, h: 769, alt: 'O mesmo site no celular' },
+} = Astro.props;
+---
+<a class="mostruario entra" href={href} target="_blank" rel="noopener" aria-label={rotulo}>
+  <picture><source type="image/avif" srcset="/previa/vagalume-borda-340.avif" /><img class="espia" src="/previa/vagalume-borda.webp" width="480" height="366" loading="lazy" alt="" /></picture>
+  <span class="janela">
+    <span class="janela-barra"><span class="ponto"></span>{barra}</span>
+    <picture><source media="(max-width: 860px)" type="image/avif" srcset={`${site}-800.avif`} /><source type="image/avif" srcset={`${site}-560.avif 560w, ${site}-1120.avif 1120w`} sizes="(max-width: 860px) 92vw, 700px" /><img src={`${site}.webp`} width="1120" height="700" loading="lazy" decoding="async" alt={siteAlt} /></picture>
+  </span>
+  <picture><source type="image/avif" srcset={celular.avif} /><img class="aparelho" src={celular.webp} width={celular.w} height={celular.h} loading="lazy" alt={celular.alt} /></picture>
+</a>

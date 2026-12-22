@@ -1,68 +1,123 @@
 ---
-// Página inicial (home). Cada seção fica no seu arquivo em components/home.
+// Página inicial, no visual do vagalume 3D. Cada seção é uma peça de components/nova; os estilos estão em styles/nova.css.
 import Base from '../layouts/Base.astro';
-import Hero from '../components/home/Hero.astro';
-import Jornada from '../components/home/Jornada.astro';
-import Numero from '../components/home/Numero.astro';
-import ComoFunciona from '../components/home/ComoFunciona.astro';
-import Exemplos from '../components/home/Exemplos.astro';
-import Calculadora from '../components/home/Calculadora.astro';
-import Planos from '../components/home/Planos.astro';
-import Duvidas from '../components/home/Duvidas.astro';
-import Final from '../components/home/Final.astro';
-import { nichos } from '../data/nichos';
-import { zapBase, whatsapp } from '../data/site';
-import codigo from '../scripts/home.js?raw';
-import noite from '../scripts/noite.js?raw';
+import '../styles/nova.css';
+import Campo from '../components/nova/Campo.astro';
+import Conta from '../components/nova/Conta.astro';
+import Duvidas from '../components/nova/Duvidas.astro';
+import Exemplo from '../components/nova/Exemplo.astro';
+import Fim from '../components/nova/Fim.astro';
+import Menu from '../components/nova/Menu.astro';
+import Passos from '../components/nova/Passos.astro';
+import Pesquisa from '../components/nova/Pesquisa.astro';
+import Valor from '../components/nova/Valor.astro';
+import { unico } from '../data/oferta';
+import { whatsapp } from '../data/site';
+const msg = 'Oi, vi o site da Selari e quero o meu. Meu Instagram é @';
 
-// Dados invisíveis para o Google e as IAs: quem é a Selari e o que ela vende, com preço.
-// Mudou preço ou plano? Muda aqui também.
-const reais = (preco: number, nome: string, descricao: string, mensal?: number) => ({
-  '@type': 'Offer',
-  name: nome,
-  description: descricao,
-  price: preco,
-  priceCurrency: 'BRL',
-  ...(mensal && {
-    priceSpecification: [
-      { '@type': 'UnitPriceSpecification', name: 'Entrada', price: preco, priceCurrency: 'BRL' },
-      { '@type': 'UnitPriceSpecification', name: 'Mensalidade', price: mensal, priceCurrency: 'BRL', unitCode: 'MON', referenceQuantity: { '@type': 'QuantitativeValue', value: 1, unitCode: 'MON' } },
-    ],
-  }),
-});
+const perfil = [
+  { arte: 'placa', l: 230, a: 320, titulo: 'Endereço e mapa', texto: 'A pessoa vê onde você fica e chega pelo mapa.' },
+  { arte: 'relogio', l: 196, a: 320, titulo: 'Horário de funcionamento', texto: 'Quem entra já sabe quando você atende.' },
+  { arte: 'fotos', l: 320, a: 307, titulo: 'Fotos do seu trabalho', texto: 'As mesmas que você já posta no Instagram.' },
+  { arte: 'telefone', l: 266, a: 320, titulo: 'Botão do WhatsApp', texto: 'Um toque e a pessoa já está falando com você.' },
+];
+const duvidas = [
+  ['O site é meu?', 'É. Você paga uma vez e o site é seu. Se um dia quiser sair da Selari, ele passa para a sua conta.'],
+  ['Tem mensalidade?', `Não. São R$ ${unico.preco}, pagos uma vez, com a hospedagem inclusa enquanto o site estiver com a Selari.`],
+  ['E se eu quiser mudar alguma coisa depois?', 'Manda no WhatsApp e a gente atualiza o site. A primeira alteração é grátis, sem prazo. As próximas custam R$ 80 cada. Alteração é trocar preço, horário, texto ou foto.'],
+  ['E o domínio?', 'O domínio (o endereço do site) fica sempre no seu nome. O primeiro ano está incluso e depois a renovação fica em cerca de R$ 40 por ano, paga por você direto no registro.'],
+  ['Quem escreve os textos?', 'A gente organiza os textos a partir do seu Instagram e das informações que você manda. Texto escrito do zero entra no sob medida.'],
+  ['Meu site vai aparecer no Google?', 'O site é entregue pronto para o Google encontrar: título, descrição e endereço certos. A posição na busca depende de outros fatores, como a concorrência na sua cidade, e ninguém sério promete primeiro lugar.'],
+  ['Como é o pagamento?', 'R$ 297 por Pix para começar e os outros R$ 300 só quando o site estiver pronto, aprovado por você e no ar.'],
+  ['O que a Selari faz?', `A Selari faz sites de uma página para pequenos negócios no Brasil, com a cara do Instagram de cada um, prontos para o Google e com botão do WhatsApp. Custa R$ ${unico.preco}, pagos uma vez, e fica pronto em até 3 dias úteis.`],
+];
+// Dados para o Google e as IAs: quem é a Selari, o preço e as dúvidas. Saem das mesmas listas da página: mudou preço ou resposta lá em cima, muda aqui sozinho.
 const dadosGoogle = {
   '@context': 'https://schema.org',
-  '@type': 'ProfessionalService',
-  name: 'Selari',
-  url: 'https://selari.com.br/',
-  description: 'Criação de site para pequenos negócios: site com a cara do Instagram, pronto para o Google e com botão de WhatsApp, pronto em 3 dias úteis.',
-  image: 'https://selari.com.br/og.jpg',
-  telephone: '+' + whatsapp,
-  sameAs: ['https://www.instagram.com/selari.ag/'],
-  areaServed: { '@type': 'Country', name: 'Brasil' },
-  priceRange: 'R$ 597',
-  makesOffer: [
-    reais(597, 'Página', 'Site de uma página, pago uma vez, sem mensalidade. Domínio do 1º ano e hospedagem inclusos.'),
+  '@graph': [
+    {
+      '@type': 'ProfessionalService', '@id': 'https://selari.com.br/#selari', name: 'Selari', url: 'https://selari.com.br/',
+      description: 'A Selari faz sites para pequenos negócios no Brasil: site com a cara do Instagram, pronto para o Google e com botão de WhatsApp, em até 3 dias úteis.',
+      image: 'https://selari.com.br/og.jpg', telephone: '+' + whatsapp, sameAs: ['https://www.instagram.com/selari.ag/'],
+      areaServed: { '@type': 'Country', name: 'Brasil' },
+      makesOffer: {
+        '@type': 'Offer', name: unico.nome, description: `${unico.sobre} ${unico.itens.map(([a, b]) => `${a}: ${b}`).join('. ')}. Sem mensalidade.`,
+        priceSpecification: { '@type': 'UnitPriceSpecification', price: Number(unico.preco), priceCurrency: 'BRL' },
+      },
+    },
+    { '@type': 'WebSite', '@id': 'https://selari.com.br/#site', url: 'https://selari.com.br/', name: 'Selari', inLanguage: 'pt-BR', publisher: { '@id': 'https://selari.com.br/#selari' } },
+    { '@type': 'FAQPage', mainEntity: duvidas.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
   ],
 };
 ---
-<Base
-  abertura
-  titulo="Criação de site para pequenos negócios | Selari"
-  descricao="Site com a cara do seu Instagram, pronto para o Google e com WhatsApp a um clique. R$ 597 pagos uma vez, sem mensalidade. Pronto em 3 dias úteis."
->
+<Base titulo="Criação de site para pequenos negócios | Selari" descricao="Site com a cara do seu Instagram, pronto para o Google e com WhatsApp a um clique. R$ 597 uma vez, sem mensalidade. Pronto em até 3 dias úteis." topo={false} fontesLeves>
   <script slot="cabeca" type="application/ld+json" set:html={JSON.stringify(dadosGoogle)} />
-  <div class="ceu" id="ceu" aria-hidden="true"></div>
-  <Hero />
-  <Jornada />
-  <Numero />
-  <Planos />
-  <ComoFunciona />
-  <Exemplos />
-  <Calculadora />
-  <Duvidas />
-  <Final />
-  <Fragment slot="depois">
-    <script is:inline set:html={`var nichos = ${JSON.stringify(nichos)}; var zapBase = ${JSON.stringify(zapBase)};\n${codigo}\n${noite}`}></script>
-  </Fragment>
+  <div class="pv">
+    <!-- TOPO: moldura com a rua à noite, menu como aba pendurada e tudo centralizado -->
+    <section class="moldura moldura-topo" id="topo" aria-labelledby="pv-h1">
+      <picture><source media="(max-width: 860px)" type="image/avif" srcset="/previa/ceu-1100.avif" /><source type="image/avif" srcset="/previa/ceu-1100.avif 1100w, /previa/ceu-1920.avif 1920w" sizes="(max-width: 860px) 550px, 100vw" /><img class="ceu-topo" src="/previa/ceu-1920.webp" width="1920" height="823" alt="" fetchpriority="high" /></picture>
+      <Menu inicio="#pv-h1" />
+      <div class="topo-texto">
+        <a class="aviso" href="#exemplo"><span class="aviso-luz"></span>Cliente no ar: Camila Kutzner, nutricionista <b>›</b></a>
+        <h1 id="pv-h1"><span class="tema">Sites para <b class="ramo" data-gira>pequenos negócios</b></span> O cliente pesquisou o que você faz. Achou <em>o seu vizinho.</em><span class="chip" aria-hidden="true"><svg class="on" viewBox="0 0 24 24"><path fill="#E5484D" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7z"/><circle cx="12" cy="9" r="2.6" fill="#fff"/></svg></span></h1>
+        <p class="topo-sub">Você manda as fotos e as informações pelo WhatsApp, e em&nbsp;até 3&nbsp;dias úteis o seu site está pronto.</p>
+        <Campo msg={msg} origem="home-topo" />
+        <p class="miudo miudo-topo"><span>Abre o WhatsApp com o seu @</span> <i>·</i> <span>R$ {unico.preco} uma vez, sem mensalidade</span></p>
+      </div>
+      <div class="ilhas" aria-hidden="true">
+        <div class="ilha ilha-farol"><span class="facho"></span><picture><source media="(max-width: 860px)" type="image/avif" srcset="/previa/farol-480.avif" /><source type="image/avif" srcset="/previa/farol-360.avif 360w, /previa/farol-640.avif 640w" sizes="(max-width: 860px) 180px, 350px" /><img src="/previa/farol.webp" width="640" height="667" alt="" /></picture></div>
+        <div class="ilha ilha-luneta"><picture><source media="(max-width: 860px)" type="image/avif" srcset="/previa/luneta-480.avif" /><source type="image/avif" srcset="/previa/luneta-360.avif 360w, /previa/luneta-640.avif 640w" sizes="(max-width: 860px) 180px, 330px" /><img src="/previa/luneta.webp" width="640" height="577" alt="" /></picture></div>
+      </div>
+      <a class="mo mo-base desce" href="#exemplo" aria-label="Descer para o exemplo">↓</a>
+    </section>
+
+    <Exemplo etq="Veja um exemplo · Joinville" titulo="Um site com a cara do seu Instagram." fala="Gostei muito do meu site, ficou interativo, com um design moderno e com a minha cara." msg="Oi, vi o exemplo de nutricionista no site da Selari e quero um assim. Meu Instagram é @" origem="home-exemplo" />
+
+    <!-- GOOGLE: a resposta ao título do topo; os quatro itens do perfil ficam todos à vista -->
+    <section class="sec sec-nuvens sec-google" aria-labelledby="h-google">
+      <picture><source type="image/avif" srcset="/previa/nuvem-b-420.avif" /><img class="nuvem nuvem-esq" src="/previa/nuvem-b.webp" width="420" height="195" loading="lazy" alt="" /></picture>
+      <div class="wrap cena-lado">
+        <!-- o pino crava no mapa e solta ondas de luz -->
+        <div class="radar entra">
+          <picture><source media="(max-width: 860px)" type="image/avif" srcset="/previa/mapa-640.avif" /><source type="image/avif" srcset="/previa/mapa-640.avif 640w, /previa/mapa-900.avif 900w" sizes="(max-width: 860px) 320px, 520px" /><img class="cena" src="/previa/mapa-900.webp" width="900" height="675" loading="lazy" decoding="async" alt="O vagalume aponta para um pino num mapa" /></picture>
+          <span class="ondas" aria-hidden="true"><i></i><i></i><i></i></span>
+        </div>
+        <div class="cena-texto">
+          <div class="entra">
+          <p class="etq">Pronto para o Google</p>
+          <h2 id="h-google">Feito para quem pesquisa <em>perto de você.</em></h2>
+          <p class="apoio">O site já sai com título, descrição e endereço certos para o Google encontrar. E quem entra acha tudo o que precisa.</p>
+          </div>
+          <div class="ficha entra">
+          <Pesquisa texto="salão de beleza perto de mim" />
+          <ul class="baralho">
+            {perfil.map((p) => (
+              <li>
+                <picture><source type="image/avif" srcset={`/previa/${p.arte}.avif`} /><img src={`/previa/${p.arte}.webp`} width={p.l} height={p.a} loading="lazy" decoding="async" alt="" /></picture>
+                <h3>{p.titulo}</h3>
+                <p>{p.texto}</p>
+              </li>
+            ))}
+          </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <Valor msg={msg} origem="home-valor" />
+
+    <Conta msg={msg} origem="home-conta" />
+
+    <Passos msg={msg} origem="home-como" />
+
+    <Duvidas lista={duvidas} titulo="O que todo mundo pergunta." msg="Oi, vi o site da Selari e tenho uma dúvida.">
+      <p class="apoio">É da área? Veja a página de <a class="link-cor" href="/site-para-nutricionista/">site para nutricionista</a> ou de <a class="link-cor" href="/site-para-salao-de-beleza/">site para salão de beleza</a>.</p>
+    </Duvidas>
+
+    <Fim msg={msg} origem="home-final" quem="cliente" />
+  </div>
 </Base>
+
+<script>
+  import '../scripts/nova';
+</script>

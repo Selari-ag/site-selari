@@ -1,36 +1,46 @@
 ---
-// Página de nicho: site para salão de beleza.
-// Fala com a dona ou o dono do salão (quem compra). Ainda não temos cliente salão: o celular do topo abre o exemplo em public/exemplos/salao (fora do Google, com noindex).
-// Quando houver um salão no ar, trocar o exemplo pela foto do site real (como na página de nutricionista).
+// Página de nicho: site para salão.
+// Fala com a dona ou o dono do salão (quem compra). Ainda não temos cliente salão: o site mostrado é o exemplo Urucum (public/exemplos/salao, com noindex) e está escrito que é exemplo.
 import Base from '../layouts/Base.astro';
-import FundoVivo from '../components/home/FundoVivo.astro';
-import Planos from '../components/home/Planos.astro';
-import ComoFunciona from '../components/home/ComoFunciona.astro';
-import Final from '../components/home/Final.astro';
+import '../styles/nova.css';
+import Campo from '../components/nova/Campo.astro';
+import Conta from '../components/nova/Conta.astro';
+import Duvidas from '../components/nova/Duvidas.astro';
+import Fim from '../components/nova/Fim.astro';
+import Menu from '../components/nova/Menu.astro';
+import Mostruario from '../components/nova/Mostruario.astro';
+import Passos from '../components/nova/Passos.astro';
+import Rua from '../components/nova/Rua.astro';
+import Valor from '../components/nova/Valor.astro';
+import { unico } from '../data/oferta';
 import { zap } from '../data/site';
-import noite from '../scripts/noite.js?raw';
 
 const msg = 'Oi, tenho um salão, vi a página da Selari e quero o meu site. O Instagram do salão é @';
-
-// O que a cliente procura antes de marcar. Mesmo encaixe da home: x/y/g = de onde o card vem e quanto vem girado; luz = cor do brilho no canto.
-const ic = {
-  tesoura: '<circle cx="6" cy="6.5" r="2.8"/><circle cx="6" cy="17.5" r="2.8"/><path d="M8.4 8 20 17M8.4 16 20 7"/>',
-  etiqueta: '<path d="M3.5 12.5V4.5h8l9 9-8 8z"/><circle cx="8" cy="9" r="1.4"/>',
-  foto: '<rect x="3" y="5" width="18" height="14" rx="2.4"/><circle cx="8.5" cy="10" r="1.6"/><path d="M4 17l5-4 3.5 2.5L16 12l5 4.5"/>',
-  relogio: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>',
-  pessoas: '<circle cx="9" cy="8.5" r="3.2"/><path d="M3 19.5c0-3.4 2.6-5.6 6-5.6s6 2.2 6 5.6M16 5.8a3 3 0 0 1 0 5.6M17.5 14.4c2.1.7 3.5 2.5 3.5 5.1"/>',
-  conversa: '<path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.6-4.2A8.5 8.5 0 1 1 20.5 11.5z"/>',
-};
-const amarelo = '255,228,92', lua = '201,209,230';
-const blocos = [
-  { classe: 'bento-largo', topo: 'Serviços', titulo: 'O serviço que você mais quer vender, primeiro', texto: 'Mechas, cachos, progressiva, unha em gel. Quem pesquisa "mechas" <b>precisa ver mechas no seu site</b>, e não só "salão completo".', ic: ic.tesoura, pilula: 'Mechas, cachos...', x: -340, y: 220, g: -28, luz: amarelo },
-  { classe: 'bento-alto', topo: 'Fotos', titulo: 'Os seus trabalhos', texto: 'As melhores fotos do seu Instagram, <b>separadas por serviço</b>. A cliente não precisa rolar dois anos de feed para achar um loiro.', ic: ic.foto, pilula: 'Do seu Instagram', x: 360, y: -60, g: 32, luz: lua },
-  { classe: '', topo: 'Preço', titulo: 'Quanto custa', texto: 'Preço fixo, "a partir de" ou sob avaliação. <b>Você escolhe</b>, serviço por serviço.', ic: ic.etiqueta, pilula: 'A partir de...', x: -220, y: 340, g: 24, luz: lua },
-  { classe: '', topo: 'Endereço', titulo: 'Onde fica e quando abre', texto: 'Endereço, mapa, estacionamento e <b>se abre segunda ou feriado</b>.', ic: ic.relogio, pilula: 'Abre hoje?', x: 260, y: 300, g: -34, luz: amarelo },
-  { classe: '', topo: 'Equipe', titulo: 'Quem vai atender', texto: 'Cada profissional com foto e <b>o que faz de melhor</b>.', ic: ic.pessoas, pilula: 'Quem faz cachos?', x: -300, y: 260, g: 30, luz: amarelo },
-  { classe: '', topo: 'Horário marcado', titulo: 'Marcar sem enrolação', texto: 'Botão do WhatsApp com a <b>mensagem pronta</b>: a cliente escolhe o serviço e chama.', ic: ic.conversa, pilula: 'WhatsApp', x: 320, y: 280, g: -26, luz: lua },
+// O que a cliente procura antes de marcar: cada bilhete colado no espelho
+const bilhetes = [
+  ['O que você mais vende', 'Quem pesquisa “mechas” vê mechas primeiro.'],
+  ['Os seus trabalhos', 'As melhores fotos do Instagram, separadas por serviço.'],
+  ['Quanto custa', 'Preço fixo, “a partir de” ou sob avaliação.'],
+  ['Onde fica e quando abre', 'Mapa, estacionamento e se abre segunda.'],
+  ['Quem vai atender', 'Cada profissional com foto e o que faz de melhor.'],
+  ['Marcar pelo WhatsApp', 'Ela escolhe o serviço e a mensagem sai pronta.'],
 ];
-
+// Estudo da Selari de dezembro de 2026: 9 de 82 sites mostravam o preço de algum serviço. Cada lâmpada é um site.
+const acesas = [5, 14, 23, 31, 40, 48, 57, 66, 76];
+// Os valores são os do salão de exemplo
+const formas = [
+  { nome: 'Preço fixo', texto: 'Para o que leva sempre o mesmo tempo e produto.', servico: 'Escova', valor: 'R$\u00a070' },
+  { nome: '“A partir de”', texto: 'Para o que muda com o tamanho do cabelo. Diga o que faz o preço subir.', servico: 'Coloração', valor: 'desde R$\u00a0260' },
+  { nome: 'Sob avaliação', texto: 'Para o que depende do estado do cabelo. O botão já pede uma foto.', servico: 'Correção de cor', valor: 'Manda uma foto' },
+];
+const combinados = [
+  ['Sinal', 'Para quais serviços você cobra, quanto é e se entra no total.'],
+  ['Atraso', 'Quantos minutos você espera antes de remarcar.'],
+  ['Desmarcar', 'Com quanto tempo de antecedência ela precisa avisar.'],
+  ['Preparo', 'Se vem com o cabelo lavado ou faz teste de mecha.'],
+];
+const estrelas = [[4,6],[97,41],[2,38],[96,58],[3,61],[19,4],[55,5],[71,3]];
+const luzinhas = [[7,27],[92,47],[5,52],[95,66]];
 const duvidas = [
   {
     pergunta: 'Tem um exemplo de site para salão de beleza?',
@@ -65,225 +75,253 @@ const duvidas = [
     resposta: 'Na Selari, R$ 597 pagos uma vez: R$ 297 no Pix para começar e R$ 300 com o site no ar. Sem mensalidade.',
   },
 ];
-
-const dadosFaq = {
+const dadosGoogle = {
   '@context': 'https://schema.org',
-  '@type': 'FAQPage',
-  mainEntity: duvidas.map((d) => ({ '@type': 'Question', name: d.pergunta, acceptedAnswer: { '@type': 'Answer', text: d.resposta } })),
-};
-const dadosServico = {
-  '@context': 'https://schema.org',
-  '@type': 'Service',
-  name: 'Site para salão de beleza',
-  serviceType: 'Criação de site para salão de beleza',
-  url: 'https://selari.com.br/site-para-salao-de-beleza',
-  provider: { '@type': 'ProfessionalService', name: 'Selari', url: 'https://selari.com.br/' },
-  areaServed: { '@type': 'Country', name: 'Brasil' },
-  audience: { '@type': 'Audience', audienceType: 'Salões de beleza' },
-  offers: [
-    { '@type': 'Offer', name: 'Página', price: '597.00', priceCurrency: 'BRL', url: 'https://selari.com.br/site-para-salao-de-beleza#preco' },
-  ],
-};
-const dadosCaminho = {
-  '@context': 'https://schema.org',
-  '@type': 'BreadcrumbList',
-  itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Selari', item: 'https://selari.com.br/' },
-    { '@type': 'ListItem', position: 2, name: 'Site para salão de beleza', item: 'https://selari.com.br/site-para-salao-de-beleza' },
+  '@graph': [
+    {
+      '@type': 'Service', name: 'Site para salão de beleza', serviceType: 'Criação de site para salão de beleza', url: 'https://selari.com.br/site-para-salao-de-beleza/',
+      provider: { '@type': 'ProfessionalService', '@id': 'https://selari.com.br/#selari', name: 'Selari', url: 'https://selari.com.br/' },
+      areaServed: { '@type': 'Country', name: 'Brasil' }, audience: { '@type': 'Audience', audienceType: 'Salões de beleza' },
+      offers: { '@type': 'Offer', price: Number(unico.preco), priceCurrency: 'BRL' },
+    },
+    { '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Selari', item: 'https://selari.com.br/' },
+      { '@type': 'ListItem', position: 2, name: 'Site para salão de beleza', item: 'https://selari.com.br/site-para-salao-de-beleza/' },
+    ] },
+    { '@type': 'FAQPage', mainEntity: duvidas.map((d) => ({ '@type': 'Question', name: d.pergunta, acceptedAnswer: { '@type': 'Answer', text: d.resposta } })) },
   ],
 };
 ---
 <Base
   titulo="Site para salão de beleza: exemplo e preços | Selari"
   descricao="Veja um exemplo de site para salão de beleza, com serviços, preços e horário pelo WhatsApp. R$ 597 pagos uma vez, sem mensalidade. Pronto em até 3 dias úteis."
-  imagem="/og-salao.jpg"
-  imagemAlt="Exemplo de site para salão de beleza feito pela Selari"
+  imagem="/og-salao.jpg" imagemAlt="Exemplo de site para salão de beleza feito pela Selari"
+  topo={false} fontesLeves
 >
-  <script slot="cabeca" type="application/ld+json" set:html={JSON.stringify(dadosServico)} />
-  <script slot="cabeca" type="application/ld+json" set:html={JSON.stringify(dadosCaminho)} />
-  <div class="ceu" id="ceu" aria-hidden="true"></div>
+  <script slot="cabeca" type="application/ld+json" set:html={JSON.stringify(dadosGoogle)} />
+  <div class="pv">
+    <section class="moldura moldura-topo" id="topo" aria-labelledby="pv-h1">
+      <picture><source media="(max-width: 860px)" type="image/avif" srcset="/previa/ceu-1100.avif" /><source type="image/avif" srcset="/previa/ceu-1100.avif 1100w, /previa/ceu-1920.avif 1920w" sizes="(max-width: 860px) 550px, 100vw" /><img class="ceu-topo" src="/previa/ceu-1920.webp" width="1920" height="823" alt="" fetchpriority="high" /></picture>
+      <Menu inicio="/" />
+      <div class="topo-texto">
+        <a class="aviso" href="#exemplo"><span class="aviso-luz"></span>Veja um exemplo de salão <b>›</b></a>
+        <h1 id="pv-h1"><span class="tema">Sites para <b class="ramo">salões de beleza</b></span> Ela pesquisou “mechas perto de&nbsp;mim”. Achou <em>outro salão.</em></h1>
+        <p class="topo-sub">Seus serviços, preços e fotos em um site com a cara do seu Instagram. A cliente escolhe e chama no WhatsApp. Pronto em&nbsp;até 3&nbsp;dias úteis.</p>
+        <Campo msg={msg} origem="salao-hero" />
+        <p class="miudo miudo-topo"><span>Abre o WhatsApp com o seu @</span> <i>·</i> <span>R$ {unico.preco} uma vez, sem mensalidade</span></p>
+      </div>
+      <div class="ilhas" aria-hidden="true">
+        <div class="ilha ilha-farol"><span class="facho"></span><picture><source media="(max-width: 860px)" type="image/avif" srcset="/previa/farol-480.avif" /><source type="image/avif" srcset="/previa/farol-360.avif 360w, /previa/farol-640.avif 640w" sizes="(max-width: 860px) 180px, 350px" /><img src="/previa/farol.webp" width="640" height="667" alt="" /></picture></div>
+        <div class="ilha ilha-luneta"><picture><source media="(max-width: 860px)" type="image/avif" srcset="/previa/luneta-480.avif" /><source type="image/avif" srcset="/previa/luneta-360.avif 360w, /previa/luneta-640.avif 640w" sizes="(max-width: 860px) 180px, 330px" /><img src="/previa/luneta.webp" width="640" height="577" alt="" /></picture></div>
+      </div>
+      <a class="mo mo-base desce" href="#exemplo" aria-label="Descer para o exemplo">↓</a>
+    </section>
 
-  <section class="hero lit salao-hero" aria-labelledby="h-hero">
-    <FundoVivo />
-    <div class="wrap">
-      <div class="hero-texto">
-        <h1 id="h-hero"><span class="nicho">Sites para <b>salões de beleza</b></span> Ela pesquisou <span class="termo">“mechas perto de mim”.</span> Achou <em>outro salão</em>.</h1>
-        <p class="hero-sub">Seus serviços, preços e fotos em um site com a cara do seu Instagram. A cliente escolhe e chama no WhatsApp. Pronto em até 3 dias úteis.</p>
-        <div class="acoes">
-          <a class="btn btn-principal" data-zap="salao-hero" href={zap(msg)} target="_blank" rel="noopener">Quero o site do salão</a>
-          <a class="btn btn-sec" href="#preco">Ver preço</a>
+    <!-- EXEMPLO: site de demonstração, não é cliente -->
+    <section class="sec sec-nuvens" id="exemplo" aria-labelledby="h-ex">
+      <div class="ceu-ex" aria-hidden="true">
+        {estrelas.map(([x, y]) => <i class="estrela" style={`left:${x}%;top:${y}%`}></i>)}
+        {luzinhas.map(([x, y], i) => <i class="luzinha" style={`left:${x}%;top:${y}%;animation-delay:${-i * 1.7}s`}></i>)}
+      </div>
+      <picture><source type="image/avif" srcset="/previa/nuvem-a-420.avif" /><img class="nuvem nuvem-dir" src="/previa/nuvem-a.webp" width="420" height="196" loading="lazy" alt="" /></picture>
+      <div class="wrap">
+        <div class="vitrine vitrine-lado">
+          <div class="lado-site">
+            <Mostruario
+              href="/exemplos/salao/" rotulo="Abrir o exemplo de site para salão de beleza" barra="Urucum, salão de exemplo"
+              site="/exemplos/site-para-salao-de-beleza" siteAlt="Exemplo de site para salão no computador: mulher de cabelo acobreado ao lado do nome Urucum e dos botões Marcar horário e Ver preços"
+              celular={{ avif: '/previa/salao-celular-330.avif', webp: '/exemplos/salao/fotos/celular.webp', w: 640, h: 1313, alt: 'O mesmo exemplo no celular' }}
+            />
+            <div class="entra">
+              <ul class="fatos">
+                <li>Cor do cabelo<b>Arrasta e compara</b></li>
+                <li>Serviços<b>Com foto e preço</b></li>
+                <li>Horário<b>Pedido no WhatsApp</b></li>
+              </ul>
+            </div>
+          </div>
+          <div class="lado-texto">
+            <div class="cab-sec entra">
+              <p class="etq">Exemplo de site para salão de beleza</p>
+              <h2 id="h-ex">Mexa nele como se fosse a sua&nbsp;cliente.</h2>
+              <p class="apoio apoio-ex">Troque a cor do cabelo, veja os preços e monte um pedido de horário. O seu sai com as suas fotos, as suas cores e os seus preços.</p>
+            </div>
+            <div class="fala entra">
+              <div class="links">
+                <a class="pilula" href={zap('Oi, tenho um salão, vi o exemplo da Selari e quero um assim. O Instagram do salão é @')} target="_blank" rel="noopener" data-zap="salao-exemplo">Quero um assim <span aria-hidden="true">↗</span></a>
+                <a class="link-cor" href="/exemplos/salao/" target="_blank" rel="noopener">Abrir o exemplo →</a>
+              </div>
+            </div>
+          </div>
         </div>
-        <p class="seguranca">R$ 597 pagos uma vez, sem mensalidade.</p>
       </div>
-      <figure class="salao-vitrine">
-        <a class="celular" href="/exemplos/salao/" target="_blank" rel="noopener" aria-label="Abrir o exemplo de site para salão">
-          <img src="/exemplos/salao/fotos/celular.webp" width="640" height="1313" alt="Site de salão no celular: foto de uma mulher de cabelo acobreado na frente do nome Urucum, com os botões Marcar horário e Ver preços" fetchpriority="high" />
-        </a>
-        <figcaption><b>Exemplo de site para salão.</b> Troque a cor do cabelo e arraste a foto. <a href="/exemplos/salao/" target="_blank" rel="noopener">Abrir o exemplo</a></figcaption>
-      </figure>
-    </div>
-  </section>
+    </section>
 
-  <section id="exemplo" aria-labelledby="h-exemplo">
-    <div class="wrap">
-      <div class="cabeca">
-        <h2 id="h-exemplo">Exemplo de site para salão de beleza</h2>
-        <p>Fizemos este para você ver como fica. O do seu salão sai com as suas fotos, as suas cores e os seus preços.</p>
-      </div>
-      <div class="salao-exemplo">
-        <a class="exemplo exemplo-foto" href="/exemplos/salao/" target="_blank" rel="noopener" aria-label="Abrir o exemplo de site para salão de beleza"><picture><source type="image/avif" srcset="/exemplos/site-para-salao-de-beleza-560.avif 560w, /exemplos/site-para-salao-de-beleza-1120.avif 1120w" sizes="(max-width: 900px) 90vw, 720px" /><img src="/exemplos/site-para-salao-de-beleza.webp" width="1120" height="700" loading="lazy" decoding="async" alt="Exemplo de site para salão de beleza no computador: foto de uma mulher de cabelo acobreado ao lado do nome Urucum e dos botões Marcar horário e Ver preços" /></picture></a>
-        <div>
-          <ul>
-            <li><b>Troca de cor.</b> A cliente escolhe o tom e arrasta a foto para comparar.</li>
-            <li><b>Serviços com preço.</b> Corte, cor, cachos e escova, cada um com a sua foto.</li>
-            <li><b>Pedido de horário.</b> Ela escolhe o serviço e o período, e a mensagem sai pronta para o WhatsApp.</li>
+    <!-- O QUE A CLIENTE QUER SABER: bilhetes no espelho do camarim -->
+    <section class="sec" aria-labelledby="h-entra">
+      <div class="wrap espelho-lado">
+        <div class="entra">
+          <p class="etq">O que entra no seu site</p>
+          <h2 id="h-entra">O que a cliente quer saber antes de&nbsp;marcar</h2>
+          <p class="apoio apoio-ex">Com a resposta no site, você para de digitar a mesma coisa entre uma escova e outra.</p>
+          <picture><source type="image/avif" srcset="/previa/vagalume-secador.avif" /><img class="seca" src="/previa/vagalume-secador.webp" width="620" height="685" loading="lazy" decoding="async" alt="" /></picture>
+        </div>
+        <div class="espelho entra">
+          <ul class="notas">
+            {bilhetes.map(([titulo, texto], i) => <li class="nota" style={`--i:${i}`}><h3>{titulo}</h3><p>{texto}</p></li>)}
           </ul>
-          <a class="btn btn-sec" href="/exemplos/salao/" target="_blank" rel="noopener">Abrir o exemplo</a>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section aria-labelledby="h-entra">
-    <div class="wrap">
-      <div class="cabeca">
-        <h2 id="h-entra">O que a cliente quer saber antes de marcar</h2>
-        <p>Com a resposta no site, você para de digitar a mesma coisa no WhatsApp entre uma escova e outra.</p>
-      </div>
-      <div class="numero-cartoes salao-cartoes">
-        <div class="bento salao-bento" id="bento-salao">
-          {blocos.map((b) => (
-            <article class={`cartao ${b.classe}`} style={`--x:${b.x}px;--y:${b.y}px;--g:${b.g}deg;--luz:${b.luz}`}>
-              <header class="c-topo"><span>{b.topo}</span></header>
-              <div class="c-corpo"><h3>{b.titulo}</h3><p set:html={b.texto} /></div>
-              <footer class="c-pe"><svg class="c-ic" viewBox="0 0 24 24" aria-hidden="true" set:html={b.ic} /><span class="c-pilula">{b.pilula}</span></footer>
-            </article>
-          ))}
+    <!-- PREÇO: cada lâmpada é um site do estudo; só as acesas mostram preço -->
+    <section class="sec" id="precos" aria-labelledby="h-precos">
+      <div class="wrap preco-lado">
+        <div class="entra">
+          <p class="etq">Preço no site</p>
+          <h2 id="h-precos">Só 9 de 82 mostram o&nbsp;preço.</h2>
+          <div class="painel" role="img" aria-label="82 lâmpadas, uma para cada site do estudo. Só 9 estão acesas.">
+            {Array.from({ length: 82 }, (_, i) => <i class={acesas.includes(i) ? 'on' : undefined} style={acesas.includes(i) ? `--i:${acesas.indexOf(i)}` : undefined}></i>)}
+          </div>
+          <p class="apoio">Cada lâmpada é um site de salão, barbearia ou estética que a gente abriu em dezembro de 2026. <a class="link-cor" href="/blog/estudo-sites-de-salao-2026/">Ver o estudo →</a></p>
+        </div>
+        <div class="entra">
+          <p class="apoio formas-abre">Mostrar já põe o seu salão na frente. Você escolhe como, serviço por serviço:</p>
+          <ul class="formas">
+            {formas.map((f, i) => (
+              <li style={`--i:${i}`}>
+                <div><h3>{f.nome}</h3><p>{f.texto}</p></div>
+                <p class="etiqueta"><span>{f.servico}</span><b>{f.valor}</b></p>
+              </li>
+            ))}
+          </ul>
+          <p class="formas-obs">Valores do salão de exemplo.</p>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section aria-labelledby="h-precos-salao">
-    <div class="wrap">
-      <div class="cabeca">
-        <h2 id="h-precos-salao">Como mostrar preço de salão no site</h2>
-        <p>Mostrar preço já põe o seu salão na frente: num estudo da Selari com 82 sites de salões, barbearias e estéticas, <a href="/blog/estudo-sites-de-salao-2026/">só 9 mostravam o preço de algum serviço</a>. Cabelo varia, e o preço também. Estas três formas resolvem quase todos os serviços.</p>
-      </div>
-      <ul class="salao-precos">
-        <li><h3>Preço fixo</h3><p>Para o que leva sempre o mesmo tempo e produto.</p><p class="ex">Escova, manicure, sobrancelha</p></li>
-        <li><h3>“A partir de”</h3><p>Para o que muda com o tamanho do cabelo. Diga o que faz o preço subir.</p><p class="ex">Corte, hidratação, progressiva</p></li>
-        <li><h3>Sob avaliação</h3><p>Para o que depende do estado do cabelo. O botão já pede uma foto no WhatsApp.</p><p class="ex">Mechas, correção de cor, alongamento</p></li>
-      </ul>
-    </div>
-  </section>
-
-  <section aria-labelledby="h-regras">
-    <div class="wrap">
-      <div class="salao-painel">
-        <div class="cabeca">
-          <h2 id="h-regras">Suas regras, escritas antes de a cliente marcar</h2>
-          <p>Cobrar sinal ou falar de atraso fica mais fácil quando está no site. Você define a regra e a gente coloca.</p>
+    <!-- COMBINADOS: a folha da agenda do salão -->
+    <section class="sec" aria-labelledby="h-regras">
+      <div class="wrap agenda-lado">
+        <div class="entra">
+          <p class="etq">Os seus combinados</p>
+          <h2 id="h-regras">Suas regras, escritas antes de a cliente&nbsp;marcar</h2>
+          <p class="apoio apoio-ex">Cobrar sinal ou falar de atraso fica mais fácil quando já está no site. Você define a regra e a gente coloca.</p>
         </div>
-        <ul class="salao-regras">
-          <li><b>Sinal.</b> Para quais serviços você cobra, quanto é e se o valor entra no total.</li>
-          <li><b>Atraso.</b> Quantos minutos você espera antes de remarcar.</li>
-          <li><b>Desmarcar.</b> Com quanto tempo de antecedência a cliente precisa avisar.</li>
-          <li><b>Preparo.</b> Se precisa vir com o cabelo lavado ou fazer teste de mecha.</li>
-        </ul>
+        <div class="agenda entra">
+          <ul>{combinados.map(([nome, texto], i) => <li style={`--i:${i}`}><h3>{nome}</h3><p>{texto}</p></li>)}</ul>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section aria-labelledby="h-caso">
-    <div class="wrap">
-      <div class="cabeca">
-        <h2 id="h-caso">Um site de cliente, no ar</h2>
-        <p>A Camila é nutricionista, e o site tem as cores dela. O do salão sai com as suas.</p>
+    <!-- CLIENTE DE VERDADE: a fala da Camila em cima da rua, com a loja dela acesa -->
+    <section class="sec caso" aria-labelledby="h-caso">
+      <div class="wrap fala entra">
+        <h2 class="etq" id="h-caso">Site de cliente, no ar</h2>
+        <blockquote>“Gostei muito do meu site, ficou interativo, com um design moderno e com a minha cara. Gostei do atendimento, foram bem atenciosos e me deram todo o suporte que precisava para tirar as dúvidas. Super recomendo.”</blockquote>
+        <p class="depo-quem"><span class="rosto" aria-hidden="true"></span><span><b>Camila Kutzner</b>Nutricionista em Joinville</span></p>
+        <a class="link-cor" href="https://nutricionistacamilakutzner.com/" target="_blank" rel="noopener">Ver o site dela →</a>
       </div>
-      <div class="exemplos um">
-        <article class="exemplo">
-          <a class="exemplo-foto" href="https://nutricionistacamilakutzner.com/" target="_blank" rel="noopener"><picture><source type="image/avif" srcset="/exemplos/camila-kutzner-560.avif 560w, /exemplos/camila-kutzner-1120.avif 1120w" sizes="(max-width: 760px) 88vw, 760px" /><img src="/exemplos/camila-kutzner.webp" width="1120" height="700" loading="lazy" decoding="async" alt="Site da nutricionista Camila Kutzner, de Joinville, feito pela Selari" /></picture></a>
-          <div class="exemplo-info"><blockquote class="depo"><p>“Gostei muito do meu site, ficou interativo, com um design moderno e com a minha cara. Gostei do atendimento, foram bem atenciosos e me deram todo o suporte que precisava para tirar as dúvidas. Super recomendo.”</p><cite>Camila Kutzner, nutricionista</cite></blockquote><p><strong>Camila Kutzner, nutricionista em Joinville.</strong> Site de cliente, no ar.</p><a class="btn btn-sec btn-peq" href="https://nutricionistacamilakutzner.com/" target="_blank" rel="noopener">Ver o site</a></div>
-        </article>
-      </div>
-    </div>
-  </section>
+      <Rua />
+    </section>
 
-  <Planos />
-  <ComoFunciona />
-
-  <section id="duvidas" aria-labelledby="h-faq">
-    <script type="application/ld+json" set:html={JSON.stringify(dadosFaq)} />
-    <div class="wrap">
-      <div class="cabeca">
-        <h2 id="h-faq">Dúvidas de quem tem salão</h2>
-      </div>
-      <div class="faq">
-        {duvidas.map((d) => <details><summary>{d.pergunta}</summary><p>{d.resposta}</p></details>)}
-      </div>
-      <div class="cta-meio">
-        <p>Outras dúvidas (fidelidade, domínio, alterações) estão na <a href="/#duvidas">página inicial</a>. Comparando preços? Veja <a href="/blog/quanto-custa-um-site/">quanto custa fazer um site</a>.</p>
-        <a class="btn btn-sec" data-zap="salao-duvidas" href={zap('Oi, tenho um salão e uma dúvida sobre o site: ')} target="_blank" rel="noopener">Pergunta no WhatsApp</a>
-      </div>
-    </div>
-  </section>
-
-  <Final quem="sua cliente" mensagem={msg} origem="salao-final" />
-  <Fragment slot="depois">
-    <script is:inline set:html={noite}></script>
-  </Fragment>
+    <Valor msg={msg} origem="salao-valor" />
+    <Conta
+      msg={msg} origem="salao-conta" gasto={150} novos={3}
+      titulo="Quantas clientes pagam o seu&nbsp;site?" apoio="Os R$ 150 são só um exemplo. Arraste e coloque os seus números."
+      rotuloGasto="Quanto cada cliente gasta" rotuloNovos="Clientes novas por mês pelo site"
+    />
+    <Passos msg={msg} origem="salao-como" recado="Oi, quero o site do meu salão!" endereco="seusalao.com.br" />
+    <Duvidas lista={duvidas.map((d) => [d.pergunta, d.resposta])} titulo="Dúvidas de quem tem salão" msg="Oi, tenho um salão e uma dúvida sobre o site: ">
+      <p class="apoio">Fidelidade, domínio e alterações: veja as <a class="link-cor" href="/#duvidas">dúvidas gerais</a>. Comparando preços? Veja <a class="link-cor" href="/blog/quanto-custa-um-site/">quanto custa fazer um site</a>.</p>
+    </Duvidas>
+    <Fim msg={msg} origem="salao-final" quem="cliente" seu="sua" />
+  </div>
 </Base>
 
 <script>
-  // Encaixe dos cards preso ao scroll, igual ao da home (scripts/encaixe.ts)
-  import { encaixa } from '../scripts/encaixe';
-  encaixa(document.querySelector('.salao-cartoes'), document.getElementById('bento-salao'));
+  import '../scripts/nova';
 </script>
 
 <style>
-  /* Título: a busca entre aspas começa linha própria, com as aspas penduradas para fora da margem (a letra fica alinhada) */
-  .salao-hero h1 .termo { display: block; text-indent: -0.42em; }
-  .salao-hero h1 { font-size: clamp(44px, 6.4vw, 80px); }
+  .espelho-lado { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 80px; align-items: end; }
+  /* a imagem tem os cantos e um passo de lâmpada de cada lado; o passo se repete, então nenhuma lâmpada estica.
+     --e: escala da arte (1 = moldura de 54px); --m: largura da moldura */
+  .espelho { --e: 1; --m: calc(54px * var(--e)); position: relative; padding: calc(var(--m) + 34px) calc(var(--m) + 22px) calc(var(--m) + 23px * var(--e) + 26px); }
+  .espelho::before { content: ''; position: absolute; inset: 0; border: 0 solid transparent; border-image: url('/previa/espelho.webp') 295 244 340 244 fill / calc(147.5px * var(--e)) calc(122px * var(--e)) calc(170px * var(--e)) round; border-image-source: image-set(url('/previa/espelho.avif') type('image/avif'), url('/previa/espelho.webp') type('image/webp')); }
+  .anima.espelho::before { animation: acende-espelho .9s .1s steps(5) backwards; }
+  @keyframes acende-espelho { from { filter: brightness(.35); } }
+  .seca { display: block; width: 340px; height: auto; margin: 22px -62px 0 auto; position: relative; z-index: 2; }
+  .anima .seca { animation: chega-seca .8s .1s cubic-bezier(.3,1.1,.5,1) backwards; }
+  @keyframes chega-seca { from { opacity: 0; transform: translateX(-90px) rotate(-6deg); } }
+  .notas { position: relative; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 32px 18px; }
+  .nota { position: relative; padding: 24px 17px 17px; border-radius: 5px; background: #F3E7DF; color: #2B2F45; transform: rotate(var(--t, -1.3deg)); }
+  .nota:nth-child(3n + 2) { --t: 1.1deg; }
+  .nota:nth-child(3n) { --t: .7deg; }
+  /* a fita que cola o bilhete no vidro */
+  .nota::before { content: ''; position: absolute; left: 50%; top: -10px; width: 70px; height: 21px; margin-left: -35px; background: #C97F79; transform: rotate(-3deg); }
+  .nota h3 { margin: 0 0 5px; font: 700 18px/1.2 var(--sans); letter-spacing: -0.02em; color: inherit; text-wrap: balance; }
+  .nota p { margin: 0; font-size: 15.5px; line-height: 1.42; color: inherit; text-wrap: pretty; }
+  /* o vento do secador traz os bilhetes da esquerda */
+  .anima .nota { animation: vento .7s calc(.45s + var(--i) * .11s) cubic-bezier(.2,1.2,.4,1) backwards; }
+  @keyframes vento { from { opacity: 0; transform: translate(-150px, 26px) rotate(-24deg); } }
 
-  /* Celular com a foto do site de exemplo */
-  .salao-vitrine { margin: 0; display: grid; gap: 18px; justify-items: center; }
-  .salao-vitrine figcaption { font-size: 14px; line-height: 1.5; color: var(--apoio); max-width: 34ch; text-align: center; }
-  .salao-vitrine figcaption b { color: var(--lua); font-weight: 600; }
-  .celular { width: min(300px, 78vw); padding: 10px; border-radius: 42px; background: var(--raised); border: 1px solid var(--border); box-shadow: 0 30px 80px -30px rgba(0, 0, 0, .8); }
-  .celular img { display: block; width: 100%; height: auto; border-radius: 32px; }
-  .celular { display: block; transition: transform .25s; }
-  .celular:hover { transform: translateY(-4px); }
-  .salao-vitrine figcaption a { color: var(--lua); white-space: nowrap; }
+  .preco-lado { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 80px; align-items: center; }
+  .painel { display: grid; grid-template-columns: repeat(14, 1fr); gap: 13px; max-width: 470px; margin: 30px 0 28px; }
+  .painel i { aspect-ratio: 1; border-radius: 50%; background: #2A3358; }
+  .painel .on { background: var(--vagalume); }
+  .anima .painel .on { animation: liga-site .35s calc(.5s + var(--i) * .13s) steps(3) backwards; }
+  @keyframes liga-site { from { background: #2A3358; } }
+  .formas-abre { margin-top: 0; }
+  .formas { list-style: none; margin: 22px 0 0; padding: 0; }
+  .formas li { display: grid; grid-template-columns: minmax(0, 1fr) 216px; gap: 26px; align-items: center; padding: 24px 0; border-top: 1px solid var(--bd); }
+  .formas h3 { margin: 0 0 6px; font-family: var(--display); font-weight: 700; font-size: 27px; line-height: 1.15; letter-spacing: -0.02em; color: var(--lua); }
+  .formas li div p { margin: 0; font-size: 16.5px; line-height: 1.5; color: var(--apoio); text-wrap: pretty; }
+  /* etiqueta de preço com o furo do barbante */
+  .etiqueta { position: relative; margin: 0; padding: 15px 16px 15px 44px; border-radius: 6px 12px 12px 6px; background: #F3E7DF; color: #2B2F45; clip-path: polygon(20px 0, 100% 0, 100% 100%, 20px 100%, 0 50%); transform-origin: 0 50%; }
+  .etiqueta::before { content: ''; position: absolute; left: 20px; top: 50%; width: 11px; height: 11px; margin-top: -5.5px; border-radius: 50%; background: var(--pg); }
+  .etiqueta span { display: block; font-size: 14.5px; line-height: 1.3; }
+  .etiqueta b { display: block; font-size: 19px; line-height: 1.25; letter-spacing: -0.02em; white-space: nowrap; }
+  .anima .etiqueta { animation: balanca-etq .9s calc(.35s + var(--i) * .16s) cubic-bezier(.3,1.5,.5,1) backwards; }
+  @keyframes balanca-etq { from { opacity: 0; transform: rotate(38deg); } }
+  .formas-obs { margin: 4px 0 0; font-size: 14px; color: var(--apoio); }
 
-  /* 6 cards em 4 colunas e 2 linhas, como na página de nutricionista. Em tela média, 2 colunas. */
-  .salao-bento { grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: 1120px; }
-  .salao-bento .bento-alto { grid-column: 4; grid-row: 1 / 3; }
-  @media (max-width: 1000px) { .salao-bento { grid-template-columns: repeat(2, minmax(0, 1fr)); } .salao-bento .bento-alto { grid-column: auto; grid-row: auto; } }
-  @media (max-width: 560px) { .salao-bento { grid-template-columns: 1fr; } .salao-bento .bento-largo { grid-column: auto; } }
-  .salao-cartoes { margin-top: 0; }
+  .agenda-lado { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: 80px; align-items: center; }
+  .agenda { order: -1; position: relative; padding: 58px 36px 20px; border-radius: 22px; background: #F3E7DF; color: #2B2F45; }
+  /* os furos da espiral */
+  .agenda::before { content: ''; position: absolute; inset: 20px 30px auto; height: 16px; background: radial-gradient(circle, var(--pg) 7px, transparent 7.5px) 0 0 / 40px 16px round; }
+  .agenda ul { list-style: none; margin: 0; padding: 0; }
+  .agenda li { display: grid; grid-template-columns: 138px minmax(0, 1fr); gap: 18px; align-items: baseline; padding: 21px 0; border-top: 1px solid #D9C6B9; }
+  .agenda h3 { margin: 0; font-family: var(--display); font-weight: 700; font-size: 25px; line-height: 1.15; letter-spacing: -0.02em; color: #A83E4B; }
+  .agenda p { margin: 0; font-size: 16.5px; line-height: 1.5; color: inherit; text-wrap: pretty; }
+  .anima.agenda li { animation: escreve-regra .6s calc(.2s + var(--i) * .2s) cubic-bezier(.4,0,.2,1) backwards; }
+  @keyframes escreve-regra { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
 
-  .salao-exemplo { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: clamp(28px, 4vw, 56px); align-items: center; }
-  .salao-exemplo ul { list-style: none; margin: 0 0 28px; padding: 0; display: grid; gap: 18px; }
-  .salao-exemplo li { color: var(--apoio); font-size: 16px; line-height: 1.55; }
-  .salao-exemplo b { display: block; color: var(--lua); font-weight: 600; font-size: 17px; }
-  @media (max-width: 900px) { .salao-exemplo { grid-template-columns: minmax(0, 1fr); } }
+  .caso .fala { max-width: 820px; text-align: center; }
+  .caso .fala .depo-quem { justify-content: center; text-align: left; margin: 26px 0 18px; }
+  .caso h2.etq { font: 600 14px/1.4 var(--sans); letter-spacing: 0; color: var(--asa); }
 
-  .salao-precos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
-  .salao-precos li { border-top: 1px solid var(--border); padding-top: 22px; }
-  .salao-precos h3 { margin: 0 0 8px; font-size: 24px; }
-  .salao-precos p { margin: 0; color: var(--apoio); font-size: 16px; line-height: 1.55; }
-  .salao-precos .ex { margin-top: 14px; color: var(--vagalume); }
-
-  .salao-painel { border: 1px solid var(--border); border-radius: var(--r-g); padding: clamp(28px, 5vw, 56px); background: var(--raised); }
-  .salao-painel .cabeca { margin-bottom: 32px; }
-  .salao-regras { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 32px; }
-  .salao-regras li { color: var(--apoio); font-size: 16px; line-height: 1.55; }
-  .salao-regras b { display: block; color: var(--lua); font-weight: 600; font-size: 17px; margin-bottom: 4px; }
-
-  #duvidas .cta-meio a:not(.btn) { color: var(--vagalume); text-underline-offset: 3px; }
-
-  @media (max-width: 760px) {
-    .salao-precos, .salao-regras { grid-template-columns: minmax(0, 1fr); }
+  @media (max-width: 1060px) {
+    .espelho-lado, .preco-lado, .agenda-lado { gap: 44px; }
+    .espelho { --e: .8; }
+    .seca { width: 260px; margin-right: -46px; }
+    .formas li { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+    .etiqueta { justify-self: start; min-width: 200px; }
+    .agenda li { grid-template-columns: 1fr; gap: 4px; }
   }
+  @media (max-width: 860px) {
+    .espelho-lado, .preco-lado, .agenda-lado { grid-template-columns: minmax(0, 1fr); }
+    .espelho-lado { gap: 0; }
+    /* no celular ele fica de pé em cima do espelho */
+    .seca { width: 170px; margin: 14px auto -8px 24px; }
+    .agenda { order: 0; padding: 52px 22px 10px; }
+    .painel { gap: 11px; }
+  }
+  @media (max-width: 620px) {
+    .espelho { --e: .6; padding: calc(var(--m) + 24px) calc(var(--m) + 12px) calc(var(--m) + 23px * var(--e) + 14px); }
+    .notas { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+    .nota { padding: 18px 15px 12px; }
+    .formas h3 { font-size: 24px; }
+  }
+  @media (max-width: 374px) { #exemplo .nuvem-dir { top: -34px; right: -110px; } }
 </style>

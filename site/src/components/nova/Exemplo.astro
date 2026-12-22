@@ -1,0 +1,75 @@
+---
+// O site da Camila no computador e no celular, o depoimento e a rua com a loja dela acesa
+import Mostruario from './Mostruario.astro';
+import Rua from './Rua.astro';
+import { zap } from '../../data/site';
+// lado = título ao lado do site (sem a faixa de título em cima); as informações da cliente vão para baixo da janela
+const { lado = false, etq, titulo, apoio, fala, msg, origem } = Astro.props;
+// Fundo da seção do exemplo: [esquerda %, topo %]
+const estrelas = [[4,6],[11,17],[19,4],[27,11],[38,7],[46,15],[55,5],[63,12],[71,3],[79,19],[93,24],[97,41],[2,38],[96,58],[3,61],[88,33]];
+const luzinhas = [[7,27],[92,47],[96,23],[5,52],[95,66],[3,78]];
+---
+<!-- EXEMPLO: o site da cliente no computador e no celular ao mesmo tempo, com o depoimento ao lado -->
+<section class="sec sec-nuvens" id="exemplo" aria-labelledby="h-ex">
+  <div class="ceu-ex" aria-hidden="true">
+    {estrelas.filter(([x, y]) => !lado || x < 5 || x > 95 || y < 6).map(([x, y]) => <i class="estrela" style={`left:${x}%;top:${y}%`}></i>)}
+    {luzinhas.filter(([x]) => !lado || x < 10 || x > 91).map(([x, y], i) => <i class="luzinha" style={`left:${x}%;top:${y}%;animation-delay:${-i * 1.7}s`}></i>)}
+  </div>
+  <picture><source type="image/avif" srcset="/previa/nuvem-a-420.avif" /><img class="nuvem nuvem-dir" src="/previa/nuvem-a.webp" width="420" height="196" loading="lazy" alt="" /></picture>
+  <div class="wrap">
+    {lado ? (
+      <div class="vitrine vitrine-lado">
+        <div class="lado-site">
+          <Mostruario />
+          <div class="entra">
+            <ul class="fatos">
+              <li>Botão do WhatsApp<b>Agendar consulta</b></li>
+              <li>Avaliações do Google<b><span data-conta="5" data-casas="1">5,0</span> · <span data-conta="15">15</span> avaliações</b></li>
+              <li>Atendimento<b>Presencial ou online</b></li>
+            </ul>
+          </div>
+        </div>
+        <div class="lado-texto">
+          <div class="cab-sec entra">
+            <p class="etq">{etq}</p>
+            <h2 id="h-ex">{titulo}</h2>
+              {apoio && <p class="apoio apoio-ex">{apoio}</p>}
+          </div>
+          <div class="fala entra">
+            <blockquote>“{fala}”</blockquote>
+            <p class="depo-quem"><span class="rosto" aria-hidden="true"></span><span><b>Camila Kutzner</b>Nutricionista em Joinville</span></p>
+            <div class="links">
+              <a class="pilula" href={zap(msg)} target="_blank" rel="noopener" data-zap={origem}>Quero um assim <span aria-hidden="true">↗</span></a>
+              <a class="link-cor" href="https://nutricionistacamilakutzner.com/" target="_blank" rel="noopener">Ver o site dela →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    ) : (
+      <Fragment>
+        <div class="cab-sec entra">
+          <p class="etq">{etq}</p>
+          <h2 id="h-ex">{titulo}</h2>
+            {apoio && <p class="apoio apoio-ex">{apoio}</p>}
+        </div>
+        <div class="vitrine">
+          <Mostruario />
+          <div class="fala entra">
+            <blockquote>“{fala}”</blockquote>
+            <p class="depo-quem"><span class="rosto" aria-hidden="true"></span><span><b>Camila Kutzner</b>Nutricionista em Joinville</span></p>
+            <ul class="fatos">
+              <li>Botão do WhatsApp<b>Agendar consulta</b></li>
+              <li>Avaliações do Google<b><span data-conta="5" data-casas="1">5,0</span> · <span data-conta="15">15</span> avaliações</b></li>
+              <li>Atendimento<b>Presencial ou online</b></li>
+            </ul>
+            <div class="links">
+              <a class="pilula" href={zap(msg)} target="_blank" rel="noopener" data-zap={origem}>Quero um assim <span aria-hidden="true">↗</span></a>
+              <a class="link-cor" href="https://nutricionistacamilakutzner.com/" target="_blank" rel="noopener">Ver o site dela →</a>
+            </div>
+          </div>
+        </div>
+      </Fragment>
+    )}
+  </div>
+  <Rua />
+</section>

@@ -16,8 +16,10 @@ interface Props {
   indexar?: boolean; // false = o Google não mostra esta página (ex.: blog ainda vazio)
   imagem?: string; // prévia do link, 1200×630 (padrão: a da home)
   imagemAlt?: string;
+  topo?: boolean; // false = a página traz o próprio menu (visual novo)
+  fontesLeves?: boolean; // true = fontes do próprio site, só com o que a página usa (mais rápido no celular)
 }
-const { titulo, descricao, abertura = false, tipo = 'website', indexar = true, imagem = '/og.jpg', imagemAlt = 'Selari: Seu negócio, aceso. Site com a cara do seu Instagram, no Google e no WhatsApp.' } = Astro.props;
+const { titulo, descricao, abertura = false, tipo = 'website', indexar = true, imagem = '/og.jpg', imagemAlt = 'Selari: Seu negócio, aceso. Site com a cara do seu Instagram, no Google e no WhatsApp.', topo = true, fontesLeves = false } = Astro.props;
 // Endereço oficial desta página (evita o Google contar a mesma página duas vezes)
 const endereco = new URL(Astro.url.pathname, Astro.site).href;
 ---
@@ -46,17 +48,35 @@ const endereco = new URL(Astro.url.pathname, Astro.site).href;
     <meta name="twitter:card" content="summary_large_image" />
     <slot name="cabeca" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..700,0..100&family=Figtree:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" />
+    {fontesLeves ? (
+      <Fragment>
+        <link rel="preload" as="font" type="font/woff2" href="/fontes/fraunces.woff2" crossorigin />
+        <link rel="preload" as="font" type="font/woff2" href="/fontes/figtree.woff2" crossorigin />
+        <style is:inline>
+          @font-face { font-family: "Fraunces"; src: url(/fontes/fraunces.woff2) format("woff2"); font-weight: 400 700; font-display: swap; }
+          @font-face { font-family: "Figtree"; src: url(/fontes/figtree.woff2) format("woff2"); font-weight: 400 700; font-display: swap; }
+          html:root { --mono: "Figtree", system-ui, sans-serif; }
+        </style>
+      </Fragment>
+    ) : (
+      <Fragment>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..700,0..100&family=Figtree:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" />
+      </Fragment>
+    )}
   </head>
   <body>
-    <Simbolos />
+    <Simbolos leve={fontesLeves} />
     {abertura && <Abertura />}
-    <Topo />
+    {topo && <Topo />}
     <main class="noite" id="noite">
-      <div class="rastro" aria-hidden="true"><svg id="rastro-svg"></svg></div>
-      <div class="voo" id="voo" aria-hidden="true"><svg><use href="#vagalume-voo"/></svg></div>
+      {!fontesLeves && (
+        <Fragment>
+          <div class="rastro" aria-hidden="true"><svg id="rastro-svg"></svg></div>
+          <div class="voo" id="voo" aria-hidden="true"><svg><use href="#vagalume-voo"/></svg></div>
+        </Fragment>
+      )}
       <slot />
     </main>
     <ZapFlutuante />

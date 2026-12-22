@@ -1,0 +1,66 @@
+---
+// Como funciona: os três passos no varal de luzes
+import { zap } from '../../data/site';
+const { msg, origem, recado = 'Oi, quero o meu site!', endereco = 'seunegocio.com.br' } = Astro.props;
+const passos = [
+  { curto: 'Chama', titulo: 'Você chama no WhatsApp', texto: 'Começa com uma mensagem. Depois você manda as fotos e as informações do seu trabalho.' },
+  { curto: 'Monta', titulo: 'A gente monta', texto: 'Em até 3 dias úteis o seu site fica pronto, com a cara do seu perfil.' },
+  { curto: 'No ar', titulo: 'Você aprova e ele vai ao ar', texto: 'Uma rodada de ajustes inclusa. Aprovou, o site entra no seu endereço.' },
+];
+// Lâmpadas do varal: posição ao longo do fio (0 = começo da primeira coluna, 1 = fim da última)
+const lampadas = [-0.15, -0.05, 0.045, 0.329, 0.671, 0.955, 1.05, 1.15];
+---
+<!-- COMO FUNCIONA: os três passos pendurados num varal de luzes; caem, balançam e as lâmpadas acendem -->
+<section class="sec sec-varal" id="como" aria-labelledby="h-como">
+  <div class="wrap">
+    <div class="cab-sec entra">
+      <p class="etq">Como fazer o seu site · 3 passos</p>
+      <h2 id="h-como">Do WhatsApp ao site no&nbsp;ar, sem aprender nada.</h2>
+    </div>
+    <div class="varal">
+      <div class="fio entra" aria-hidden="true">
+        <svg viewBox="0 0 100 60" preserveAspectRatio="none"><path d="M-50 -180 Q50 300 150 -180" /></svg>
+        {lampadas.map((x, i) => <i class="lampada" style={`left:${x * 100}%;top:${Math.round(240 * x * (1 - x))}px;--i:${i}`}></i>)}
+      </div>
+      <ol class="crachas">
+        <li class="entra">
+          <i class="lampada lampada-cel" style="--i:1" aria-hidden="true"></i><i class="lampada lampada-cel" style="--i:3" aria-hidden="true"></i>
+          <div class="cracha cracha-zap">
+            <span class="pregador" aria-hidden="true"></span>
+            <div class="cracha-arte" aria-hidden="true">
+              <picture><source type="image/avif" srcset="/previa/zap-640.avif" /><img src="/previa/zap-900.webp" width="900" height="907" loading="lazy" decoding="async" alt="" /></picture>
+              <span class="recado">{recado}</span>
+            </div>
+            <div class="cracha-texto"><span class="cracha-num" aria-hidden="true">1</span><h3>{passos[0].titulo}</h3><p>{passos[0].texto}</p></div>
+          </div>
+        </li>
+        <li class="entra">
+          <i class="lampada lampada-cel" style="--i:1" aria-hidden="true"></i><i class="lampada lampada-cel" style="--i:3" aria-hidden="true"></i>
+          <div class="cracha cracha-monta">
+            <span class="pregador" aria-hidden="true"></span>
+            <div class="cracha-arte" aria-hidden="true">
+              <picture><source type="image/avif" srcset="/previa/oficina-688.avif" /><img src="/previa/oficina.webp" width="688" height="564" loading="lazy" decoding="async" alt="" /></picture>
+              <span class="recado recado-monta">Montando o seu site<span class="barra"></span></span>
+            </div>
+            <div class="cracha-texto"><span class="cracha-num" aria-hidden="true">2</span><h3>{passos[1].titulo}</h3><p>{passos[1].texto}</p></div>
+          </div>
+        </li>
+        <li class="entra">
+          <i class="lampada lampada-cel" style="--i:1" aria-hidden="true"></i><i class="lampada lampada-cel" style="--i:3" aria-hidden="true"></i>
+          <div class="cracha cracha-ar">
+            <span class="pregador" aria-hidden="true"></span>
+            <div class="cracha-arte" aria-hidden="true">
+              <picture><source media="(max-width: 860px)" type="image/avif" srcset="/previa/porta-faixa-800.avif" /><source type="image/avif" srcset="/previa/porta-faixa-1000.avif" /><img src="/previa/porta-faixa.webp" width="1600" height="726" loading="lazy" decoding="async" alt="" /></picture>
+              <span class="recado recado-ar"><span class="ponto"></span>{endereco}</span>
+            </div>
+            <div class="cracha-texto"><span class="cracha-num" aria-hidden="true">3</span><h3>{passos[2].titulo}</h3><p>{passos[2].texto}</p></div>
+          </div>
+        </li>
+      </ol>
+    </div>
+    <div class="links">
+      <a class="pilula" href={zap(msg)} target="_blank" rel="noopener" data-zap={origem}>Quero meu site <span aria-hidden="true">↗</span></a>
+      <a class="link-cor" href="#preco">Ver o preço →</a>
+    </div>
+  </div>
+</section>

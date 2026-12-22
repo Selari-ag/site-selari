@@ -1,0 +1,45 @@
+---
+// Simulador: quantos clientes pagam o site. Cada página pode trocar os textos e o valor em que ele abre.
+import { contaDoSite, reais } from '../../data/conta';
+import { unico } from '../../data/oferta';
+import { zap } from '../../data/site';
+const {
+  msg, origem, gasto = 80, novos = 3,
+  titulo = 'Quantos clientes pagam o seu&nbsp;site?', apoio = 'Arraste e coloque os números do seu negócio.',
+  rotuloGasto = 'Quanto cada cliente gasta', rotuloNovos = 'Clientes novos por mês pelo site',
+  frases = ['cliente paga o site', 'clientes pagam o site'],
+} = Astro.props;
+const inicio = { gasto, novos };
+const conta = contaDoSite(Number(unico.preco), gasto, novos);
+---
+<!-- A CONTA: a pessoa arrasta os números dela e vê quantos clientes pagam o site; o gráfico cresce em duas ondas -->
+<section class="sec" id="conta" aria-labelledby="h-conta">
+  <div class="wrap conta" data-preco={unico.preco}>
+    <div class="entra">
+      <p class="etq">Faça a conta</p>
+      <h2 id="h-conta"><Fragment set:html={titulo} /></h2>
+      <p class="apoio">{apoio}</p>
+      <label class="regua"><span>{rotuloGasto}</span><b data-vale="gasto">{reais(inicio.gasto)}</b>
+        <span class="regua-trilho"><input type="range" name="gasto" min="20" max="1000" step="10" value={inicio.gasto} autocomplete="off" /></span></label>
+      <label class="regua"><span>{rotuloNovos}</span><b data-vale="novos">{inicio.novos}</b>
+        <span class="regua-trilho"><input type="range" name="novos" min="1" max="20" step="1" value={inicio.novos} autocomplete="off" /></span></label>
+    </div>
+    <div class="conta-lado entra">
+      <div class="conta-arte" aria-hidden="true"><picture><source type="image/avif" srcset="/previa/pote.avif" /><img src="/previa/pote.webp" width="458" height="470" loading="lazy" decoding="async" alt="" /></picture></div>
+      <p class="conta-num"><b data-conta={conta.clientes}>{conta.clientes}</b> <span data-vale="frase" data-um={frases[0]} data-varios={frases[1]}>{frases[conta.clientes === 1 ? 0 : 1]}</span></p>
+      <ul class="legenda"><li>Pagando os {reais(Number(unico.preco))} do site</li><li>O que entra depois</li></ul>
+      <div class="grafico" role="img" aria-label="Quanto entra em 12 meses, somando mês a mês">
+        {conta.meses.map((m, i) => <span class="mes" style={`--i:${i};--p:${m.paga}%;--m:${m.mais}%`}><i class="mes-mais"></i><i class="mes-paga"></i></span>)}
+      </div>
+      <p class="meses" aria-hidden="true"><span>1º mês</span><span>6º</span><span>12º</span></p>
+      <dl class="conta-fim">
+        <div><dt>O site se paga no</dt><dd data-vale="mes">{conta.mes}º mês</dd></div>
+        <div><dt>Entram em 12 meses</dt><dd data-vale="ano">{reais(conta.ano)}</dd></div>
+      </dl>
+      <p class="conta-obs">Conta feita com os números que você colocou, sem descontar os seus custos. Não é promessa de resultado.</p>
+      <div class="links">
+        <a class="pilula" href={zap(msg)} target="_blank" rel="noopener" data-zap={origem}>Quero meu site <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </div>
+</section>

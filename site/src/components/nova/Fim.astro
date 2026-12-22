@@ -1,0 +1,21 @@
+---
+// Final: o farol, o campo e a rua inteira acendendo
+import Campo from './Campo.astro';
+const { msg, origem, quem, seu = 'seu' } = Astro.props;
+---
+<!-- FINAL: outra moldura, como o topo -->
+<section class="moldura moldura-final" aria-labelledby="h-final">
+  <picture><source media="(max-width: 860px)" type="image/avif" srcset="/previa/ceu-1100.avif" /><source type="image/avif" srcset="/previa/ceu-1100.avif 1100w, /previa/ceu-1920.avif 1920w" sizes="(max-width: 860px) 550px, 100vw" /><img class="ceu-final" src="/previa/ceu-1100.webp" width="1100" height="472" loading="lazy" alt="" /></picture>
+  <div class="ilha final-farol" aria-hidden="true"><span class="facho"></span><picture><source media="(max-width: 860px)" type="image/avif" srcset="/previa/farol-480.avif" /><source type="image/avif" srcset="/previa/farol-360.avif 360w, /previa/farol-640.avif 640w" sizes="(max-width: 860px) 180px, 350px" /><img src="/previa/farol.webp" width="640" height="667" loading="lazy" alt="" /></picture></div>
+  <div class="topo-texto">
+    <h2 id="h-final">Se você leu até aqui, <em>imagina {seu} {quem} lendo o seu.</em></h2>
+    <picture><source type="image/avif" srcset="/previa/vagalume-borda-340.avif" /><img class="espia-campo" src="/previa/vagalume-borda.webp" width="480" height="366" loading="lazy" alt="" /></picture>
+    <Campo msg={msg} origem={origem} />
+    <p class="miudo">Você só termina de pagar com o site aprovado e no&nbsp;ar</p>
+  </div>
+  <!-- a mesma rua do exemplo, agora inteira: a luz passa e todas as lojas acendem -->
+  <div class="rua-final" aria-hidden="true">
+    <picture><source media="(max-width: 860px)" type="image/avif" srcset="/previa/rua-apagada-1600.avif" /><source type="image/avif" srcset="/previa/rua-apagada-1200.avif 1200w, /previa/rua-apagada-2200.avif 2200w" sizes="(max-width: 860px) 600px, 100vw" /><img src="/previa/rua-apagada-2200.webp" width="2200" height="585" loading="lazy" alt="" /></picture>
+    <picture><source media="(max-width: 860px)" type="image/avif" srcset="/previa/rua-acesa-1600.avif" /><source type="image/avif" srcset="/previa/rua-acesa-1200.avif 1200w, /previa/rua-acesa-2200.avif 2200w" sizes="(max-width: 860px) 600px, 100vw" /><img class="rua-luz" src="/previa/rua-acesa-1200.webp" width="1200" height="319" loading="lazy" alt="" /></picture>
+  </div>
+</section>

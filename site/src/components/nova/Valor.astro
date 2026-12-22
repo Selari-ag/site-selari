@@ -1,0 +1,41 @@
+---
+// O bilhete do preço
+import Luzinhas from './Luzinhas.astro';
+import { zap } from '../../data/site';
+import { partes, unico } from '../../data/oferta';
+const { msg, origem } = Astro.props;
+---
+<!-- VALOR: bilhete em duas partes que chegam tortas e se encaixam; o preço gira e acende quando para -->
+<section class="sec sec-luzes" id="preco" aria-labelledby="h-valor">
+  <Luzinhas pontos={[[93, 16], [4, 38], [95, 56], [3, 76], [92, 92]]} />
+  <div class="wrap">
+    <div class="cab-sec entra">
+      <p class="etq">Pronto em até 3 dias úteis</p>
+      <h2 id="h-valor">Quanto custa um site na&nbsp;Selari?</h2>
+    </div>
+    <div class="bilhete entra">
+      <div class="bilhete-leva">
+        <h3>{unico.nome}</h3>
+        <p>Você manda as fotos e as informações pelo WhatsApp. A&nbsp;gente organiza os textos, monta e coloca no&nbsp;ar.</p>
+        <ul class="leva">
+          {unico.itens.map(([a, b]) => <li><svg class="leva-ic" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.56 3.69a9 9 0 0 0-2.92 1.95M3.69 8.56A9 9 0 0 0 3 12m.69 3.44a9 9 0 0 0 1.95 2.92m2.92 1.95A9 9 0 0 0 12 21m3.44-.69a9 9 0 0 0 2.92-1.95m1.95-2.92A9 9 0 0 0 21 12m-.69-3.44a9 9 0 0 0-1.95-2.92m-2.92-1.95A9 9 0 0 0 12 3m-3 9l2 2l4-4"/></svg><span>{a} <b>{b.replace('R$ ', 'R$\u00a0')}</b></span></li>)}
+        </ul>
+        <picture><source type="image/avif" srcset="/previa/vagalume-voando.avif" /><img class="bilhete-vagalume" src="/previa/vagalume-voando.webp" width="300" height="282" loading="lazy" alt="" /></picture>
+      </div>
+      <div class="bilhete-paga">
+        <p class="etq">Pago uma vez</p>
+        <p class="quanto">
+          <span class="so-leitor">R$ {unico.preco} {unico.unidade}</span>
+          <span class="cifrao" aria-hidden="true">R$</span>
+          {[...unico.preco].map((d, i) => <span class="rolo" aria-hidden="true" style={`--i:${i};--d:${d}`}><span class="fita"></span></span>)}
+        </p>
+        <p class="garantia">Você só termina de pagar com o site aprovado e no&nbsp;ar.</p>
+        <ul class="luzes">
+          {partes.map(([v, q], i) => <li class={i === 0 ? 'acesa' : ''}><span class="luz" aria-hidden="true"></span><span><b>R$ {v}</b> {q}</span></li>)}
+        </ul>
+        <a class="btn btn-principal" href={zap(msg)} target="_blank" rel="noopener" data-zap={origem}>Quero meu site</a>
+      </div>
+    </div>
+    <p class="sob-medida"><a class="link-cor" href={zap('Oi, vi o site da Selari e quero conversar sobre um projeto sob medida.')} target="_blank" rel="noopener">Loja virtual ou sistema? Conversar sobre o projeto →</a></p>
+  </div>
+</section>
