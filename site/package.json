@@ -10,7 +10,8 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "indexnow": "node scripts/indexnow.mjs"
+    "indexnow": "node scripts/indexnow.mjs",
+    "toques": "node scripts/toques.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.7",

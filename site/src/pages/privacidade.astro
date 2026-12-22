@@ -39,6 +39,7 @@ const atualizada = '22 de dezembro de 2026';
         <ul>
           <li><strong>Registros técnicos:</strong> a hospedagem (Cloudflare) registra dados como endereço IP, navegador e horário do acesso para manter o site no ar e protegê-lo contra ataques.</li>
           <li><strong>Contagem de visitas:</strong> o site usa o Cloudflare Web Analytics, que conta visitas, páginas vistas, de onde a pessoa veio e o tipo de aparelho, sem cookies e sem identificar quem visita.</li>
+          <li><strong>Toques nos botões:</strong> quando alguém toca num botão de WhatsApp da Selari ou usa o gerador de link, o site registra a página, o botão, o horário e se era celular ou computador, sem cookies, sem guardar o endereço IP e sem guardar o que foi digitado. Serve para saber quais páginas ajudam. Esses registros são apagados depois de 180 dias.</li>
           <li><strong>Site de exemplo:</strong> o exemplo de site para salão registra se foi aberto em celular ou computador, o tempo de visita, até onde a página foi vista e os botões tocados, sem cookies e sem guardar o endereço IP. Quando a Selari manda o link do exemplo para alguém, ele pode levar um código que mostra à Selari que aquele link foi aberto. Esses registros são apagados depois de 180 dias.</li>
           <li><strong>Gerador de link do WhatsApp:</strong> o número e a mensagem digitados no gerador ficam só no aparelho de quem usa. A Selari não recebe nem guarda esses dados. O botão "Testar" abre o link no WhatsApp.</li>
           <li><strong>Fontes:</strong> as letras das páginas da Selari vêm do próprio site. Só o exemplo de site para salão carrega as letras do Google Fonts, que recebe o endereço IP de quem abre o exemplo.</li>
@@ -116,7 +117,7 @@ const atualizada = '22 de dezembro de 2026';
 
       <section>
         <h2>11. Contato</h2>
-        <p>Dúvidas ou pedidos sobre seus dados: WhatsApp <a href={zap('Oi, tenho uma dúvida sobre meus dados na Selari.')} target="_blank" rel="noopener">{whatsappLegivel}</a> ou Instagram <a href="https://www.instagram.com/selari.ag/" target="_blank" rel="noopener">@selari.ag</a>.</p>
+        <p>Dúvidas ou pedidos sobre seus dados: WhatsApp <a data-zap="privacidade" href={zap('Oi, tenho uma dúvida sobre meus dados na Selari.')} target="_blank" rel="noopener">{whatsappLegivel}</a> ou Instagram <a href="https://www.instagram.com/selari.ag/" target="_blank" rel="noopener">@selari.ag</a>.</p>
       </section>
     </div>
   </article>

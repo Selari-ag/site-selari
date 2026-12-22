@@ -11,7 +11,7 @@ const { lista, titulo, msg } = Astro.props as { lista: string[][]; titulo: strin
     <div class="planos-texto entra">
       <p class="etq">Dúvidas</p>
       <h2 id="h-duv">{titulo}</h2>
-      <a class="link-cor" href={zap(msg)} target="_blank" rel="noopener">Ficou alguma dúvida? Pergunta no WhatsApp&nbsp;→</a>
+      <a class="link-cor" data-zap="duvidas" href={zap(msg)} target="_blank" rel="noopener">Ficou alguma dúvida? Pergunta no WhatsApp&nbsp;→</a>
       <slot />
     </div>
     <div class="conversa entra">
