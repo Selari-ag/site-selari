@@ -80,6 +80,8 @@ Contamos o teste inteiro em [dá para fazer site com o ChatGPT?](/blog/da-para-f
 | Quer arrastar e soltar, com suporte | Wix ou Hostinger, no plano pago |
 | Não quer mexer em nada | Alguém que faça por você |
 
+Para comparar também Base44 e Framer, com o preço de cada uma, veja [qual a melhor IA para criar site](/blog/melhor-ia-para-criar-site/).
+
 ## O que nenhuma IA faz por você?
 
 **As partes que tornam o site útil para o negócio:**

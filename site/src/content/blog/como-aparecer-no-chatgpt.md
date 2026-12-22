@@ -46,6 +46,8 @@ Ou seja: quem perguntou ao ChatGPT "me indica um bom salão em Aracaju" recebeu 
 | Horário e fotos | Deixam a ficha completa para quem clica |
 | Avaliações | Todos os indicados tinham 59 ou mais |
 
+Ainda não tem a ficha? Veja [como colocar o seu negócio no Google](/blog/como-colocar-meu-negocio-no-google/).
+
 Não compre avaliação. Peça às clientes satisfeitas, logo depois do atendimento, com o link direto da sua ficha.
 
 ## Como aparecer no Gemini?
@@ -72,7 +74,7 @@ Quem publica o preço controla o número que a IA repete. Quem não publica fica
 2. a lista de serviços, com preço ou "a partir de";
 3. endereço, bairro e cidade escritos por extenso;
 4. horário de funcionamento;
-5. o WhatsApp como link, não só como imagem.
+5. o WhatsApp como link, não só como imagem. Dá para criar no nosso [gerador grátis](/gerador-de-link-whatsapp/).
 
 Texto que só existe dentro de uma imagem é mais difícil de ler para qualquer busca. Escrito na página, ele pode ser lido e repetido, como o preço da barbearia.
 

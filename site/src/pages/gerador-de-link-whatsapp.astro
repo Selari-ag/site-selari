@@ -1,0 +1,222 @@
+---
+// Gerador de link do WhatsApp: a pessoa digita o número e a mensagem e copia o link wa.me.
+// Tudo roda no aparelho de quem usa: o número e a mensagem não são enviados nem guardados.
+// Formato do link conferido em 22/12/2026 na Central de Ajuda do WhatsApp (faq.whatsapp.com/5913398998672934).
+import Base from '../layouts/Base.astro';
+import { zap } from '../data/site';
+
+const endereco = 'https://selari.com.br/gerador-de-link-whatsapp/';
+const descricao = 'Digite o número com DDD, escreva a mensagem e copie o link wa.me pronto para o Instagram, o Google e o site. Grátis, sem cadastro, e nada fica guardado.';
+
+const modelos = [
+  { nome: 'Agendar', texto: 'Oi! Vi seu Instagram e quero agendar um horário.' },
+  { nome: 'Pedir preço', texto: 'Oi! Quero saber o preço de ' },
+  { nome: 'Orçamento', texto: 'Oi! Quero um orçamento. Preciso de ' },
+  { nome: 'Tirar dúvida', texto: 'Oi! Tenho uma dúvida sobre ' },
+];
+
+const perguntas = [
+  { p: 'Como criar um link do WhatsApp?', r: 'Escreva https://wa.me/ e, na sequência, o número com 55 e o DDD, só com dígitos. Exemplo de formato: https://wa.me/55DDDNÚMERO. O gerador desta página monta o link sozinho.' },
+  { p: 'O link do WhatsApp é grátis?', r: 'É. O link wa.me é um recurso do próprio WhatsApp, e este gerador também não cobra nem pede cadastro.' },
+  { p: 'Quem clica precisa ter o meu número salvo?', r: 'Não. Segundo o WhatsApp, o link abre a conversa sem precisar ter o número salvo na lista de contatos. O seu número precisa ter uma conta ativa no WhatsApp.' },
+  { p: 'O link funciona no computador?', r: 'Funciona. A Central de Ajuda do WhatsApp diz que a conversa em um clique funciona em celulares e no WhatsApp Web.' },
+  { p: 'A mensagem é enviada sozinha?', r: 'Não. Ela aparece escrita no campo da conversa, e a pessoa decide se envia, muda ou apaga.' },
+  { p: 'Vocês guardam o meu número?', r: 'Não. O link é montado no seu próprio aparelho. O número e a mensagem não são enviados para a Selari.' },
+];
+
+const dadosGoogle = [
+  {
+    '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Gerador de link do WhatsApp', url: endereco, description: descricao,
+    applicationCategory: 'BusinessApplication', operatingSystem: 'Qualquer navegador', inLanguage: 'pt-BR',
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'BRL' },
+    publisher: { '@type': 'Organization', name: 'Selari', url: 'https://selari.com.br/' },
+  },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: perguntas.map((q) => ({ '@type': 'Question', name: q.p, acceptedAnswer: { '@type': 'Answer', text: q.r } })) },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Selari', item: 'https://selari.com.br/' },
+    { '@type': 'ListItem', position: 2, name: 'Gerador de link do WhatsApp', item: endereco },
+  ] },
+];
+---
+<Base titulo="Gerador de link do WhatsApp grátis, com mensagem pronta" descricao={descricao}>
+  <script slot="cabeca" type="application/ld+json" set:html={JSON.stringify(dadosGoogle)} />
+  <article class="gerador">
+    <div class="wrap">
+      <header class="g-topo">
+        <h1>Gerador de link do WhatsApp</h1>
+        <p>Digite o número, escreva a mensagem e copie o link. É grátis, sem cadastro, e nada do que você digita sai do seu aparelho.</p>
+      </header>
+
+      <div class="g-caixa">
+        <div class="g-campo">
+          <label for="g-numero">Seu WhatsApp, com DDD</label>
+          <input id="g-numero" type="tel" inputmode="tel" autocomplete="off" placeholder="(11) 90000-0000" aria-describedby="g-aviso" />
+          <p id="g-aviso" class="aviso" role="status"></p>
+        </div>
+
+        <div class="g-campo">
+          <label for="g-texto">Mensagem que já aparece escrita <span>(opcional)</span></label>
+          <textarea id="g-texto" rows="3" placeholder="Oi! Quero agendar um horário."></textarea>
+          <div class="modelos" role="group" aria-label="Mensagens prontas">
+            {modelos.map((m) => <button type="button" data-modelo={m.texto}>{m.nome}</button>)}
+          </div>
+        </div>
+
+        <div class="saida">
+          <span class="rotulo" id="g-rotulo">Seu link</span>
+          <output id="g-link" for="g-numero g-texto" aria-labelledby="g-rotulo">Digite o número para ver o link</output>
+          <div class="acoes">
+            <button type="button" class="btn btn-principal" id="g-copiar" disabled>Copiar link</button>
+            <a class="btn btn-sec" id="g-testar" target="_blank" rel="noopener" aria-disabled="true">Testar</a>
+          </div>
+        </div>
+      </div>
+      <noscript><p class="aviso">O gerador precisa de JavaScript ligado. Sem ele, monte o link à mão com o passo a passo abaixo.</p></noscript>
+
+      <div class="texto">
+        <h2>Como criar o link do WhatsApp à mão?</h2>
+        <p><strong>Junte <code>https://wa.me/</code> com o seu número completo, só com dígitos.</strong> O número leva 55 (Brasil), o DDD e o telefone. Segundo a <a href="https://faq.whatsapp.com/5913398998672934?locale=pt_BR" target="_blank" rel="noopener">Central de Ajuda do WhatsApp</a>, não entram zeros antes do número, parênteses nem traços.</p>
+        <ul>
+          <li>Certo: <code>https://wa.me/55DDDNÚMERO</code></li>
+          <li>Errado: <code>https://wa.me/+55-(DDD) NÚMERO</code></li>
+        </ul>
+
+        <h2>Como colocar uma mensagem pronta no link?</h2>
+        <p><strong>Acrescente <code>?text=</code> e a mensagem no fim do link.</strong> Os espaços viram <code>%20</code>, e os acentos também viram código. O gerador faz isso sozinho. A mensagem aparece escrita na conversa, e a pessoa só aperta enviar.</p>
+
+        <h2>Onde colocar o link do WhatsApp?</h2>
+        <p><strong>Onde o cliente já está quando decide falar com você:</strong></p>
+        <ul>
+          <li>no link do perfil do Instagram;</li>
+          <li>no botão do seu site;</li>
+          <li>na assinatura do e-mail e no cartão digital.</li>
+        </ul>
+        <p>Uma mensagem diferente em cada lugar ajuda a saber de onde a pessoa veio. No Instagram: "Oi! Vi seu Instagram". No site: "Oi! Vi seu site".</p>
+
+        <h2>O link abriu errado. O que conferir?</h2>
+        <p><strong>Quase sempre é o número.</strong> Confira se tem o DDD, se o celular está com o 9 na frente e se esse número tem WhatsApp ativo. Depois aperte "Testar" aqui em cima: tem que abrir uma conversa com você.</p>
+
+        <h2>Link do WhatsApp ou site?</h2>
+        <p><strong>O link resolve quem já quer falar. O site ajuda quem ainda está decidindo.</strong> Quem chega pelo Google costuma querer ver serviços, fotos e endereço antes de chamar. Se esse é o seu caso, veja <a href="/blog/como-colocar-meu-negocio-no-google/">como colocar o seu negócio no Google</a> e <a href="/blog/quanto-custa-um-site/">quanto custa um site</a>.</p>
+      </div>
+
+      <section class="perguntas" aria-labelledby="h-perguntas">
+        <h2 id="h-perguntas">Perguntas frequentes</h2>
+        {perguntas.map((q) => <details><summary>{q.p}</summary><p>{q.r}</p></details>)}
+      </section>
+
+      <aside class="chamada" aria-label="Site com a Selari">
+        <h2>Quer mais que um link?</h2>
+        <p>A Selari faz o seu site de uma página com serviços, fotos, mapa e botão de WhatsApp, pronto em até 3 dias úteis. R$ 597 pagos uma vez, sem mensalidade.</p>
+        <a class="btn btn-principal" data-zap="gerador-link" href={zap('Oi, usei o gerador de link da Selari e quero o meu site. Meu Instagram é @')} target="_blank" rel="noopener">Quero meu site</a>
+      </aside>
+    </div>
+  </article>
+</Base>
+
+<script>
+  const DDDS = new Set('11 12 13 14 15 16 17 18 19 21 22 24 27 28 31 32 33 34 35 37 38 41 42 43 44 45 46 47 48 49 51 53 54 55 61 62 63 64 65 66 67 68 69 71 73 74 75 77 79 81 82 83 84 85 86 87 88 89 91 92 93 94 95 96 97 98 99'.split(' '));
+  const el = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+  const numero = el<HTMLInputElement>('g-numero');
+  const texto = el<HTMLTextAreaElement>('g-texto');
+  const aviso = el('g-aviso');
+  const saida = el('g-link');
+  const copiar = el<HTMLButtonElement>('g-copiar');
+  const testar = el<HTMLAnchorElement>('g-testar');
+
+  // Devolve o número pronto para o wa.me ou o motivo de não estar pronto
+  function ler(valor: string): { ok?: string; erro?: string } {
+    const outroPais = /^\s*(\+|00)/.test(valor);
+    let n = valor.replace(/\D/g, '').replace(/^0+/, '');
+    if (!n) return {};
+    if (outroPais && !n.startsWith('55')) return n.length >= 8 && n.length <= 15 ? { ok: n } : { erro: 'Confira o número: faltam ou sobram dígitos.' };
+    // Com 12 ou 13 dígitos o 55 do Brasil já veio; com 10 ou 11, 55 no começo é DDD (Santa Maria, RS)
+    if (n.startsWith('55') && (n.length > 11 || outroPais)) n = n.slice(2);
+    if (n.length < 10) return { erro: 'Faltam dígitos. Digite o DDD e o número.' };
+    if (n.length > 11) return { erro: 'Sobram dígitos. Digite só o DDD e o número.' };
+    if (!DDDS.has(n.slice(0, 2))) return { erro: `O DDD ${n.slice(0, 2)} não existe. Confira o começo do número.` };
+    if (n.length === 11 && n[2] !== '9') return { erro: 'Celular tem 9 logo depois do DDD. Confira o número.' };
+    if (n.length === 10 && /[6-9]/.test(n[2])) return { erro: 'Parece celular sem o 9 na frente. Confira o número.' };
+    return { ok: '55' + n };
+  }
+
+  let link = '';
+  function atualizar() {
+    const r = ler(numero.value);
+    aviso.textContent = r.erro ?? '';
+    const msg = texto.value.trim();
+    link = r.ok ? `https://wa.me/${r.ok}${msg ? '?text=' + encodeURIComponent(msg) : ''}` : '';
+    saida.textContent = link || 'Digite o número para ver o link';
+    saida.classList.toggle('pronto', !!link);
+    copiar.disabled = !link;
+    copiar.textContent = 'Copiar link';
+    if (link) { testar.href = link; testar.removeAttribute('aria-disabled'); }
+    else { testar.removeAttribute('href'); testar.setAttribute('aria-disabled', 'true'); }
+  }
+  numero.addEventListener('input', atualizar);
+  texto.addEventListener('input', atualizar);
+  document.querySelectorAll<HTMLButtonElement>('[data-modelo]').forEach((b) => b.addEventListener('click', () => {
+    texto.value = b.dataset.modelo ?? '';
+    atualizar();
+    texto.focus();
+  }));
+  copiar.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(link);
+      copiar.textContent = 'Copiado';
+    } catch {
+      // Sem permissão para copiar: deixa o link selecionado para a pessoa copiar
+      getSelection()?.selectAllChildren(saida);
+      copiar.textContent = 'Selecionado, copie';
+    }
+  });
+  atualizar();
+</script>
+
+<style>
+  .gerador { padding: clamp(40px, 7vw, 88px) 0 clamp(56px, 8vw, 96px); }
+  .gerador .wrap { max-width: 760px; }
+  .g-topo { display: grid; gap: 14px; margin-bottom: 28px; }
+  .g-topo h1 { font-size: clamp(36px, 5.6vw, 60px); line-height: 1.05; }
+  .g-topo p { color: var(--apoio); font-size: 18px; line-height: 1.6; }
+
+  .g-caixa { display: grid; gap: 24px; padding: clamp(20px, 4vw, 32px); border: 1px solid var(--border); border-radius: var(--r-g); background: var(--raised); }
+  .g-campo { display: grid; gap: 8px; min-width: 0; }
+  .g-campo label { font-weight: 600; color: var(--lua); }
+  .g-campo label span { font-weight: 400; color: var(--neblina); }
+  .g-campo input, .g-campo textarea { width: 100%; padding: 14px 16px; border: 1px solid var(--border); border-radius: var(--r-p); background: var(--breu); color: var(--lua); font: inherit; font-size: 18px; line-height: 1.5; }
+  .g-campo textarea { resize: vertical; }
+  .g-campo ::placeholder { color: var(--neblina); opacity: 1; }
+  .g-campo input:focus, .g-campo textarea:focus { outline: none; border-color: var(--vagalume); }
+  .aviso { color: var(--vagalume); font-size: 15px; }
+  .aviso:empty { display: none; }
+  .modelos { display: flex; flex-wrap: wrap; gap: 8px; }
+  .modelos button { min-height: 44px; padding: 0 16px; border: 1px solid var(--border); border-radius: var(--r-pilula); background: transparent; color: var(--asa); font: inherit; font-size: 15px; cursor: pointer; }
+  .modelos button:hover { border-color: var(--asa); }
+  .saida { display: grid; gap: 12px; min-width: 0; padding-top: 24px; border-top: 1px solid var(--border); }
+  .saida output { overflow-wrap: anywhere; color: var(--neblina); font-size: 17px; line-height: 1.5; }
+  .saida output.pronto { color: var(--lua); }
+  .acoes { display: flex; flex-wrap: wrap; gap: 10px; }
+  .acoes .btn-principal { min-width: 170px; }
+  .acoes .btn:disabled, .acoes .btn[aria-disabled] { opacity: .45; cursor: not-allowed; }
+
+  .texto h2 { font-size: clamp(26px, 3.6vw, 34px); margin: 48px 0 14px; }
+  .texto p, .texto li { color: var(--asa); font-size: 18px; line-height: 1.7; }
+  .texto p + ul, .texto ul + p { margin-top: 14px; }
+  .texto ul { padding-left: 1.3em; display: grid; gap: 8px; margin-bottom: 0; }
+  .texto li::marker { color: var(--vagalume); }
+  .texto strong { color: var(--lua); }
+  .texto a { color: var(--vagalume); text-underline-offset: 3px; }
+  .texto code { font-family: var(--mono); font-size: .88em; background: var(--raised); padding: 2px 6px; border-radius: 6px; overflow-wrap: anywhere; }
+
+  .perguntas { margin-top: 48px; padding: 0; display: grid; gap: 10px; }
+  .perguntas h2 { font-size: clamp(26px, 3.6vw, 34px); margin-bottom: 6px; }
+  .perguntas details { border: 1px solid var(--border); border-radius: var(--r-m); background: var(--raised); padding: 0 20px; }
+  .perguntas summary { cursor: pointer; padding: 16px 0; font-weight: 600; color: var(--lua); }
+  .perguntas details p { color: var(--asa); padding-bottom: 18px; line-height: 1.65; overflow-wrap: anywhere; }
+  .chamada { margin-top: 48px; display: grid; gap: 14px; justify-items: start; padding: clamp(24px, 4vw, 36px); border: 1px solid var(--border); border-radius: var(--r-g); background: var(--noite); }
+  .chamada h2 { font-size: clamp(24px, 3.2vw, 30px); }
+  .chamada p { color: var(--apoio); }
+  /* o vagalume que voa depende do código da home */
+  :global(.voo) { display: none !important; }
+</style>
