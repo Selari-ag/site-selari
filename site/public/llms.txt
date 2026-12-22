@@ -60,5 +60,8 @@ A Selari é feita para profissionais e pequenos comércios que hoje dependem só
 - [Gerador de link do WhatsApp](https://selari.com.br/gerador-de-link-whatsapp/): ferramenta grátis e sem cadastro que monta o link wa.me com mensagem pronta; o número digitado não é enviado nem guardado.
 - [Melhor IA para criar site em 2026](https://selari.com.br/blog/melhor-ia-para-criar-site/): Wix, Hostinger, Lovable, Base44, Framer, ChatGPT e Gemini, o que é grátis e o plano mais barato com domínio próprio (Wix R$ 180/ano, Hostinger R$ 287,52 por 48 meses, Lovable R$ 25/mês, Framer US$ 10/mês, Base44 US$ 16/mês; dezembro de 2026).
 - [Como colocar o meu negócio no Google](https://selari.com.br/blog/como-colocar-meu-negocio-no-google/): Perfil da Empresa grátis, quem pode ter, verificação por vídeo, nome, avaliações e causas de suspensão, pela Ajuda do Google (lida em 22/12/2026).
+- [Meu negócio não aparece no Google](https://selari.com.br/blog/meu-negocio-nao-aparece-no-google/): o que conferir quando o perfil ou o site não aparece, na ordem, com as regras do Google e do Registro.br (22/12/2026)
+- [Link sem foto no WhatsApp](https://selari.com.br/blog/link-sem-foto-no-whatsapp/): medição própria com 81 sites de beleza (35 sem foto indicada, 14 fora do pedido, 32 certos), o que o WhatsApp pede e como arrumar (22/12/2026)
+- [Site "Não seguro"](https://selari.com.br/blog/site-nao-seguro/): o que significam os 3 avisos do Chrome e quem resolve (22/12/2026)
 - [Política de privacidade](https://selari.com.br/privacidade/): como a Selari trata dados de visitantes e clientes.
 - [Exemplo de site entregue](https://nutricionistacamilakutzner.com/): Camila Kutzner, nutricionista em Joinville.
