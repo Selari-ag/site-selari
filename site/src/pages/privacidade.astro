@@ -2,20 +2,26 @@
 // Política de privacidade (LGPD). Estrutura em seções numeradas, curta e direta.
 // Mudou algum fornecedor (hospedagem, pagamento) ou passou a usar contador de visitas? Atualize aqui e a data no topo.
 import Base from '../layouts/Base.astro';
+import '../styles/nova.css';
+import '../styles/interna.css';
+import Capa from '../components/nova/Capa.astro';
 import { whatsappLegivel, zap } from '../data/site';
 const atualizada = '22 de dezembro de 2026';
 ---
 <Base
   titulo="Política de Privacidade | Selari"
   descricao="Como a Selari trata os dados de quem visita o site e de quem contrata um site: o que é coletado, para quê, com quem é compartilhado e como pedir a exclusão."
+  topo={false} fontesLeves
 >
-  <article class="politica">
-    <div class="wrap">
-      <header class="pol-topo">
+  <article class="pv">
+    <Capa artigo peca={{ arte: 'vagalume-voando', l: 300, a: 282, solta: true }}>
+      <div class="capa-texto estreita">
         <h1>Política de Privacidade</h1>
-        <p class="pol-data">Atualizada em {atualizada}</p>
-        <p>A Selari faz sites para pequenos negócios e atende pelo WhatsApp. Esta política explica, em linguagem simples, quais dados pessoais a Selari trata, para quê, com quem compartilha e como você pode pedir acesso, correção ou exclusão, conforme a Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018).</p>
-      </header>
+        <p class="meta">Atualizada em {atualizada}</p>
+      </div>
+    </Capa>
+    <div class="wrap corpo corpo-so texto">
+        <p class="abre">A Selari faz sites para pequenos negócios e atende pelo WhatsApp. Esta política explica, em linguagem simples, quais dados pessoais a Selari trata, para quê, com quem compartilha e como você pode pedir acesso, correção ou exclusão, conforme a Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018).</p>
 
       <section>
         <h2>1. Definições</h2>
@@ -35,7 +41,7 @@ const atualizada = '22 de dezembro de 2026';
           <li><strong>Contagem de visitas:</strong> o site usa o Cloudflare Web Analytics, que conta visitas, páginas vistas, de onde a pessoa veio e o tipo de aparelho, sem cookies e sem identificar quem visita.</li>
           <li><strong>Site de exemplo:</strong> o exemplo de site para salão registra se foi aberto em celular ou computador, o tempo de visita, até onde a página foi vista e os botões tocados, sem cookies e sem guardar o endereço IP. Quando a Selari manda o link do exemplo para alguém, ele pode levar um código que mostra à Selari que aquele link foi aberto. Esses registros são apagados depois de 180 dias.</li>
           <li><strong>Gerador de link do WhatsApp:</strong> o número e a mensagem digitados no gerador ficam só no aparelho de quem usa. A Selari não recebe nem guarda esses dados. O botão "Testar" abre o link no WhatsApp.</li>
-          <li><strong>Fontes:</strong> as fontes de letra do site são carregadas do Google Fonts, que recebe o endereço IP de quem acessa.</li>
+          <li><strong>Fontes:</strong> as letras das páginas da Selari vêm do próprio site. Só o exemplo de site para salão carrega as letras do Google Fonts, que recebe o endereço IP de quem abre o exemplo.</li>
           <li><strong>WhatsApp:</strong> os botões do site só abrem uma conversa no WhatsApp com uma mensagem pronta. Nada é enviado até você apertar enviar.</li>
         </ul>
       </section>
@@ -115,21 +121,3 @@ const atualizada = '22 de dezembro de 2026';
     </div>
   </article>
 </Base>
-<style>
-  .politica { padding: clamp(48px, 9vw, 110px) 0 clamp(56px, 8vw, 96px); }
-  .politica .wrap { max-width: 760px; }
-  .pol-topo { display: grid; gap: 14px; margin-bottom: 40px; }
-  .pol-topo h1 { font-size: clamp(38px, 6vw, 64px); }
-  .pol-topo p { color: var(--apoio); font-size: 18px; line-height: 1.6; }
-  .pol-data { font-family: var(--mono); font-size: 13px !important; letter-spacing: .06em; color: var(--neblina) !important; text-transform: uppercase; }
-  section { padding: 28px 0; border-top: 1px solid var(--border); }
-  h2 { font-size: clamp(24px, 3.4vw, 32px); margin-bottom: 14px; }
-  p, li { color: var(--asa); font-size: 17px; line-height: 1.65; }
-  p + p, p + ul, ul + p { margin-top: 12px; }
-  ul { margin: 0; padding-left: 1.2em; display: grid; gap: 8px; }
-  li::marker { color: var(--vagalume); }
-  strong { color: var(--lua); }
-  a { color: var(--vagalume); text-underline-offset: 3px; }
-  /* o vagalume que voa depende do código da home */
-  :global(.voo) { display: none !important; }
-</style>

@@ -1,56 +1,161 @@
 ---
-// Lista do blog: posts mais novos primeiro. Enquanto não houver post publicado, a página existe mas o Google não a mostra (noindex).
+// Lista do blog: busca, atalhos por dúvida, artigo mais novo em destaque e todos os artigos separados por assunto.
 import Base from '../../layouts/Base.astro';
-import { posts, dataLonga, semQuebra } from '../../data/blog';
+import '../../styles/nova.css';
+import '../../styles/interna.css';
+import Capa from '../../components/nova/Capa.astro';
+import Luzinhas from '../../components/nova/Luzinhas.astro';
+import Chamada from '../../components/nova/Chamada.astro';
+import { posts, dataLonga, dataIso, semQuebra, minutos, assuntos, assuntoDe } from '../../data/blog';
 
 const lista = await posts();
 const publicados = lista.filter((p) => !p.data.rascunho).length;
+const novo = lista[0];
+const doNovo = novo && assuntoDe(novo);
+const grupos = assuntos.map((a) => ({ ...a, itens: lista.filter((p) => assuntoDe(p).id === a.id) })).filter((g) => g.itens.length);
+
+// Dúvidas mais comuns, cada uma direto no artigo que responde
+const atalhos = [
+  ['Quanto custa fazer um site?', 'quanto-custa-um-site'],
+  ['Quanto fica por mês?', 'quanto-custa-manter-um-site-por-mes'],
+  ['Meu negócio não aparece no Google', 'como-colocar-meu-negocio-no-google'],
+  ['Quero aparecer no ChatGPT', 'como-aparecer-no-chatgpt'],
+  ['Dá para fazer de graça com IA?', 'criar-site-com-ia-gratis'],
+  ['Wix ou Hostinger?', 'wix-ou-hostinger'],
+  ['Mostro o preço no site do salão?', 'salao-deve-mostrar-preco-no-site'],
+  ['Site de dentista: o que pode?', 'site-para-dentista-regras-do-cfo'],
+].filter(([, id]) => lista.some((p) => p.id === id));
+
+const dadosGoogle = {
+  '@context': 'https://schema.org', '@type': 'Blog', name: 'Blog da Selari', url: 'https://selari.com.br/blog/', inLanguage: 'pt-BR',
+  publisher: { '@type': 'Organization', name: 'Selari', url: 'https://selari.com.br/' },
+  blogPost: lista.map((p) => ({ '@type': 'BlogPosting', headline: p.data.titulo, url: `https://selari.com.br/blog/${p.id}/`, datePublished: dataIso(p.data.publicado), dateModified: dataIso(p.data.atualizado ?? p.data.publicado) })),
+};
 ---
 <Base
   titulo="Blog da Selari: preço de site, Google e WhatsApp"
   descricao="Quanto custa um site, como aparecer no Google e como receber clientes pelo WhatsApp: guias e pesquisas da Selari para pequenos negócios, com dados e fontes."
   indexar={publicados > 0}
+  topo={false} fontesLeves
+  imagem="/og-blog.jpg" imagemAlt="Blog da Selari: tire a dúvida antes de pagar por um site"
 >
-  <section class="blog">
-    <div class="wrap">
-      <header class="blog-topo">
-        <h1>Blog da Selari</h1>
-        <p>Quanto custa ter um site, como aparecer no Google e como transformar visita em conversa no WhatsApp. Com preços coletados nas fontes e a data de cada coleta.</p>
-      </header>
+  <script slot="cabeca" type="application/ld+json" set:html={JSON.stringify(dadosGoogle)} />
+  <div class="pv">
+    <Capa lista peca={{ arte: 'luneta-480', webp: 'luneta', l: 640, a: 577 }}>
+      <div class="capa-texto">
+        <h1><span class="tema">Blog da Selari</span>Tire a dúvida <em>antes de pagar</em> por um site.</h1>
+        <p class="topo-sub">{lista.length} guias com preços conferidos na fonte e a data de cada consulta.</p>
+        <div class="procura" role="search">
+          <label class="procura-campo">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4-4" /></svg>
+            <span class="so-leitor">Buscar no blog</span>
+            <input id="busca" type="search" autocomplete="off" placeholder="Busque: Wix, domínio, IA" aria-controls="achados" />
+          </label>
+          <p class="so-leitor" id="busca-aviso" role="status"></p>
+          <ul class="achados" id="achados" hidden></ul>
+        </div>
+      </div>
+    </Capa>
 
-      {lista.length === 0 ? (
-        <p class="vazio">Os primeiros artigos estão sendo escritos.</p>
-      ) : (
-        <ul class="posts">
-          {lista.map((p) => (
-            <li>
-              <a class="post" href={`/blog/${p.id}/`}>
-                <span class="rotulo">{p.data.rascunho ? 'Rascunho · ' : ''}{dataLonga(p.data.atualizado ?? p.data.publicado)}</span>
-                <h2>{semQuebra(p.data.curto ?? p.data.titulo)}</h2>
-                <p>{p.data.descricao}</p>
-                <span class="autor">Por {p.data.autor}</span>
-              </a>
-            </li>
-          ))}
+    <section class="sec sec-atalhos" aria-labelledby="h-atalhos">
+      <div class="wrap">
+        <h2 class="h-menor" id="h-atalhos">Qual é a sua dúvida?</h2>
+        <ul class="atalhos">
+          {atalhos.map(([texto, id]) => <li><a href={`/blog/${id}/`}>{texto}<span aria-hidden="true">→</span></a></li>)}
         </ul>
-      )}
-    </div>
-  </section>
+      </div>
+    </section>
+
+    {novo && doNovo && (
+      <section class="sec sec-luzes" aria-labelledby="h-novo">
+        <Luzinhas pontos={[[4, 30], [95, 62]]} />
+        <div class="wrap">
+          <a class="card destaque" href={`/blog/${novo.id}/`}>
+            <div class="destaque-texto">
+              <span class="selo">Mais novo · {doNovo.nome}</span>
+              <h2 id="h-novo">{semQuebra(novo.data.curto ?? novo.data.titulo)}</h2>
+              <p>{semQuebra(novo.data.descricao)}</p>
+              <p class="meta">{novo.data.rascunho ? 'Rascunho · ' : ''}<time datetime={dataIso(novo.data.publicado)}>{dataLonga(novo.data.publicado)}</time> · {minutos(novo.body)} min</p>
+              <span class="ler">Ler o artigo <span aria-hidden="true">→</span></span>
+            </div>
+            <div class:list={['destaque-arte', !doNovo.cena && 'com-ceu']}>
+              <picture><source type="image/avif" srcset={`/previa/${doNovo.arte}.avif`} /><img src={`/previa/${doNovo.webp ?? doNovo.arte}.webp`} width={doNovo.l} height={doNovo.a} loading="lazy" alt="" /></picture>
+            </div>
+          </a>
+        </div>
+      </section>
+    )}
+
+    <section class="sec" id="artigos" aria-labelledby="h-todos">
+      <div class="wrap">
+        <h2 id="h-todos">Todos os guias, por assunto</h2>
+        <div class="filtros" role="group" aria-label="Filtrar por assunto">
+          <button type="button" data-filtro="" aria-pressed="true">Todos <span>{lista.length}</span></button>
+          {grupos.map((g) => <button type="button" data-filtro={g.id} aria-pressed="false">{g.nome} <span>{g.itens.length}</span></button>)}
+        </div>
+        {grupos.map((g) => (
+          <div class="grupo" data-grupo={g.id}>
+            <h3 id={`assunto-${g.id}`}>{g.nome}</h3>
+            <ul class="guias">
+              {g.itens.map((p) => (
+                <li><a href={`/blog/${p.id}/`} data-busca={`${p.data.titulo} ${p.data.descricao} ${g.nome} ${p.data.palavra ?? ''}`}>
+                  <span><b>{p.data.rascunho ? 'Rascunho: ' : ''}{semQuebra(p.data.curto ?? p.data.titulo)}</b><small>{p.data.palavra ?? g.nome} · {minutos(p.body)} min</small></span>
+                  <i aria-hidden="true">→</i>
+                </a></li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section class="sec sec-fim" aria-label="Da Selari">
+      <div class="wrap dupla">
+        <Chamada titulo="Quer pular a parte de montar?" msg="Oi, li o blog da Selari e quero o meu site. Meu Instagram é @" origem="blog-lista" />
+        <a class="card ferramenta" href="/gerador-de-link-whatsapp/">
+          <picture><source type="image/avif" srcset="/previa/telefone.avif" /><img src="/previa/telefone.webp" width="264" height="320" loading="lazy" alt="" /></picture>
+          <span class="selo">Ferramenta grátis</span>
+          <h2>Gerador de link do WhatsApp</h2>
+          <p>Digite o número, escreva a mensagem e copie o link.</p>
+          <span class="ler">Criar o meu link <span aria-hidden="true">→</span></span>
+        </a>
+      </div>
+    </section>
+  </div>
 </Base>
 
-<style>
-  .blog { padding: clamp(48px, 9vw, 110px) 0 clamp(56px, 8vw, 96px); }
-  .blog-topo { display: grid; gap: 16px; max-width: 760px; margin-bottom: clamp(32px, 5vw, 56px); }
-  .blog-topo h1 { font-size: clamp(42px, 7vw, 80px); }
-  .blog-topo p { color: var(--apoio); font-size: 18px; line-height: 1.6; }
-  .vazio { color: var(--neblina); }
-  .posts { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 16px; }
-  .post { height: 100%; display: grid; grid-template-rows: auto auto 1fr auto; gap: 12px; padding: 26px; border: 1px solid var(--border); border-radius: var(--r-m); background: var(--raised); text-decoration: none; transition: border-color .25s, transform .25s; }
-  .post:hover { border-color: rgba(255, 228, 92, .45); transform: translateY(-2px); }
-  .post h2 { font-size: clamp(22px, 2.4vw, 26px); line-height: 1.12; }
-  .post p { color: var(--apoio); font-size: 15px; line-height: 1.55; }
-  .autor { font-size: 14px; color: var(--neblina); }
-  /* o vagalume que voa depende do código da home */
-  :global(.voo) { display: none !important; }
-  @media (prefers-reduced-motion: reduce) { .post { transition: none; } .post:hover { transform: none; } }
-</style>
+<script>
+  // Filtro por assunto
+  const botoes = [...document.querySelectorAll<HTMLButtonElement>('[data-filtro]')];
+  const grupos = [...document.querySelectorAll<HTMLElement>('[data-grupo]')];
+  botoes.forEach((b) => b.addEventListener('click', () => {
+    botoes.forEach((o) => o.setAttribute('aria-pressed', String(o === b)));
+    grupos.forEach((g) => { g.hidden = !!b.dataset.filtro && g.dataset.grupo !== b.dataset.filtro; });
+  }));
+
+  // Busca: procura no título, na descrição e no assunto, sem ligar para acento
+  const limpa = (t: string) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const artigos = [...document.querySelectorAll<HTMLAnchorElement>('[data-busca]')].map((a) => ({ href: a.getAttribute('href')!, nome: a.querySelector('b')!.textContent!, titulo: limpa(a.querySelector('b')!.textContent!), texto: limpa(a.dataset.busca!) }));
+  const campo = document.querySelector<HTMLInputElement>('#busca')!;
+  const achados = document.querySelector<HTMLUListElement>('#achados')!;
+  const aviso = document.querySelector<HTMLElement>('#busca-aviso')!;
+  const procura = () => {
+    const termos = limpa(campo.value).split(/\s+/).filter(Boolean);
+    achados.hidden = !termos.length;
+    if (!termos.length) { achados.replaceChildren(); aviso.textContent = ''; return; }
+    const bate = artigos.filter((a) => termos.every((t) => a.texto.includes(t)))
+      .sort((a, b) => Number(termos.every((t) => b.titulo.includes(t))) - Number(termos.every((t) => a.titulo.includes(t))));
+    aviso.textContent = bate.length === 1 ? '1 artigo' : `${bate.length} artigos`;
+    achados.replaceChildren(...(bate.length ? bate.slice(0, 5).map((a) => {
+      const li = document.createElement('li'), link = document.createElement('a');
+      link.href = a.href; link.textContent = a.nome; li.append(link);
+      return li;
+    }) : [Object.assign(document.createElement('li'), { className: 'nada', textContent: 'Nenhum artigo com essas palavras. Tente uma só, como "preço".' })]));
+  };
+  campo.addEventListener('input', procura);
+  campo.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') { const a = achados.querySelector('a'); if (a) location.href = a.href; }
+    if (e.key === 'Escape') { campo.value = ''; procura(); }
+  });
+  procura();
+</script>

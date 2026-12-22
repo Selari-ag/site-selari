@@ -8,6 +8,7 @@ resposta: "A Nuvemshop tem um plano grátis, sem prazo, mas sem domínio própri
 publicado: 2026-12-22
 coleta: 2026-12-22
 tema: preco
+palavra: Loja virtual
 rascunho: false
 perguntas:
   - pergunta: "A Nuvemshop é grátis?"

@@ -8,6 +8,7 @@ resposta: "O site de psicólogo precisa mostrar nome completo, a palavra psicól
 publicado: 2026-12-22
 coleta: 2026-12-22
 tema: psicologo
+palavra: Psicólogo
 rascunho: false
 perguntas:
   - pergunta: "O que é obrigatório no site de um psicólogo?"

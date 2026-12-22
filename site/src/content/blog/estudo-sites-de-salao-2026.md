@@ -9,6 +9,7 @@ resposta: "De 194 sites de salões, barbearias e estéticas cadastrados no OpenS
 publicado: 2026-12-20
 coleta: 2026-12-20
 tema: salao
+palavra: Pesquisa
 dados: /dados/sites-beleza-2026-12.csv
 rascunho: false
 perguntas:

@@ -8,6 +8,7 @@ resposta: "Crie o Perfil da Empresa em business.google.com/add. É grátis e val
 publicado: 2026-12-22
 coleta: 2026-12-22
 tema: google
+palavra: Google Maps
 rascunho: false
 perguntas:
   - pergunta: "Quanto custa colocar o meu negócio no Google?"

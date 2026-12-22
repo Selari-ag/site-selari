@@ -8,6 +8,7 @@ resposta: "Vale mostrar, nem que seja um \"a partir de\". Num estudo da Selari d
 publicado: 2026-12-20
 coleta: 2026-12-20
 tema: salao
+palavra: Preço
 dados: /dados/sites-beleza-2026-12.csv
 rascunho: false
 perguntas:

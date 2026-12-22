@@ -11,6 +11,7 @@ publicado: 2026-12-08
 atualizado: 2026-12-22
 coleta: 2026-12-22
 tema: preco
+palavra: Hospedagem
 dados: /dados/precos-sites-2026-12.csv
 rascunho: false
 perguntas:

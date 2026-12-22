@@ -11,6 +11,7 @@ resposta: "O Google Sites não cobra nada na conta pessoal do Google: o Google n
 publicado: 2026-12-08
 coleta: 2026-12-08
 tema: preco
+palavra: Site grátis
 dados: /dados/precos-sites-2026-12.csv
 rascunho: false
 perguntas:

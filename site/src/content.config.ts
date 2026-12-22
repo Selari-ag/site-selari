@@ -24,6 +24,8 @@ const blog = defineCollection({
     autor: z.string().default('Selari'),
     // Tema do grupo de artigos (ex.: "preco"). Posts do mesmo tema aparecem como "leia também".
     tema: z.string().optional(),
+    // Palavra-chave embaixo do título na lista do blog (ex.: Hospedagem). Sem ela, aparece o assunto.
+    palavra: z.string().optional(),
     // Perguntas frequentes do fim do post (viram também dados FAQPage para o Google e as IAs)
     perguntas: z.array(z.object({ pergunta: z.string(), resposta: z.string() })).optional(),
     // Planilha com os dados do post, em public/ (ex.: "/dados/precos-sites-2026-12.csv"). Aparece um link para baixar.

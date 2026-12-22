@@ -1,27 +1,18 @@
 ---
 // Página de endereço inexistente. A Cloudflare usa este arquivo e responde com código 404.
 import Base from '../layouts/Base.astro';
+import '../styles/nova.css';
+import '../styles/interna.css';
+import Capa from '../components/nova/Capa.astro';
 ---
-<Base
-  titulo="Página não encontrada | Selari"
-  descricao="Este endereço não existe no site da Selari."
->
-  <section class="perdida" aria-labelledby="h-404">
-    <div class="wrap">
-      <div class="cabeca">
-        <h1 id="h-404">Essa página não existe.</h1>
-        <p>O endereço pode ter mudado ou ter sido digitado errado. O site da Selari continua no mesmo lugar.</p>
+<Base titulo="Página não encontrada | Selari" descricao="Este endereço não existe no site da Selari." topo={false} fontesLeves>
+  <div class="pv">
+    <Capa ilhas>
+      <div class="topo-texto capa-404">
+        <h1>Essa página <em>não existe.</em></h1>
+        <p class="topo-sub">O endereço pode ter mudado ou ter sido digitado errado. O site da Selari continua no mesmo lugar.</p>
+        <div class="links"><a class="pilula" href="/">Voltar ao início <span aria-hidden="true">↗</span></a><a class="link-cor" href="/blog/">Ir para o blog →</a></div>
       </div>
-      <div class="acoes">
-        <a class="btn btn-principal" href="/">Voltar ao início</a>
-      </div>
-    </div>
-  </section>
+    </Capa>
+  </div>
 </Base>
-<style>
-  .perdida { min-height: 70vh; display: grid; align-items: center; }
-  .perdida .wrap { width: 100%; }
-  .perdida h1 { font-size: clamp(40px, 7vw, 76px); }
-  /* o vagalume que voa depende do código da home */
-  :global(.voo) { display: none !important; }
-</style>

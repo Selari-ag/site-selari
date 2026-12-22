@@ -1,0 +1,14 @@
+---
+// Convite para pedir o site, no fim dos artigos e do gerador. arte = nome da peça em /previa
+import { zap } from '../../data/site';
+import { unico } from '../../data/oferta';
+const { titulo, msg, origem, arte = 'vagalume-voando', l = 300, a = 282 } = Astro.props;
+---
+<aside class="card chamada" aria-label="Site com a Selari">
+  <div>
+    <h2>{titulo}</h2>
+    <p>A Selari faz o seu site de uma página com serviços, fotos, mapa e botão de WhatsApp, pronto em até 3 dias úteis. R$ {unico.preco} pagos uma vez, sem mensalidade.</p>
+    <div class="links"><a class="pilula" data-zap={origem} href={zap(msg)} target="_blank" rel="noopener">Quero meu site <span aria-hidden="true">↗</span></a></div>
+  </div>
+  <picture><source type="image/avif" srcset={`/previa/${arte}.avif`} /><img src={`/previa/${arte}.webp`} width={l} height={a} loading="lazy" alt="" /></picture>
+</aside>

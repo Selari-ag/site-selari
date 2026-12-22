@@ -11,6 +11,7 @@ publicado: 2026-12-07
 atualizado: 2026-12-22
 coleta: 2026-12-07
 tema: preco
+palavra: Preço
 dados: /dados/precos-sites-2026-12.csv
 rascunho: false
 perguntas:

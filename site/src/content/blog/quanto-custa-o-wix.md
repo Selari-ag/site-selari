@@ -10,6 +10,7 @@ resposta: "O plano mais barato do Wix para usar o seu próprio endereço é o In
 publicado: 2026-12-07
 coleta: 2026-12-07
 tema: preco
+palavra: Criador de site
 dados: /dados/precos-sites-2026-12.csv
 rascunho: false
 perguntas:

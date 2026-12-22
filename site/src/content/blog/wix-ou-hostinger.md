@@ -9,6 +9,7 @@ publicado: 2026-12-21
 atualizado: 2026-12-22
 coleta: 2026-12-22
 tema: preco
+palavra: Comparativo
 rascunho: false
 perguntas:
   - pergunta: "Wix ou Hostinger: qual é mais barato?"

@@ -8,6 +8,7 @@ resposta: "Manter um site simples no ar custa de R$ 3,33 a R$ 42,33 por mês se 
 publicado: 2026-12-22
 coleta: 2026-12-22
 tema: preco
+palavra: Custo mensal
 rascunho: false
 perguntas:
   - pergunta: "Quanto custa manter um site no ar por mês?"

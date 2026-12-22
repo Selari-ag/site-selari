@@ -8,6 +8,7 @@ resposta: "Não existe um melhor para todos. Pelo que cada empresa publica: o Go
 publicado: 2026-12-22
 coleta: 2026-12-22
 tema: preco
+palavra: Comparativo
 rascunho: false
 perguntas:
   - pergunta: "Qual o melhor criador de site para pequena empresa?"

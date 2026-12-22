@@ -8,6 +8,7 @@ resposta: "Advogado pode ter site, com foto, logomarca, áreas de atuação, art
 publicado: 2026-12-22
 coleta: 2026-12-22
 tema: advogado
+palavra: Advogado
 rascunho: false
 perguntas:
   - pergunta: "Advogado pode ter site?"

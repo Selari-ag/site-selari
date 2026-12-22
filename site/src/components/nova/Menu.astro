@@ -1,12 +1,15 @@
 ---
 // Menu pendurado na moldura do topo. inicio = para onde vai a marca (na inicial, o topo da própria página)
-const { inicio = '/' } = Astro.props;
+// interna = página fora da inicial: os atalhos apontam para a inicial e o Blog aparece também no celular
+const { inicio = '/', interna = false } = Astro.props;
+const casa = interna ? '/' : '';
+const noBlog = Astro.url.pathname.startsWith('/blog');
 ---
 <nav class="mo mo-topo menu" aria-label="Menu">
   <a class="menu-marca" href={inicio} aria-label="Selari, início"><svg class="logo-s" viewBox="100 138 200 222" width="34" height="38" aria-hidden="true"><g fill="#FFE45C"><circle cx="136" cy="333" r="7.0" opacity="0.55"/><circle cx="164" cy="341" r="7.2" opacity="0.58"/><circle cx="193" cy="343" r="7.5" opacity="0.62"/><circle cx="221" cy="337" r="7.7" opacity="0.65"/><circle cx="246" cy="321" r="7.9" opacity="0.69"/><circle cx="251" cy="294" r="8.2" opacity="0.72"/><circle cx="232" cy="273" r="8.4" opacity="0.76"/><circle cx="204" cy="265" r="8.6" opacity="0.79"/><circle cx="176" cy="260" r="8.8" opacity="0.83"/><circle cx="147" cy="253" r="9.1" opacity="0.86"/><circle cx="124" cy="237" r="9.3" opacity="0.90"/><circle cx="120" cy="208" r="9.5" opacity="0.93"/><circle cx="137" cy="186" r="9.8" opacity="0.97"/><circle cx="164" cy="175" r="10.0" opacity="1.00"/></g><use href="#vagalume-voo" x="-36" y="-36" width="72" height="72" transform="translate(212 170) rotate(108)"/></svg><span>selari</span></a>
-  <a class="so-pc" href="#exemplo">Exemplo</a>
-  <a href="#preco">Preço</a>
-  <a class="so-pc" href="#como">Como funciona</a>
-  <a class="so-pc" href="#duvidas">Dúvidas</a>
-  <a class="so-pc" href="/blog/">Blog</a>
+  <a class="so-pc" href={`${casa}#exemplo`}>Exemplo</a>
+  <a href={`${casa}#preco`}>Preço</a>
+  <a class="so-pc" href={`${casa}#como`}>Como funciona</a>
+  <a class="so-pc" href={`${casa}#duvidas`}>Dúvidas</a>
+  <a class={interna ? undefined : 'so-pc'} href="/blog/" aria-current={noBlog ? 'page' : undefined}>Blog</a>
 </nav>

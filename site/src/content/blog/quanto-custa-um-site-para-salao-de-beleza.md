@@ -9,6 +9,7 @@ publicado: 2026-12-21
 atualizado: 2026-12-22
 coleta: 2026-12-21
 tema: salao
+palavra: Preço
 rascunho: false
 perguntas:
   - pergunta: "Quanto custa um site para salão de beleza?"

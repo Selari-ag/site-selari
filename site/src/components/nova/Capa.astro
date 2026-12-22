@@ -1,0 +1,20 @@
+---
+import Menu from './Menu.astro';
+// Topo das páginas internas (blog, artigo, privacidade, gerador, 404): a moldura do céu, mais baixa que a da inicial.
+// ilhas = farol e vagalume de luneta nas laterais, só no computador
+// peca = desenho à direita do título (artigo, gerador, privacidade), com largura e altura; solta = não encosta na borda de baixo
+// lista = topo da lista do blog: baixo, para as dúvidas aparecerem sem rolar
+const { ilhas = false, artigo = false, lista = false, peca } = Astro.props;
+---
+<header class:list={['moldura', 'moldura-topo', 'capa', artigo && 'capa-artigo', lista && 'capa-lista']} id="topo">
+  <picture><source media="(max-width: 860px)" type="image/avif" srcset="/previa/ceu-1100.avif" /><source type="image/avif" srcset="/previa/ceu-1100.avif 1100w, /previa/ceu-1920.avif 1920w" sizes="100vw" /><img class="ceu-topo" src="/previa/ceu-1920.webp" width="1920" height="823" alt="" fetchpriority="high" /></picture>
+  <Menu interna />
+  {ilhas && (
+    <div class="ilhas so-largo" aria-hidden="true">
+      <div class="ilha ilha-farol"><picture><source type="image/avif" srcset="/previa/farol-480.avif" /><img src="/previa/farol.webp" width="640" height="667" loading="lazy" alt="" /></picture></div>
+      <div class="ilha ilha-luneta"><picture><source type="image/avif" srcset="/previa/luneta-480.avif" /><img src="/previa/luneta.webp" width="640" height="577" loading="lazy" alt="" /></picture></div>
+    </div>
+  )}
+  {peca && <picture><source type="image/avif" srcset={`/previa/${peca.arte}.avif`} /><img class:list={['capa-peca', 'so-largo', peca.solta && 'solta']} src={`/previa/${peca.webp ?? peca.arte}.webp`} width={peca.l} height={peca.a} loading="lazy" alt="" /></picture>}
+  <slot />
+</header>

@@ -8,6 +8,7 @@ resposta: "Dá para criar o site, mas não para publicar. No nosso teste de 21/1
 publicado: 2026-12-21
 coleta: 2026-12-21
 tema: ia
+palavra: ChatGPT
 rascunho: false
 perguntas:
   - pergunta: "O ChatGPT faz site de graça?"

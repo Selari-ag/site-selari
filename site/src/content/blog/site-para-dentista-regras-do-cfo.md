@@ -8,6 +8,7 @@ resposta: "O site de dentista precisa mostrar o nome, a profissão e o número d
 publicado: 2026-12-22
 coleta: 2026-12-22
 tema: dentista
+palavra: Dentista
 rascunho: false
 perguntas:
   - pergunta: "Dentista pode postar antes e depois no site?"

@@ -9,6 +9,7 @@ publicado: 2026-12-21
 atualizado: 2026-12-22
 coleta: 2026-12-21
 tema: ia
+palavra: Site grátis
 rascunho: false
 perguntas:
   - pergunta: "Existe criador de site com IA 100% grátis?"

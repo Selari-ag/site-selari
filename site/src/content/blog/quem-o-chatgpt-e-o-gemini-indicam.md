@@ -8,6 +8,7 @@ resposta: "Num teste da Selari de 20/12/2026, o ChatGPT indicou 38 negócios em 
 publicado: 2026-12-20
 coleta: 2026-12-20
 tema: ia
+palavra: Pesquisa
 dados: /dados/ia-indica-2026-12.csv
 rascunho: false
 perguntas:

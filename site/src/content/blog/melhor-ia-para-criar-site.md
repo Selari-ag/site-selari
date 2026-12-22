@@ -8,6 +8,7 @@ resposta: "Para um pequeno neg√≥cio que quer mexer sozinho, Wix ou Hostinger: t√
 publicado: 2026-12-22
 coleta: 2026-12-22
 tema: ia
+palavra: Comparativo
 rascunho: false
 perguntas:
   - pergunta: "Qual a melhor IA para criar site?"

@@ -8,6 +8,7 @@ resposta: "Na maioria das vezes, porque o endereço (.com.br) não foi renovado.
 publicado: 2026-12-20
 coleta: 2026-12-20
 tema: salao
+palavra: Domínio
 dados: /dados/sites-beleza-2026-12.csv
 rascunho: false
 perguntas:

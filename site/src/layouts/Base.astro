@@ -19,7 +19,7 @@ interface Props {
   topo?: boolean; // false = a página traz o próprio menu (visual novo)
   fontesLeves?: boolean; // true = fontes do próprio site, só com o que a página usa (mais rápido no celular)
 }
-const { titulo, descricao, abertura = false, tipo = 'website', indexar = true, imagem = '/og.jpg', imagemAlt = 'Selari: Seu negócio, aceso. Site com a cara do seu Instagram, no Google e no WhatsApp.', topo = true, fontesLeves = false } = Astro.props;
+const { titulo, descricao, abertura = false, tipo = 'website', indexar = true, imagem = '/og-inicial.jpg', imagemAlt = 'O cliente pesquisou o que você faz. Achou o seu vizinho. Selari, sites para pequenos negócios.', topo = true, fontesLeves = false } = Astro.props;
 // Endereço oficial desta página (evita o Google contar a mesma página duas vezes)
 const endereco = new URL(Astro.url.pathname, Astro.site).href;
 ---

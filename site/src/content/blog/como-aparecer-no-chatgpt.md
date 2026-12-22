@@ -8,6 +8,7 @@ resposta: "Cuide de dois lugares: a ficha do Google e o site. No teste da Selari
 publicado: 2026-12-21
 coleta: 2026-12-20
 tema: ia
+palavra: ChatGPT
 dados: /dados/ia-indica-2026-12.csv
 rascunho: false
 perguntas:

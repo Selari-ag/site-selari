@@ -10,6 +10,7 @@ resposta: "O plano mais barato do Squarespace é o Básico: R$ 39 por mês, pago
 publicado: 2026-12-08
 coleta: 2026-12-08
 tema: preco
+palavra: Criador de site
 dados: /dados/precos-sites-2026-12.csv
 rascunho: false
 perguntas:

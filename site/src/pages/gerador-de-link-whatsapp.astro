@@ -3,7 +3,10 @@
 // Tudo roda no aparelho de quem usa: o número e a mensagem não são enviados nem guardados.
 // Formato do link conferido em 22/12/2026 na Central de Ajuda do WhatsApp (faq.whatsapp.com/5913398998672934).
 import Base from '../layouts/Base.astro';
-import { zap } from '../data/site';
+import '../styles/nova.css';
+import '../styles/interna.css';
+import Capa from '../components/nova/Capa.astro';
+import Chamada from '../components/nova/Chamada.astro';
 
 const endereco = 'https://selari.com.br/gerador-de-link-whatsapp/';
 const descricao = 'Digite o número com DDD, escreva a mensagem e copie o link wa.me pronto para o Instagram, o Google e o site. Grátis, sem cadastro, e nada fica guardado.';
@@ -38,20 +41,22 @@ const dadosGoogle = [
   ] },
 ];
 ---
-<Base titulo="Gerador de link do WhatsApp grátis, com mensagem pronta" descricao={descricao}>
+<Base titulo="Gerador de link do WhatsApp grátis, com mensagem pronta" descricao={descricao} topo={false} fontesLeves>
   <script slot="cabeca" type="application/ld+json" set:html={JSON.stringify(dadosGoogle)} />
-  <article class="gerador">
-    <div class="wrap">
-      <header class="g-topo">
+  <article class="pv">
+    <Capa artigo peca={{ arte: 'telefone', l: 264, a: 320, solta: true }}>
+      <div class="capa-texto estreita">
         <h1>Gerador de link do WhatsApp</h1>
         <p>Digite o número, escreva a mensagem e copie o link. É grátis, sem cadastro, e nada do que você digita sai do seu aparelho.</p>
-      </header>
+      </div>
+    </Capa>
+    <div class="wrap corpo corpo-so">
 
-      <div class="g-caixa">
+      <div class="card g-caixa">
         <div class="g-campo">
           <label for="g-numero">Seu WhatsApp, com DDD</label>
           <input id="g-numero" type="tel" inputmode="tel" autocomplete="off" placeholder="(11) 90000-0000" aria-describedby="g-aviso" />
-          <p id="g-aviso" class="aviso" role="status"></p>
+          <p id="g-aviso" class="g-aviso" role="status"></p>
         </div>
 
         <div class="g-campo">
@@ -71,7 +76,7 @@ const dadosGoogle = [
           </div>
         </div>
       </div>
-      <noscript><p class="aviso">O gerador precisa de JavaScript ligado. Sem ele, monte o link à mão com o passo a passo abaixo.</p></noscript>
+      <noscript><p class="g-aviso">O gerador precisa de JavaScript ligado. Sem ele, monte o link à mão com o passo a passo abaixo.</p></noscript>
 
       <div class="texto">
         <h2>Como criar o link do WhatsApp à mão?</h2>
@@ -105,11 +110,7 @@ const dadosGoogle = [
         {perguntas.map((q) => <details><summary>{q.p}</summary><p>{q.r}</p></details>)}
       </section>
 
-      <aside class="chamada" aria-label="Site com a Selari">
-        <h2>Quer mais que um link?</h2>
-        <p>A Selari faz o seu site de uma página com serviços, fotos, mapa e botão de WhatsApp, pronto em até 3 dias úteis. R$ 597 pagos uma vez, sem mensalidade.</p>
-        <a class="btn btn-principal" data-zap="gerador-link" href={zap('Oi, usei o gerador de link da Selari e quero o meu site. Meu Instagram é @')} target="_blank" rel="noopener">Quero meu site</a>
-      </aside>
+      <Chamada titulo="Quer mais que um link?" msg="Oi, usei o gerador de link da Selari e quero o meu site. Meu Instagram é @" origem="gerador-link" />
     </div>
   </article>
 </Base>
@@ -174,49 +175,23 @@ const dadosGoogle = [
 </script>
 
 <style>
-  .gerador { padding: clamp(40px, 7vw, 88px) 0 clamp(56px, 8vw, 96px); }
-  .gerador .wrap { max-width: 760px; }
-  .g-topo { display: grid; gap: 14px; margin-bottom: 28px; }
-  .g-topo h1 { font-size: clamp(36px, 5.6vw, 60px); line-height: 1.05; }
-  .g-topo p { color: var(--apoio); font-size: 18px; line-height: 1.6; }
-
-  .g-caixa { display: grid; gap: 24px; padding: clamp(20px, 4vw, 32px); border: 1px solid var(--border); border-radius: var(--r-g); background: var(--raised); }
+  .g-caixa { display: grid; gap: 24px; padding: clamp(20px, 4vw, 34px); }
   .g-campo { display: grid; gap: 8px; min-width: 0; }
   .g-campo label { font-weight: 600; color: var(--lua); }
   .g-campo label span { font-weight: 400; color: var(--neblina); }
-  .g-campo input, .g-campo textarea { width: 100%; padding: 14px 16px; border: 1px solid var(--border); border-radius: var(--r-p); background: var(--breu); color: var(--lua); font: inherit; font-size: 18px; line-height: 1.5; }
+  .g-campo input, .g-campo textarea { width: 100%; padding: 14px 16px; border: 1px solid var(--bd); border-radius: 18px; background: var(--pg); color: var(--lua); font: inherit; font-size: 18px; line-height: 1.5; }
   .g-campo textarea { resize: vertical; }
   .g-campo ::placeholder { color: var(--neblina); opacity: 1; }
-  .g-campo input:focus, .g-campo textarea:focus { outline: none; border-color: var(--vagalume); }
-  .aviso { color: var(--vagalume); font-size: 15px; }
-  .aviso:empty { display: none; }
+  .g-campo input:focus-visible, .g-campo textarea:focus-visible { outline: 2px solid var(--vagalume); outline-offset: 1px; }
+  .g-aviso { color: var(--vagalume); font-size: 15px; }
+  .g-aviso:empty { display: none; }
   .modelos { display: flex; flex-wrap: wrap; gap: 8px; }
-  .modelos button { min-height: 44px; padding: 0 16px; border: 1px solid var(--border); border-radius: var(--r-pilula); background: transparent; color: var(--asa); font: inherit; font-size: 15px; cursor: pointer; }
+  .modelos button { min-height: 44px; padding: 0 16px; border: 1px solid var(--bd); border-radius: var(--r-pilula); background: transparent; color: var(--asa); font: inherit; font-size: 15px; cursor: pointer; }
   .modelos button:hover { border-color: var(--asa); }
-  .saida { display: grid; gap: 12px; min-width: 0; padding-top: 24px; border-top: 1px solid var(--border); }
+  .saida { display: grid; gap: 12px; min-width: 0; padding-top: 24px; border-top: 1px solid var(--bd); }
   .saida output { overflow-wrap: anywhere; color: var(--neblina); font-size: 17px; line-height: 1.5; }
   .saida output.pronto { color: var(--lua); }
   .acoes { display: flex; flex-wrap: wrap; gap: 10px; }
   .acoes .btn-principal { min-width: 170px; }
   .acoes .btn:disabled, .acoes .btn[aria-disabled] { opacity: .45; cursor: not-allowed; }
-
-  .texto h2 { font-size: clamp(26px, 3.6vw, 34px); margin: 48px 0 14px; }
-  .texto p, .texto li { color: var(--asa); font-size: 18px; line-height: 1.7; }
-  .texto p + ul, .texto ul + p { margin-top: 14px; }
-  .texto ul { padding-left: 1.3em; display: grid; gap: 8px; margin-bottom: 0; }
-  .texto li::marker { color: var(--vagalume); }
-  .texto strong { color: var(--lua); }
-  .texto a { color: var(--vagalume); text-underline-offset: 3px; }
-  .texto code { font-family: var(--mono); font-size: .88em; background: var(--raised); padding: 2px 6px; border-radius: 6px; overflow-wrap: anywhere; }
-
-  .perguntas { margin-top: 48px; padding: 0; display: grid; gap: 10px; }
-  .perguntas h2 { font-size: clamp(26px, 3.6vw, 34px); margin-bottom: 6px; }
-  .perguntas details { border: 1px solid var(--border); border-radius: var(--r-m); background: var(--raised); padding: 0 20px; }
-  .perguntas summary { cursor: pointer; padding: 16px 0; font-weight: 600; color: var(--lua); }
-  .perguntas details p { color: var(--asa); padding-bottom: 18px; line-height: 1.65; overflow-wrap: anywhere; }
-  .chamada { margin-top: 48px; display: grid; gap: 14px; justify-items: start; padding: clamp(24px, 4vw, 36px); border: 1px solid var(--border); border-radius: var(--r-g); background: var(--noite); }
-  .chamada h2 { font-size: clamp(24px, 3.2vw, 30px); }
-  .chamada p { color: var(--apoio); }
-  /* o vagalume que voa depende do código da home */
-  :global(.voo) { display: none !important; }
 </style>
