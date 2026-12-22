@@ -4,8 +4,9 @@ titulo: "Criar site com IA grátis: o que dá de verdade no Wix, Lovable, Hostin
 tituloGoogle: "Criar site com IA grátis: o que dá de verdade (2026)"
 curto: "Criar site com IA grátis"
 descricao: "Wix, Lovable, Hostinger, ChatGPT e Gemini: o que cada um deixa fazer de graça e onde começa a cobrança para usar o seu endereço .com.br. Conferido em 21/12/2026."
-resposta: "Criar é grátis em quase todos; usar o seu próprio endereço, não. O Wix e a Lovable montam o site de graça, mas o domínio próprio só vem no plano pago. A Hostinger não tem plano grátis. ChatGPT e Gemini fazem o código de graça, e você publica numa hospedagem grátis pagando só o .com.br, R$ 40 por ano. Conferido em 21/12/2026."
+resposta: "Criar é grátis em quase todos; usar o seu próprio endereço, não. O Wix e a Lovable montam o site de graça, mas o domínio próprio só vem no plano pago. A Hostinger tem um plano grátis só por 1 ano, com endereço temporário. ChatGPT e Gemini fazem o código de graça, e você publica numa hospedagem grátis pagando só o .com.br, R$ 40 por ano. Conferido em 21/12/2026."
 publicado: 2026-12-21
+atualizado: 2026-12-22
 coleta: 2026-12-21
 tema: ia
 rascunho: false
@@ -17,7 +18,7 @@ perguntas:
   - pergunta: "A Lovable é grátis?"
     resposta: "Tem plano Free de R$ 0, com 5 créditos por dia (até 30 por mês) e 5 endereços lovable.app. Domínio próprio e tirar o selo da Lovable só no Pro, que a página mostrava a R$ 25 por mês em 21/12/2026."
   - pergunta: "A Hostinger tem criador de site com IA grátis?"
-    resposta: "Não tem plano grátis. A página do criador com IA mostrava planos a partir de R$ 10,99 por mês em 21/12/2026, com 30 dias para pedir reembolso."
+    resposta: "Tem um plano Free, grátis por 1 ano e sem cartão, com 1 site e endereço temporário, na página de hospedagem (22/12/2026). Entre os pagos, o mais barato é o Single: R$ 5,99 por mês, com 48 meses pagos de uma vez."
   - pergunta: "Qual o jeito mais barato de ter site com IA no meu domínio?"
     resposta: "Gerar o site no ChatGPT ou no Gemini, publicar numa hospedagem grátis como a Netlify (que aceita domínio próprio no plano Free) e registrar o .com.br no Registro.br por R$ 40 por ano. O custo é baixo, mas toda a parte técnica fica com você."
 ---
@@ -32,7 +33,7 @@ perguntas:
 |---|---|---|---|
 | Wix | Grátis | Sim, com endereço do Wix e anúncios | Só no plano pago |
 | Lovable | Grátis, 5 créditos por dia | Sim, em endereço lovable.app | Só no Pro, R$ 25 por mês |
-| Hostinger | Sem plano grátis | Não | A partir de R$ 10,99 por mês |
+| Hostinger | Grátis por 1 ano | Sim, com endereço temporário | A partir de R$ 5,99 por mês, 48 meses de uma vez |
 | ChatGPT ou Gemini | Grátis | Não publicam; você usa uma hospedagem | Hospedagem grátis + R$ 40 por ano do .com.br |
 
 ## O Wix com IA é grátis?
@@ -52,9 +53,11 @@ Usar o seu próprio domínio e tirar o selo da Lovable só no **Pro**, que a pá
 
 ## A Hostinger tem criador com IA grátis?
 
-**Não tem plano grátis.** A página do criador de sites com IA mostrava planos a partir de **R$ 10,99 por mês** em 21/12/2026, com hospedagem, domínio e e-mail, e 30 dias para pedir reembolso.
+**Tem, por 1 ano.** A página de hospedagem mostrava em 22/12/2026 um plano Free, sem cartão, com 1 site, criador com IA e endereço temporário. A página do criador com IA não fala dele: ali, os planos começam em R$ 10,99 por mês.
 
-Atenção: o preço de entrada da Hostinger costuma valer só pagando vários meses de uma vez, e a renovação sai mais cara. Fizemos a conta em [quanto custa a Hostinger](/blog/quanto-custa-a-hostinger/).
+Entre os pagos, o mais barato é o Single: **R$ 5,99 por mês**, com 30 dias para pedir reembolso.
+
+Atenção: o preço de entrada da Hostinger vale só pagando 48 meses de uma vez (R$ 287,52 no Single), e a renovação sai mais cara. Fizemos a conta em [quanto custa a Hostinger](/blog/quanto-custa-a-hostinger/).
 
 ## E fazer o site no ChatGPT ou no Gemini?
 

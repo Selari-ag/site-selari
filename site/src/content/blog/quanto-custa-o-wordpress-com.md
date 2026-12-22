@@ -8,6 +8,7 @@ curto: "Quanto custa o WordPress.com em 2026"
 descricao: "Quanto custa o WordPress.com por mês e por ano, se o domínio grátis vale para .com.br e quanto sai em 3 e 5 anos. Valores conferidos no site oficial em 8/12/2026."
 resposta: "O plano mais barato do WordPress.com para usar o seu próprio endereço é o Pessoal: R$ 12 por mês, pago o ano todo de uma vez, R$ 144, e renova pelo mesmo valor. Somando o endereço .com.br (R$ 40 por ano), o 1º ano sai R$ 184 e 3 anos saem R$ 552. Um site pronto da Selari sai R$ 597 pagos uma vez: em 3 anos, R$ 125 a mais, e você não monta nada. Valores de 8/12/2026, sem impostos."
 publicado: 2026-12-08
+atualizado: 2026-12-22
 coleta: 2026-12-08
 tema: preco
 dados: /dados/precos-sites-2026-12.csv
@@ -22,7 +23,7 @@ perguntas:
   - pergunta: "O WordPress.com dá domínio .com.br grátis?"
     resposta: "A página não diz. Os planos anuais e de vários anos dão um domínio grátis no 1º ano e citam .com, .net e .org \"entre muitas outras\". O .com.br não aparece. O plano mensal não dá domínio grátis."
   - pergunta: "Vale mais a pena o WordPress.com ou pagar alguém para fazer o site?"
-    resposta: "O WordPress.com é a plataforma paga mais barata: R$ 552 em 3 anos, contra R$ 677 do site pronto da Selari. São R$ 125 de diferença, cerca de R$ 3,50 por mês, para alguém fazer tudo por você. Em 5 anos, no plano anual, a Selari já sai R$ 163 mais barata."
+    resposta: "Das plataformas pagas que cobram um ano por vez, o WordPress.com é a mais barata: R$ 552 em 3 anos, contra R$ 677 do site pronto da Selari. São R$ 125 de diferença, cerca de R$ 3,50 por mês, para alguém fazer tudo por você. Em 5 anos, no plano anual, a Selari já sai R$ 163 mais barata."
 ---
 
 *Pesquisa feita pela Selari, que também vende sites. Quer ver o WordPress.com lado a lado com um site pronto? Vá direto para [WordPress.com ou site pronto](#wordpresscom-ou-site-pronto-o-que-compensa).*
@@ -137,7 +138,7 @@ Se você gosta de mexer nisso e tem tempo, o WordPress.com dá conta. Se não te
 | Pronto para o Google | Você configura | A Selari configura |
 | Mudar algo depois | Você mesmo, sem pagar | 1ª mudança grátis; depois, R$ 80 cada |
 
-O WordPress.com ganha em três coisas: é a plataforma paga mais barata, o preço não sobe na renovação e você muda o site quando quiser, sem pagar. Pagando 3 anos de uma vez, ele fica ainda mais barato: R$ 426 em 3 anos. A Selari ganha no resto: alguém faz por você, o site fica pronto em dias, e do 2º ano em diante você paga só o endereço.
+O WordPress.com ganha em três coisas: é a mais barata das pagas que cobram um ano por vez, o preço não sobe na renovação e você muda o site quando quiser, sem pagar. Pagando 3 anos de uma vez, ele fica ainda mais barato: R$ 426 em 3 anos. A Selari ganha no resto: alguém faz por você, o site fica pronto em dias, e do 2º ano em diante você paga só o endereço.
 
 Quer ver o WordPress.com do lado das outras opções? Veja a comparação completa: [Quanto custa fazer um site em 2026](/blog/quanto-custa-um-site/).
 

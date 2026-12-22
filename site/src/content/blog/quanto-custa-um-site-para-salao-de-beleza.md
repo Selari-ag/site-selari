@@ -1,17 +1,18 @@
 ---
-# Preços publicados nas páginas "site para salão de beleza" de cada empresa, lidos em 21/12/2026 (arasites.com.br, ariaserv.com, vaidesite.com, focoagenciadigital.com.br, mastersites.com.br) e preços do Wix (7/12/2026) e da Hostinger (21/12/2026). São as páginas que o ChatGPT leu ao responder "quem faz site barato para salão" no teste de 21/12 (conteudo-selari/10-buscas-chatgpt.md). Padrão: conteudo-selari/08-padrao-estudos.md. Revisar a cada 3 meses.
+# Preços publicados nas páginas "site para salão de beleza" de cada empresa, lidos em 21/12/2026 (arasites.com.br, ariaserv.com, vaidesite.com, focoagenciadigital.com.br, mastersites.com.br) e preços do Wix (7/12/2026) e da Hostinger (22/12/2026, plano Single). São as páginas que o ChatGPT leu ao responder "quem faz site barato para salão" no teste de 21/12 (conteudo-selari/10-buscas-chatgpt.md). Padrão: conteudo-selari/08-padrao-estudos.md. Revisar a cada 3 meses.
 titulo: "Quanto custa um site para salão de beleza em 2026: de R$ 77 por mês a R$ 2.997, pelo que cada empresa publica"
 tituloGoogle: "Quanto custa um site para salão de beleza em 2026"
 curto: "Quanto custa um site para salão de beleza"
 descricao: "Comparamos o preço que 5 empresas publicam para site de salão de beleza, mais Wix e Hostinger: quanto custa para começar e quanto sai em 3 anos. Conferido em 21/12/2026."
-resposta: "Um site pronto para salão de beleza custa de R$ 77 por mês (assinatura) a R$ 497 a R$ 2.997 pagos uma vez, pelo que as empresas publicam em 21/12/2026. Feito por você no Wix ou na Hostinger, sai de R$ 220 a R$ 568 no 1º ano, com o .com.br. A diferença aparece em 3 anos: assinatura de R$ 77 a R$ 89 por mês soma R$ 2.772 a R$ 3.204."
+resposta: "Um site pronto para salão de beleza custa de R$ 77 por mês (assinatura) a R$ 497 a R$ 2.997 pagos uma vez, pelo que as empresas publicam em 21/12/2026. Feito por você no Wix ou na Hostinger, sai de R$ 220 a R$ 328 no 1º ano, com o .com.br. A diferença aparece em 3 anos: assinatura de R$ 77 a R$ 89 por mês soma R$ 2.772 a R$ 3.204."
 publicado: 2026-12-21
+atualizado: 2026-12-22
 coleta: 2026-12-21
 tema: salao
 rascunho: false
 perguntas:
   - pergunta: "Quanto custa um site para salão de beleza?"
-    resposta: "Pelo que as empresas publicavam em 21/12/2026: de R$ 77 a R$ 89 por mês nas assinaturas, ou de R$ 497 a R$ 2.997 pagos uma vez. Feito por você no Wix ou na Hostinger, de R$ 220 a R$ 568 no 1º ano, contando o endereço .com.br."
+    resposta: "Pelo que as empresas publicavam em 21/12/2026: de R$ 77 a R$ 89 por mês nas assinaturas, ou de R$ 497 a R$ 2.997 pagos uma vez. Feito por você no Wix ou na Hostinger, de R$ 220 a R$ 328 no 1º ano, contando o endereço .com.br."
   - pergunta: "É melhor pagar o site do salão uma vez ou por mês?"
     resposta: "Por mês pesa menos no começo, mas soma mais com o tempo: R$ 77 por mês dá R$ 2.772 em 3 anos. Pago uma vez, o site de uma página sai de R$ 497 a R$ 597, mais o endereço .com.br (R$ 40 por ano). Veja o que a mensalidade inclui: alterações, perfil no Google e suporte."
   - pergunta: "Quanto custa por mês manter o site de um salão?"
@@ -46,14 +47,14 @@ O que cada um inclui, segundo a própria página:
 
 ## Quanto custa fazer o site do salão sozinho?
 
-**De R$ 220 a R$ 568 no 1º ano, contando o endereço .com.br.** Nos criadores de site, você monta tudo: textos, fotos, WhatsApp, mapa e o perfil no Google.
+**De R$ 220 a R$ 328 no 1º ano, contando o endereço .com.br.** Nos criadores de site, você monta tudo: textos, fotos, WhatsApp, mapa e o perfil no Google.
 
 | Ferramenta | Plano | 1º ano | 3 anos |
 |---|---|---|---|
 | Wix | Inicial, R$ 15 por mês pago no ano | R$ 220 | R$ 660 |
-| Hostinger | Premium, 48 meses pagos de uma vez | R$ 567,52 | R$ 647,52 |
+| Hostinger | Single, 48 meses pagos de uma vez | R$ 327,52 | R$ 407,52 |
 
-As duas contas somam R$ 40 por ano do .com.br no Registro.br. Wix conferido em 7/12/2026 e Hostinger em 21/12/2026. Veja [Wix ou Hostinger](/blog/wix-ou-hostinger/) e [quanto custa fazer um site](/blog/quanto-custa-um-site/).
+As duas contas somam R$ 40 por ano do .com.br no Registro.br. Wix conferido em 7/12/2026 e Hostinger em 22/12/2026. Veja [Wix ou Hostinger](/blog/wix-ou-hostinger/) e [quanto custa fazer um site](/blog/quanto-custa-um-site/).
 
 ## Quanto custa o site do salão em 3 anos?
 
@@ -61,8 +62,8 @@ As duas contas somam R$ 40 por ano do .com.br no Registro.br. Wix conferido em 7
 
 | Opção | Em 3 anos |
 |---|---|
+| Hostinger, você monta | R$ 407,52 |
 | Wix, você monta | R$ 660 |
-| Hostinger, você monta | R$ 647,52 |
 | Selari, uma vez | R$ 677 |
 | Ara Sites, plano de R$ 497 com o Ara Cuida | R$ 2.293,40 |
 | VaiDeSite | R$ 2.772 |
@@ -90,7 +91,7 @@ O mesmo vale para o salão: no nosso [estudo com 82 sites de beleza](/blog/estud
 - **Quando:** 21/12/2026.
 - **Quais empresas:** as que o ChatGPT leu ao responder "quem faz site barato e rápido para salão de beleza?", no nosso teste do mesmo dia, mais a Selari.
 - **De onde vêm os preços:** da página "site para salão de beleza" de cada empresa. Não pedimos orçamento a ninguém.
-- **Wix e Hostinger:** preços das páginas oficiais (Wix em 7/12/2026, Hostinger em 21/12/2026), mais R$ 40 por ano do .com.br.
+- **Wix e Hostinger:** preços das páginas oficiais (Wix em 7/12/2026, Hostinger em 22/12/2026), mais R$ 40 por ano do .com.br.
 
 ## O que este levantamento não diz?
 
