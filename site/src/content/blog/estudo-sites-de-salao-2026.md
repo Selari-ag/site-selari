@@ -4,7 +4,7 @@
 titulo: "Olhamos 194 sites de salões, barbearias e estéticas: 1 em 4 não existe mais e só 11% mostram preço"
 tituloGoogle: "Sites de salão: 1 em 4 fora do ar e só 11% mostram preço"
 curto: "Estudo: como estão os sites de salão em 2026"
-descricao: "Abrimos no celular os 194 sites de negócios de beleza do Brasil cadastrados no OpenStreetMap. 1 em cada 4 endereços não existe mais, e só 9 de 82 sites mostram preço de serviço."
+descricao: "Abrimos no celular 194 sites de salões, barbearias e estéticas do Brasil: 1 em cada 4 endereços não existe mais, e só 9 de 82 sites mostram preço."
 resposta: "De 194 sites de salões, barbearias e estéticas cadastrados no OpenStreetMap, 50 (26%) têm um endereço que não existe mais. Dos 82 que abrem e são mesmo de um negócio de beleza, 82% têm botão de WhatsApp, mas só 9 (11%) mostram o preço de algum serviço. Coleta feita pela Selari em 20/12/2026, com o site aberto em tela de celular."
 publicado: 2026-12-20
 coleta: 2026-12-20

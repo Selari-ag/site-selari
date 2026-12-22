@@ -3,7 +3,7 @@
 titulo: "Wix ou Hostinger: qual sai mais barato para o site de um pequeno negócio?"
 tituloGoogle: "Wix ou Hostinger: qual é melhor e mais barato em 2026?"
 curto: "Wix ou Hostinger?"
-descricao: "Wix ou Hostinger para o site do seu negócio: quanto custa cada um em 1, 3 e 5 anos, como cobram, reembolso e o que vem no plano mais barato. Preços conferidos em dezembro de 2026."
+descricao: "Wix ou Hostinger para o site do seu negócio: quanto custa cada um em 1, 3 e 5 anos, como cobram e o que vem no plano mais barato. Dezembro de 2026."
 resposta: "Em 3 anos, a Hostinger sai mais barata: R$ 407,52 contra R$ 660 do Wix, com o .com.br. Mas ela cobra 48 meses de uma vez (R$ 287,52), e o Wix cobra 1 ano por vez (R$ 180). No 5º ano, a renovação da Hostinger vem de uma vez, R$ 1.151,52, e o total vira: R$ 1.639,04 contra R$ 1.100 do Wix. Wix conferido em 7/12/2026 e Hostinger em 22/12/2026."
 publicado: 2026-12-21
 atualizado: 2026-12-22

@@ -3,7 +3,7 @@
 titulo: "Por que o site do salão sai do ar? 1 em cada 4 endereços de beleza não existe mais"
 tituloGoogle: "Por que o site do salão sai do ar? 1 em 4 já sumiu"
 curto: "Por que o site do salão sai do ar?"
-descricao: "Num estudo com 194 sites de salões, barbearias e estéticas, 50 tinham um endereço que não existe mais. O motivo mais comum: o .com.br não foi renovado. Veja como evitar."
+descricao: "De 194 sites de salões, barbearias e estéticas, 50 tinham um endereço que não existe mais. O motivo mais comum é o .com.br vencido. Veja como evitar."
 resposta: "Na maioria das vezes, porque o endereço (.com.br) não foi renovado. Num estudo da Selari de 20/12/2026 com 194 sites de salões, barbearias e estéticas, 50 (26%) tinham um endereço que não existe mais. Dos 23 .com.br de salões de cabelo fora do ar que conferimos no Registro.br, 19 nem estavam mais registrados."
 publicado: 2026-12-20
 coleta: 2026-12-20

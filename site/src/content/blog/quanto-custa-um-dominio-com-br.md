@@ -6,7 +6,7 @@
 titulo: "Quanto custa um domínio .com.br em 2026: R$ 40 por ano no Registro.br"
 tituloGoogle: "Quanto custa um domínio .com.br em 2026: R$ 40 por ano"
 curto: "Quanto custa um domínio .com.br em 2026"
-descricao: "Quanto custa registrar um .com.br no Registro.br, quanto sai pagando vários anos de uma vez, quem pode registrar, como pagar e o que acontece se não renovar. Valores conferidos em 8/12/2026."
+descricao: "Quanto custa registrar um .com.br no Registro.br, o desconto por vários anos, quem pode registrar e o que acontece se não renovar. Valores de 8/12/2026."
 resposta: "Um domínio .com.br custa R$ 40 por ano no Registro.br, que registra todos os endereços .br. Pagando vários anos de uma vez sai mais barato: R$ 112 por 3 anos e R$ 364 por 10 anos. Pode registrar quem tem CPF ou CNPJ no Brasil. No site pronto da Selari (R$ 597, pago uma vez), o 1º ano do .com.br já está incluso, no seu nome e ligado ao site. Valores de 8/12/2026."
 publicado: 2026-12-08
 atualizado: 2026-12-22

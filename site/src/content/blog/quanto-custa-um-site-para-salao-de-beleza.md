@@ -3,7 +3,7 @@
 titulo: "Quanto custa um site para salão de beleza em 2026: de R$ 77 por mês a R$ 2.997, pelo que cada empresa publica"
 tituloGoogle: "Quanto custa um site para salão de beleza em 2026"
 curto: "Quanto custa um site para salão de beleza"
-descricao: "Comparamos o preço que 5 empresas publicam para site de salão de beleza, mais Wix e Hostinger: quanto custa para começar e quanto sai em 3 anos. Conferido em 21/12/2026."
+descricao: "O preço que 5 empresas publicam para site de salão de beleza, mais Wix e Hostinger: quanto custa para começar e em 3 anos. Conferido em 21/12/2026."
 resposta: "Um site pronto para salão de beleza custa de R$ 77 por mês (assinatura) a R$ 497 a R$ 2.997 pagos uma vez, pelo que as empresas publicam em 21/12/2026. Feito por você no Wix ou na Hostinger, sai de R$ 220 a R$ 328 no 1º ano, com o .com.br. A diferença aparece em 3 anos: assinatura de R$ 77 a R$ 89 por mês soma R$ 2.772 a R$ 3.204."
 publicado: 2026-12-21
 atualizado: 2026-12-22

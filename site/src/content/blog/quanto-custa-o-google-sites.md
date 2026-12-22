@@ -60,7 +60,7 @@ Duas regras da Ajuda do Google que pegam muita gente:
 
 **Quando você precisa do Google Workspace: aí são R$ 32,72 por mês no 1º ano e R$ 40,90 depois, no plano Starter.** O Workspace é o pacote pago do Google para empresas. A Ajuda do Google diz que só quem tem um plano do Workspace pode **comprar** um domínio pelo próprio Google para usar no Google Sites.
 
-Na prática, você só precisa dele se quiser comprar o endereço pelo Google ou ter e-mail com o nome da empresa, como `contato@seunegocio.com.br`. Para o site sozinho, a conta pessoal basta.
+Na prática, você só precisa dele se quiser comprar o endereço pelo Google ou ter e-mail com o nome da empresa, como <!--email_off-->`contato@seunegocio.com.br`<!--/email_off-->. Para o site sozinho, a conta pessoal basta.
 
 O que a página de preços do Workspace diz:
 
