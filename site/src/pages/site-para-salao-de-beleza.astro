@@ -41,10 +41,20 @@ const combinados = [
 ];
 const estrelas = [[4,6],[97,41],[2,38],[96,58],[3,61],[19,4],[55,5],[71,3]];
 const luzinhas = [[7,27],[92,47],[5,52],[95,66]];
+// As 2 dúvidas de "quem faz" usam as palavras que o ChatGPT pesquisou no teste de 23/12/2026 (conteudo-selari/10-buscas-chatgpt.md).
+// Faixas de freelancer e agência: hostgator.com.br/blog/quanto-custa-um-site, lidas em 23/12/2026. Revisar a cada 3 meses.
 const duvidas = [
   {
     pergunta: 'Tem um exemplo de site para salão de beleza?',
     resposta: 'Tem, nesta página. No exemplo dá para trocar a cor do cabelo, ver os serviços com preço e montar um pedido de horário. O seu site sai com as suas fotos, as suas cores e os seus preços.',
+  },
+  {
+    pergunta: 'Quem faz site para salão de beleza barato e rápido?',
+    resposta: 'A Selari faz. Somos uma agência de criação de sites para pequenos negócios, salões incluídos. O atendimento é todo pelo WhatsApp, para qualquer cidade do Brasil. O site custa R$\u00a0597, pagos uma vez, e fica pronto em até 3 dias úteis depois que você manda as fotos e as informações.',
+  },
+  {
+    pergunta: 'Agência, freelancer ou fazer sozinha: o que compensa?',
+    resposta: 'Fazer sozinha custa menos, mas você monta tudo. Para um site simples feito por alguém, a HostGator estima de R$\u00a01.000 a R$\u00a02.500 com freelancer e de R$\u00a02.500 a R$\u00a05.000 com agência (dezembro de 2026). Na Selari, o site do salão sai por R$\u00a0597. Com qualquer um, peça que o endereço do site fique no seu nome.',
   },
   {
     pergunta: 'Preciso colocar os preços no site?',
@@ -72,7 +82,7 @@ const duvidas = [
   },
   {
     pergunta: 'Quanto custa um site para salão de beleza?',
-    resposta: 'Na Selari, R$ 597 pagos uma vez: R$ 297 no Pix para começar e R$ 300 com o site no ar. Sem mensalidade.',
+    resposta: 'Na Selari, a criação do site custa R$\u00a0597 pagos uma vez: R$\u00a0297 no Pix para começar e R$\u00a0300 com o site no ar. Hospedagem e o 1º ano do endereço .com.br inclusos, sem mensalidade.',
   },
 ];
 const dadosGoogle = {
@@ -94,7 +104,7 @@ const dadosGoogle = {
 ---
 <Base
   titulo="Site para salão de beleza: exemplo e preços | Selari"
-  descricao="Veja um exemplo de site para salão de beleza, com serviços, preços e horário pelo WhatsApp. R$ 597 pagos uma vez, sem mensalidade. Pronto em até 3 dias úteis."
+  descricao="Criação de site para salão de beleza: veja um exemplo com serviços, preços e WhatsApp. R$ 597 uma vez, sem mensalidade. Pronto em até 3 dias úteis."
   imagem="/og-site-salao.jpg" imagemAlt="Ela pesquisou “mechas perto de mim”. Achou outro salão. Selari, sites para salões de beleza."
   topo={false} fontesLeves
 >
@@ -106,7 +116,7 @@ const dadosGoogle = {
       <div class="topo-texto">
         <a class="aviso" href="#exemplo"><span class="aviso-luz"></span>Veja um exemplo de salão <b>›</b></a>
         <h1 id="pv-h1"><span class="tema">Sites para <b class="ramo">salões de beleza</b></span> Ela pesquisou “mechas perto de&nbsp;mim”. Achou <em>outro salão.</em></h1>
-        <p class="topo-sub">Seus serviços, preços e fotos em um site com a cara do seu Instagram. A cliente escolhe e chama no WhatsApp. Pronto em&nbsp;até 3&nbsp;dias úteis.</p>
+        <p class="topo-sub">Seus serviços, preços e fotos em um site profissional, com a cara do seu Instagram. A cliente escolhe e chama no WhatsApp. Pronto em&nbsp;até 3&nbsp;dias úteis.</p>
         <Campo msg={msg} origem="salao-hero" />
         <p class="miudo miudo-topo"><span>Abre o WhatsApp com o seu @</span> <i>·</i> <span>R$ {unico.preco} uma vez, sem mensalidade</span></p>
       </div>
@@ -233,7 +243,7 @@ const dadosGoogle = {
     />
     <Passos msg={msg} origem="salao-como" recado="Oi, quero o site do meu salão!" endereco="seusalao.com.br" />
     <Duvidas lista={duvidas.map((d) => [d.pergunta, d.resposta])} titulo="Dúvidas de quem tem salão" msg="Oi, tenho um salão e uma dúvida sobre o site: ">
-      <p class="apoio">Fidelidade, domínio e alterações: veja as <a class="link-cor" href="/#duvidas">dúvidas gerais</a>. Comparando preços? Veja <a class="link-cor" href="/blog/quanto-custa-um-site/">quanto custa fazer um site</a>.</p>
+      <p class="apoio">Fidelidade, domínio e alterações: veja as <a class="link-cor" href="/#duvidas">dúvidas gerais</a>. Comparando preços? Veja <a class="link-cor" href="/blog/quanto-custa-um-site-para-salao-de-beleza/">quanto cada empresa cobra pelo site de um salão</a>.</p>
     </Duvidas>
     <Fim msg={msg} origem="salao-final" quem="cliente" seu="sua" />
   </div>
