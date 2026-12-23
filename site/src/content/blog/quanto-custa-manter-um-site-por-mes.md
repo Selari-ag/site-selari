@@ -1,22 +1,25 @@
 ---
-# Pauta 3 de conteudo-selari/10-buscas-chatgpt.md. Lidos em 22/12/2026: hostinger.com/br/hospedagem-de-sites (Single R$ 287,52 por 48 meses, renova a R$ 23,99/mês; Premium R$ 527,52, renova a R$ 38,99/mês), locaweb.com.br hospedagem (Go R$ 5,90/mês, R$ 283,20) e pt.squarespace.com/precos (Básico R$ 39). Wix e Workspace: 7/12/2026. WordPress.com e Registro.br: 8/12/2026. Assinaturas: 21/12/2026 (ver quanto-custa-um-site-para-salao-de-beleza.md). Revisar a cada 3 meses.
-titulo: "Quanto custa manter um site por mês em 2026: de R$ 3,33 a R$ 129,90"
+# Pauta 3 de conteudo-selari/10-buscas-chatgpt.md. Lidos em 22/12/2026: hostinger.com/br/hospedagem-de-sites (Single R$ 287,52 por 48 meses, renova a R$ 23,99/mês; Premium R$ 527,52, renova a R$ 38,99/mês), locaweb.com.br hospedagem (Go R$ 5,90/mês, R$ 283,20) e pt.squarespace.com/precos (Básico R$ 39). Wix e Workspace: 7/12/2026. WordPress.com e Registro.br: 8/12/2026. Assinaturas: 21/12/2026 (ver quanto-custa-um-site-para-salao-de-beleza.md). Master Sites, Criosites e estimativas de manutenção (HostGator, Hostinger): 23/12/2026. Revisar a cada 3 meses.
+titulo: "Quanto custa manter um site por mês em 2026: de R$ 3,33 a R$ 150"
 tituloGoogle: "Quanto custa manter um site por mês em 2026"
 curto: "Quanto custa manter um site por mês"
-descricao: "Domínio, hospedagem, e-mail e alterações: quanto custa manter um site no ar por mês, com o preço de hoje e o da renovação. Conferido em dezembro de 2026."
-resposta: "Manter um site simples no ar custa de R$ 3,33 a R$ 42,33 por mês se você mesmo cuida dele, já com o endereço .com.br (R$ 40 por ano). Com uma empresa cuidando, vimos preços de R$ 49,90 a R$ 129,90 por mês. O que mais muda a conta é a renovação: na Hostinger, a hospedagem de R$ 5,99 passa para R$ 23,99 por mês. Valores de dezembro de 2026."
+descricao: "Hospedagem, domínio e manutenção de site: quanto custa por mês manter um site no ar, com o preço de hoje e o da renovação. Conferido em dezembro de 2026."
+resposta: "Manter um site simples no ar custa de R$ 3,33 a R$ 42,33 por mês se você mesmo cuida dele, já com o endereço .com.br (R$ 40 por ano). Com uma empresa fazendo a manutenção, vimos preços de R$ 49,90 a R$ 150 por mês. O que mais muda a conta é a renovação: na Hostinger, a hospedagem de R$ 5,99 passa para R$ 23,99 por mês. Valores de dezembro de 2026."
 publicado: 2026-12-22
+atualizado: 2026-12-23
 coleta: 2026-12-22
 tema: preco
 palavra: Custo mensal
 rascunho: false
 perguntas:
   - pergunta: "Quanto custa manter um site no ar por mês?"
-    resposta: "De R$ 3,33 a R$ 42,33 por mês para um site simples que você mesmo cuida, contando o endereço .com.br. Com uma empresa cuidando do site, de R$ 49,90 a R$ 129,90 por mês nas que conferimos. Valores de dezembro de 2026."
+    resposta: "De R$ 3,33 a R$ 42,33 por mês para um site simples que você mesmo cuida, contando o endereço .com.br. Com uma empresa cuidando do site, de R$ 49,90 a R$ 150 por mês nas que conferimos. Valores de dezembro de 2026."
   - pergunta: "Site tem que pagar todo mês?"
     resposta: "Não necessariamente. O endereço .com.br é pago por ano: R$ 40 no Registro.br. A maioria das plataformas cobra o ano todo, ou vários anos, de uma vez. O valor por mês do anúncio costuma ser o total dividido pelos meses."
   - pergunta: "Quanto custa a hospedagem de um site?"
     resposta: "Em 22/12/2026, a mais barata da Locaweb custava R$ 5,90 por mês (R$ 283,20 pagos de uma vez) e a da Hostinger, R$ 5,99 por mês (R$ 287,52 por 48 meses de uma vez). Os dois são preços do primeiro contrato. A Hostinger renova a R$ 23,99 por mês."
+  - pergunta: "Quanto custa a manutenção de um site por mês?"
+    resposta: "Nas empresas que publicam o próprio preço, de R$ 49,90 a R$ 150 por mês (dezembro de 2026). Algumas incluem o site, a hospedagem e o domínio; outras, só o cuidado. Se você muda pouco o site, pagar por alteração costuma sair mais barato."
   - pergunta: "O que acontece se eu parar de pagar o site?"
     resposta: "Depende do que deixou de ser pago. Sem o domínio, o endereço para de funcionar e, depois de um prazo, outra pessoa pode registrar. Sem a hospedagem ou a plataforma, o endereço continua seu, mas o site sai do ar."
   - pergunta: "Dá para ter site sem mensalidade?"
@@ -43,17 +46,17 @@ perguntas:
 
 Essa conta é só para **manter**. Fazer o site é outra: no Google Sites, no Wix e nas outras, quem monta é você. Na Selari, o site custa R$ 597, pagos uma vez. Veja [quanto custa fazer um site](/blog/quanto-custa-um-site/).
 
-## O que você paga para um site ficar no ar?
+## Hospedagem, domínio e manutenção: o que você paga?
 
-**Duas coisas são obrigatórias: o endereço e um lugar para o site ficar.** O resto depende do seu negócio.
+**Dois são obrigatórios: o domínio, que é o endereço, e a hospedagem, que é o lugar onde o site fica.** A manutenção depende do seu negócio.
 
 | Item | Precisa? | Quanto custa |
 |---|---|---|
-| Endereço .com.br | Sim | R$ 40 por ano no [Registro.br](/blog/quanto-custa-um-dominio-com-br/) |
+| Domínio (endereço .com.br) | Sim | R$ 40 por ano no [Registro.br](/blog/quanto-custa-um-dominio-com-br/) |
 | Hospedagem ou plataforma | Sim | De R$ 0 (Google Sites) a R$ 39 por mês (Squarespace) |
 | Cadeado de segurança (SSL) | Sim | Vem incluso na Hostinger e na Locaweb |
 | E-mail com o nome da empresa | Só se você quiser | Google Workspace: R$ 32,72 por pessoa por mês no 1º ano, depois R$ 40,90 |
-| Alguém para mudar o site | Só se você não mexe | Por pedido ou por mês: veja abaixo |
+| Manutenção: alguém para cuidar e mudar o site | Só se você não mexe | Por pedido ou por mês: veja abaixo |
 
 Para um negócio que atende pelo WhatsApp, o e-mail com o nome da empresa costuma poder esperar. Ele sozinho custa mais que quase todas as linhas da primeira tabela.
 
@@ -72,15 +75,19 @@ A Locaweb avisa que os R$ 5,90 são o "valor mensal no primeiro ciclo de contrat
 
 O WordPress.com é a exceção: a página diz que o plano Pessoal renova pelo mesmo preço.
 
-## Quanto custa ter alguém cuidando do site?
+## Quanto custa a manutenção de site por mês?
 
-**De R$ 49,90 a R$ 129,90 por mês, nas empresas que publicam o preço.** Conferimos em 21/12/2026, em páginas de site para salão de beleza:
+**De R$ 49,90 a R$ 150 por mês, nas empresas que publicam o próprio preço.** Conferimos em 21 e 23/12/2026:
 
 | Empresa | Por mês | O que é |
 |---|---|---|
 | Ara Sites, plano "Ara Cuida" | R$ 49,90 a R$ 129,90 | Cuidado do site, além do preço para criar |
+| [Master Sites](https://mastersites.com.br/blog/quanto-custa-manutencao-de-site/) | R$ 69,90 | Hospedagem, cópias de segurança e pequenas alterações, além dos R$ 980 para criar |
 | VaiDeSite | R$ 77 | Site, endereço, hospedagem, manutenção e e-mail |
 | Aria | R$ 89 | Site, endereço e e-mail próprios |
+| [Criosites](https://criosites24hs.vercel.app/criacao-de-sites-em-aracaju) | R$ 150 | Site alugado, com hospedagem e até 3 ajustes por mês |
+
+Quem só estima fala em valores maiores: a [HostGator](https://www.hostgator.com.br/blog/quanto-custa-um-site/) cita de R$ 50 a R$ 300 por mês para cópias de segurança e atualizações, e a [Hostinger](https://www.hostinger.com/br/tutoriais/quanto-custa-fazer-um-site), de R$ 250 a mais de R$ 1.500. Um site de uma página, sem loja nem sistema, tem pouco para manter.
 
 A pergunta que decide é: **quantas vezes por ano você muda o site?** Quem troca promoção toda semana aproveita uma mensalidade. Quem muda preço ou horário duas vezes por ano paga bem menos por pedido.
 
@@ -105,7 +112,7 @@ Não é raro. No nosso [estudo com sites de beleza](/blog/estudo-sites-de-salao-
 
 ## Como fizemos a conta?
 
-- **Quando:** Hostinger, Locaweb e Squarespace em 22/12/2026; Wix e Google Workspace em 7/12/2026; WordPress.com e Registro.br em 8/12/2026; VaiDeSite, Aria e Ara Sites em 21/12/2026.
+- **Quando:** Hostinger, Locaweb e Squarespace em 22/12/2026; Wix e Google Workspace em 7/12/2026; WordPress.com e Registro.br em 8/12/2026; VaiDeSite, Aria e Ara Sites em 21/12/2026; Master Sites, Criosites e as estimativas de manutenção em 23/12/2026.
 - **Por mês:** somamos o plano e R$ 40 por ano do .com.br e dividimos pelos meses. Na Hostinger e na Locaweb, por 48. O número de meses da Locaweb é conta nossa: R$ 283,20 divididos por R$ 5,90.
 - **Domínio grátis:** vários planos dão um no 1º ano, mas quase nenhuma página diz se vale para .com.br. Por isso somamos os R$ 40 em todos.
 - **Impostos:** não somamos. Wix, WordPress.com e Google Workspace mostram preço sem imposto.

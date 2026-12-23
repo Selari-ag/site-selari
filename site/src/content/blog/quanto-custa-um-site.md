@@ -1,14 +1,15 @@
 ---
 # Artigo principal do tema "preço". Dados: conteudo-selari/01-coleta-e-calculo.md (coleta de 07/12/2026).
 # Hostinger atualizada em 21/12/2026 (R$ 10,99) e em 22/12/2026 (plano Single, R$ 5,99, mais barato que o Premium). Próxima revisão: 07/03/2027, depois a cada 3 meses.
+# Agência e freelancer lidos em 23/12/2026: hostgator.com.br/blog/quanto-custa-um-site, infinitepay.io/blog/quanto-custa-criar-um-site, agenciamacan.com.br/blog/quanto-custa-um-site, mastersites.com.br/blog/quanto-custa-um-site-profissional, divulgapluxwebsites.com.br, criosites24hs.vercel.app. Palavras escolhidas pelas buscas do ChatGPT (conteudo-selari/10-buscas-chatgpt.md).
 # Jeito de escrever (igual AbacatePay): cada subtítulo é a pergunta que a pessoa digita no Google; a 1ª frase já responde, com o número.
 titulo: "Quanto custa fazer um site em 2026: de R$ 40 a R$ 508 no 1º ano"
 tituloGoogle: "Quanto custa fazer um site em 2026: de R$ 40 a R$ 508"
 curto: "Quanto custa fazer um site em 2026"
-descricao: "Quanto custa fazer um site simples com endereço .com.br no Wix, Hostinger, WordPress.com, Squarespace e Google Sites. Valores conferidos em dezembro de 2026."
+descricao: "Quanto custa criar um site para pequena empresa: sozinho no Wix, Hostinger ou Google Sites, com freelancer ou com agência. Conferido em dezembro de 2026."
 resposta: "Fazer um site simples com endereço .com.br custa de R$ 40 a R$ 508 no primeiro ano, se você mesmo montar no Wix, Hostinger, WordPress.com, Squarespace ou Google Sites. Em 3 anos, fica entre R$ 120 e R$ 1.524. Os valores foram conferidos nos sites oficiais em dezembro de 2026. Um site pronto da Selari sai R$ 597 pagos uma vez: R$ 677 em 3 anos, e você não monta nada."
 publicado: 2026-12-07
-atualizado: 2026-12-22
+atualizado: 2026-12-23
 coleta: 2026-12-07
 tema: preco
 palavra: Preço
@@ -24,7 +25,9 @@ perguntas:
   - pergunta: "O domínio grátis das plataformas vale para .com.br?"
     resposta: "Nenhuma página de preço que lemos em 7/12/2026 confirma isso. Wix, Hostinger, WordPress.com e Squarespace dão domínio grátis no 1º ano, mas citam .com, .net e .org, ou não dizem quais. Por isso a nossa conta soma o .com.br do Registro.br, R$ 40 por ano, em todas."
   - pergunta: "Quanto custa um site para pequena empresa?"
-    resposta: "Se você mesmo montar, de R$ 40 a R$ 508 no 1º ano. Se quiser o site pronto, feito por alguém, a Selari cobra R$ 597 uma vez pelo site de uma página, com o endereço .com.br do 1º ano e a hospedagem inclusos."
+    resposta: "Se você mesmo montar, de R$ 40 a R$ 508 no 1º ano. Com freelancer, a HostGator estima de R$ 1.000 a R$ 2.500 e, com agência, de R$ 2.500 a R$ 5.000 por um site institucional. Há empresas que publicam menos: a Selari cobra R$ 597, uma vez, pelo site de uma página. Lido em 23/12/2026."
+  - pergunta: "É melhor contratar agência ou freelancer para criar o site?"
+    resposta: "Freelancer costuma custar menos, e você depende de uma pessoa só. Agência costuma custar mais e ter equipe. Nos dois casos, peça por escrito o prazo, o que está incluso, quanto custa mudar algo depois e o domínio no seu nome."
 ---
 
 *Pesquisa feita pela Selari, que também vende sites. Nosso preço aparece na última linha da tabela e não entra na faixa do título. Quer o site pronto? Veja [quanto custa um site feito por alguém](#quanto-custa-um-site-pronto-feito-por-alguém).*
@@ -89,6 +92,40 @@ Wix e Squarespace não mostram na página quanto custa renovar. Na Hostinger, a 
 ## Qual é o jeito mais barato de ter um site?
 
 **O Google Sites, com R$ 40 por ano do endereço.** Entre as pagas, depende do prazo. Para começar, é o WordPress.com: R$ 184 no 1º ano ([veja a conta completa](/blog/quanto-custa-o-wordpress-com/)). Em 3 anos, é a Hostinger, R$ 407,52, pagando 4 anos de uma vez.
+
+## Quanto custa a criação de site para pequenas empresas?
+
+**Com freelancer, de R$ 500 a R$ 3.000. Com agência, de R$ 2.500 a R$ 5.000.** São estimativas publicadas para um site simples, lidas em 23/12/2026:
+
+| Quem estima | Freelancer | Agência |
+|---|---|---|
+| [HostGator](https://www.hostgator.com.br/blog/quanto-custa-um-site/), site institucional | R$ 1.000 a R$ 2.500 | R$ 2.500 a R$ 5.000 |
+| [InfinitePay](https://www.infinitepay.io/blog/quanto-custa-criar-um-site), site simples | R$ 500 a R$ 3.000 | A partir de R$ 2.500 |
+
+A HostGator fala em "orçamentos médios praticados no mercado", mas não diz quantos. A InfinitePay dá os valores como referência de maio de 2026. Use como ideia, não como tabela.
+
+### E quanto cobram as agências que mostram o preço?
+
+**Para criar, menos que a estimativa.** Estes são os preços que cada agência publica para o próprio serviço:
+
+| Agência | Criação do site | Depois |
+|---|---|---|
+| [DivulgaPlux](https://www.divulgapluxwebsites.com.br/criacao-de-site-profissional-em-aracaju-se/) | R$ 449 (profissional) ou R$ 549 (institucional) | Não diz |
+| [Master Sites](https://mastersites.com.br/blog/quanto-custa-um-site-profissional/) | R$ 980, até 5 páginas | R$ 69,90 por mês, com fidelidade de 12 meses |
+| [MACAN](https://www.agenciamacan.com.br/blog/quanto-custa-um-site) | A partir de R$ 1.500 (institucional) ou R$ 750 (landing page) | Não diz o valor |
+| [Criosites](https://criosites24hs.vercel.app/criacao-de-sites-em-aracaju) | Site alugado | R$ 150 por mês |
+
+Não é a mesma coisa em todas: muda o número de páginas, o que vem incluso e o que você paga depois. No site **alugado**, pergunte o que acontece com ele se você parar de pagar.
+
+### Agência, freelancer ou fazer sozinho?
+
+| | Sozinho | Freelancer | Agência |
+|---|---|---|---|
+| Custa | Menos | No meio | Mais, em geral |
+| Quem trabalha | Você | Uma pessoa | Uma equipe |
+| Combina com | Quem tem tempo e gosta de mexer | Projeto simples, com indicação | Site maior, com várias páginas |
+
+Antes de fechar com qualquer um, peça por escrito: **prazo, o que está incluso, quanto custa mudar algo depois e o domínio no seu CPF ou CNPJ**.
 
 ## Quanto custa um site pronto, feito por alguém?
 
@@ -172,6 +209,7 @@ Na Selari, as 9 tarefas já estão no preço de R$ 597.
 - **Onde:** só nas páginas oficiais de preço de cada empresa, em reais. Os links estão na primeira tabela.
 - **Qual plano:** o mais barato de cada uma que deixa usar o seu próprio endereço.
 - **Como fizemos a conta:** 1º ano é o que sai do bolso nos primeiros 12 meses, plano mais endereço. 3 anos é o plano dos 3 anos mais 3 anos de endereço. Quando a página não mostra a renovação, repetimos o preço de hoje.
+- **Agência e freelancer:** lidos em 23/12/2026, na página de cada empresa. Partimos das páginas que o ChatGPT leu quando perguntamos o preço de um site e quem faz, e somamos HostGator e InfinitePay. Não pedimos orçamento a ninguém, e esses valores não entram na faixa do título.
 - **Impostos:** não somamos. Wix, WordPress.com e Google Workspace mostram preço sem imposto; Squarespace e Hostinger não dizem.
 - **O que ficou de fora:** e-mail profissional, loja virtual, aplicativos e temas pagos, cupons que só aparecem no carrinho e outras plataformas, como Shopify, Nuvemshop e Webnode.
 - **Quem fez:** a Selari, que vende sites para pequenos negócios. Por isso o nosso preço aparece separado e não entra na faixa do título.
