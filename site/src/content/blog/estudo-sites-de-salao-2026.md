@@ -95,4 +95,4 @@ Não precisa ser a tabela inteira. Um preço inicial por serviço já basta.
 - **Inclui redes e franquias**, como clínicas de depilação a laser, junto com salões de bairro.
 - **Ramos dos 82 sites:** salão e outros 41, estética 15, barbearia 13, depilação e laser 8, unha e sobrancelha 5.
 
-Quer ver um site de salão com preço, endereço, horário e WhatsApp na mesma página? Abra o [exemplo de site para salão de beleza](/site-para-salao-de-beleza/).
+Quer ver um site de salão com preço, endereço, horário e WhatsApp na mesma página? Abra o [exemplo de site para salão de beleza](/site-para-salao-de-beleza/) ou o [exemplo de site para barbearia](/site-para-barbearia/).

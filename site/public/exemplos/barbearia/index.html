@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Três Cadeiras · Barbearia no Centro</title>
+<meta name="description" content="Corte, barba e plano do mês. Veja os preços, escolha o barbeiro e marque o horário pelo WhatsApp.">
+<!-- Site de exemplo da Selari: fora do Google para não competir com a página de barbearia -->
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Exemplo de site para barbearia">
+<meta property="og:description" content="Veja a máquina passar, escolha o corte e o barbeiro e monte o pedido de horário.">
+<meta property="og:image" content="https://selari.com.br/og-barbearia.jpg">
+<meta name="theme-color" content="#0B0A0A">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Bodoni+Moda:opsz,wght@6..96,500..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/exemplos/barbearia/estilo.css">
+<script>document.documentElement.classList.add('js')</script>
+<noscript><style>canvas,.maquina{display:none!important}</style></noscript>
+</head>
+<body>
+<header class="topo" id="topo">
+  <button class="abre-menu" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir o menu"><i></i><i></i></button>
+  <nav id="menu" aria-label="Principal"><a href="#precos">Preços</a><a href="#cortes">Cortes</a><a href="#barbeiros">Barbeiros</a><a href="#onde">Onde fica</a></nav>
+  <a class="logo" href="#abre">Três Cadeiras</a>
+  <a class="marca" href="#marcar">Marcar horário</a>
+</header>
+
+<main>
+<section class="abre" id="abre">
+  <picture><source media="(max-width: 760px)" srcset="/exemplos/barbearia/fotos/abre-celular.webp"><img class="fundo" src="/exemplos/barbearia/fotos/abre.webp" width="2000" height="1250" fetchpriority="high" alt="Barbeiro acertando a testa do cliente na máquina, com degradê baixo na lateral"></picture>
+  <div class="frase"><h1>Passa a máquina.</h1><a class="botao claro" href="#marcar">Marcar horário</a></div>
+  <canvas aria-hidden="true"></canvas>
+  <img class="maquina" src="/exemplos/barbearia/aparelho.webp" alt="" draggable="false">
+</section>
+
+<section class="casa fios" id="casa">
+  <img class="revela" src="/exemplos/barbearia/fotos/davi.webp" width="760" height="950" alt="Davi, barbeiro da casa, terminando um corte em cabelo cacheado">
+  <div>
+    <p class="serifa"><span id="aberto">Terça a sábado, das 9h às 20h</span><span>Rua das Acácias, 120</span></p>
+    <h2>Três cadeiras. Sem pressa.</h2>
+    <p class="texto">É pouca cadeira de propósito: quem marcou senta na hora. Tem café, ar-condicionado, wi-fi e lugar para o menino esperar o pai.</p>
+  </div>
+</section>
+
+<section class="indice fios" aria-label="Partes do site">
+  <ul id="indice">
+    <li><a href="#precos" data-foto="combo">Preços</a></li><li><a href="#cortes" data-foto="degrade">Cortes</a></li><li><a href="#numero" data-foto="maquina">Número</a></li><li><a href="#barbeiros" data-foto="teo">Barbeiros</a></li><li><a href="#onde" data-foto="loja">Onde fica</a></li>
+  </ul>
+  <div class="pilha" id="pilha" aria-hidden="true"></div>
+</section>
+
+<section class="precos fios claro-fundo" id="precos">
+  <div class="cab"><h2>Quanto custa.</h2><a class="botao" href="#marcar">Marcar horário</a></div>
+  <div class="tabela">
+    <div><h3>Cabelo</h3><p>Toque no corte para marcar.</p>
+      <ul><li><button type="button" data-servico="degrade"><span>Degradê</span><b>R$&nbsp;45</b></button></li><li><button type="button" data-servico="desenho"><span>Degradê com desenho</span><b>R$&nbsp;55</b></button></li><li><button type="button" data-servico="maquina"><span>Na máquina</span><b>R$&nbsp;30</b></button></li><li><button type="button" data-servico="tesoura"><span>Na tesoura</span><b>R$&nbsp;50</b></button></li><li><span>Infantil, até 10 anos</span><b>R$&nbsp;35</b></li></ul></div>
+    <div><h3>Barba</h3><p>Toalha quente, navalha e óleo.</p>
+      <ul><li><button type="button" data-servico="barba"><span>Barba</span><b>R$&nbsp;35</b></button></li><li><button type="button" data-servico="combo"><span>Corte e barba</span><b>R$&nbsp;70</b></button></li><li><span>Pigmentação</span><b>R$&nbsp;40</b></li><li><span>Sobrancelha</span><b>R$&nbsp;15</b></li><li><span>Pezinho</span><b>R$&nbsp;15</b></li></ul></div>
+    <div id="plano"><h3>Plano do mês</h3><p>Sem fidelidade. Para quando quiser.</p>
+      <ul><li><span>2 cortes</span><b>R$&nbsp;80</b></li><li><span>4 cortes</span><b>R$&nbsp;150</b></li><li><span>2 cortes com barba</span><b>R$&nbsp;125</b></li><li><button type="button" id="quero-plano"><span>Perguntar do plano</span><b aria-hidden="true">→</b></button></li></ul></div>
+  </div>
+</section>
+
+<section class="cortes fios claro-fundo" id="cortes">
+  <div class="cab"><h2>O que sai daqui.</h2><p class="setas"><button type="button" aria-label="Fotos anteriores" data-anda="-1">←</button><button type="button" aria-label="Próximas fotos" data-anda="1">→</button></p></div>
+  <ul class="fita" id="servicos" tabindex="0" aria-label="Fotos dos cortes"></ul>
+</section>
+
+<section class="numero fios claro-fundo" id="numero">
+  <div class="cab"><h2>Qual número do lado?</h2><p id="diz" role="status"></p></div>
+  <div class="amostra"><canvas aria-hidden="true"></canvas><img class="maquina" src="/exemplos/barbearia/aparelho.webp" alt="" draggable="false"></div>
+  <div class="pentes" role="group" aria-label="Número da máquina" id="pentes"></div>
+</section>
+
+<section class="barbeiros fios" id="barbeiros">
+  <div class="cab"><h2>Quem corta.</h2></div>
+  <ul id="equipe"></ul>
+</section>
+
+<section class="faixa">
+  <img src="/exemplos/barbearia/fotos/loja.webp" width="1800" height="1140" loading="lazy" alt="Salão com parede de tijolo, três cadeiras de couro e três espelhos">
+  <div><h2>Sua cadeira está&nbsp;livre.</h2><a class="botao claro" href="#marcar">Escolher dia e hora</a></div>
+</section>
+
+<section class="marcar fios" id="marcar">
+  <form id="ficha" novalidate>
+    <h2>Marcar horário.</h2>
+    <fieldset><legend>O que vai fazer</legend><div class="opcoes" id="o-servico"></div></fieldset>
+    <fieldset><legend>Com quem</legend><div class="opcoes" id="o-quem"></div></fieldset>
+    <fieldset id="c-lado"><legend>Número do lado</legend><div class="opcoes" id="o-lado"></div></fieldset>
+    <fieldset><legend>Dia</legend><div class="opcoes" id="o-dia"></div></fieldset>
+    <fieldset><legend>Hora</legend><div class="opcoes horas" id="o-hora"></div></fieldset>
+    <label class="campo">Seu nome<input id="f-nome" autocomplete="off" maxlength="40"></label>
+  </form>
+  <aside class="conversa" aria-label="Mensagem que vai para o WhatsApp">
+    <div class="zap-topo"><span class="zap-foto" aria-hidden="true">3C</span><p><b>Três Cadeiras</b><span>WhatsApp da barbearia</span></p></div>
+    <div class="zap-corpo"><p class="balao" id="balao"></p><p class="balao deles" id="resposta" hidden></p></div>
+    <div class="zap-pe"><p class="total" id="total"></p><button class="botao verde" type="submit" form="ficha">Enviar no WhatsApp</button><p class="aviso" id="aviso" role="status"></p></div>
+  </aside>
+</section>
+
+<section class="onde fios" id="onde">
+  <div class="mapa">
+    <svg viewBox="0 0 800 560" role="img" aria-label="Mapa: a barbearia fica na Rua das Acácias, em frente à praça e perto do mercado">
+      <rect width="800" height="560" fill="#171615"/>
+      <path d="M-20 180H820M-20 390H820M210-20V580M560-20V580" stroke="#33302D" stroke-width="46"/><path d="M-20 520L330-20M390 580L820 250" stroke="#33302D" stroke-width="22"/>
+      <rect x="252" y="222" width="268" height="126" fill="#24231F"/><circle cx="300" cy="262" r="17" fill="#3A3933"/><circle cx="352" cy="318" r="19" fill="#3A3933"/><circle cx="480" cy="262" r="19" fill="#3A3933"/>
+      <g font-family="Archivo, sans-serif" font-weight="600" font-size="19" fill="#D6D1CA"><text x="386" y="294" text-anchor="middle">Praça Central</text><text x="256" y="187">Rua das Acácias</text><text x="30" y="397">Av. do Comércio</text><text x="622" y="478">Mercado</text></g>
+      <g transform="translate(640 152)"><path d="M-46-92H46V0H12L0 16-12 0H-46Z" fill="#F4F1EC"/><text y="-30" text-anchor="middle" font-family="Archivo, sans-serif" font-weight="800" font-size="42" fill="#0B0A0A">3C</text></g>
+    </svg>
+  </div>
+  <div class="onde-texto">
+    <h2>Onde fica.</h2>
+    <p>Rua das Acácias, 120, Centro<br>Em frente à praça. Dá para parar na rua.</p>
+    <table><caption class="so-leitor">Horário de funcionamento</caption><tbody id="horario"></tbody></table>
+    <button type="button" class="botao claro" id="rota">Traçar rota</button><p class="aviso" id="aviso-rota" role="status"></p>
+  </div>
+</section>
+
+<section class="duvidas fios">
+  <h2>Antes de vir.</h2>
+  <div>
+    <details open><summary>Atende sem hora marcada?</summary><p>Atende, se tiver cadeira livre. Para não esperar, mande mensagem antes.</p></details>
+    <details><summary>E se eu atrasar?</summary><p>A gente segura a cadeira por 10 minutos. Passou disso, tentamos encaixar você no mesmo dia.</p></details>
+    <details><summary>Como paga?</summary><p>Dinheiro, Pix, débito ou crédito. Paga depois do corte.</p></details>
+    <details><summary>Corta cabelo de criança?</summary><p>Corta, a partir de 3 anos. De terça a quinta de manhã é mais tranquilo.</p></details>
+    <details><summary>Dá para levar foto do corte?</summary><p>Dá, e ajuda. Mande a foto na conversa do WhatsApp que o barbeiro já olha antes.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="rodape fios">
+    <h2>Senta aí.</h2>
+    <div class="caras" id="caras" aria-hidden="true"></div>
+    <a class="botao claro" href="#marcar">Marcar horário</a>
+    <p>Rua das Acácias, 120, Centro. Terça a sexta, 9h às 20h. Sábado, 9h às 18h.</p>
+  </div>
+  <div class="oferta claro-fundo">
+    <div><h2>Quer um site assim para a sua barbearia?</h2><p>A Selari faz com as suas fotos, os seus preços e o seu WhatsApp.</p></div>
+    <a class="botao" href="https://wa.me/557999239401?text=Oi%2C%20vi%20o%20exemplo%20de%20site%20para%20barbearia%20e%20quero%20um%20assim." target="_blank" rel="noopener">Quero um assim</a>
+    <p class="creditos">Site de exemplo feito pela <a href="/site-para-barbearia/">Selari</a>. Barbearia, nomes, endereço e preços inventados. Fotos: Unsplash.</p>
+  </div>
+</footer>
+<script type="module" src="/exemplos/barbearia/app.js"></script>
+<script src="/exemplos/barbearia/contador.js" defer></script>
+</body>
+</html>

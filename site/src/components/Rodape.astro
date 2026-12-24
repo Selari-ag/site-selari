@@ -4,7 +4,7 @@ import { posts } from '../data/blog';
 // O link do blog só aparece quando houver pelo menos um post publicado
 const temBlog = (await posts()).length > 0;
 // Segmentos que já têm página própria
-const paginas: Record<string, string> = { nutricionistas: '/site-para-nutricionista/', 'salões de beleza': '/site-para-salao-de-beleza/' };
+const paginas: Record<string, string> = { nutricionistas: '/site-para-nutricionista/', 'salões de beleza': '/site-para-salao-de-beleza/', barbearias: '/site-para-barbearia/' };
 ---
 <footer>
   <div class="wrap">
