@@ -8,6 +8,7 @@ const proprias: Record<string, string> = {
   '/site-para-nutricionista/': 'Oi, sou nutricionista, vi a página da Selari e quero o meu site. Meu Instagram é @',
   '/site-para-salao-de-beleza/': 'Oi, tenho um salão, vi a página da Selari e quero o meu site. O Instagram do salão é @',
   '/site-para-barbearia/': 'Oi, tenho uma barbearia, vi a página da Selari e quero o meu site. O Instagram da barbearia é @',
+  '/site-para-esteticista/': 'Oi, trabalho com estética, vi a página da Selari e quero o meu site. Meu Instagram é @',
   '/gerador-de-link-whatsapp/': 'Oi, usei o gerador de link da Selari e quero o meu site. Meu Instagram é @',
   '/blog/': 'Oi, vi o blog da Selari e quero o meu site. Meu Instagram é @',
 };

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Orvalho · Estética facial e corporal</title>
+<meta name="description" content="Limpeza de pele, máscaras, drenagem e massagem. Veja os preços, quem atende e marque o horário pelo WhatsApp.">
+<!-- Site de exemplo da Selari: fora do Google para não competir com a página de esteticista -->
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Exemplo de site para esteticista">
+<meta property="og:description" content="Mexa nas gotas, veja a sessão minuto a minuto e monte o pedido de horário.">
+<meta property="og:image" content="https://selari.com.br/og-esteticista.jpg">
+<meta name="theme-color" content="#CFC6EC">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..700&family=Hedvig+Letters+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/exemplos/estetica/estilo.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<header class="topo" id="topo">
+  <a class="logo" href="#abre">Orvalho</a>
+  <nav id="menu" aria-label="Principal"><a href="#precos">Preços</a><a href="#sessao">Como é a sessão</a><a href="#equipe">Quem atende</a><a href="#onde">Onde fica</a></nav>
+  <a class="botao pequeno" href="#marcar">Marcar horário</a>
+  <button class="abre-menu" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir o menu"><i></i><i></i></button>
+</header>
+
+<main>
+<section class="abre" id="abre">
+  <div class="frase">
+    <h1><span data-lente>Deita</span> <span data-lente>e respira.</span></h1>
+    <p>Limpeza de pele, máscaras, drenagem e massagem. Uma pessoa por vez, com hora marcada.</p>
+    <p class="botoes"><a class="botao" href="#marcar">Marcar horário</a><a class="botao vazado" href="#precos">Ver preços</a></p>
+  </div>
+  <picture><source media="(max-width: 760px)" srcset="/exemplos/estetica/fotos/abre-celular.webp"><img class="fundo" id="fundo" src="/exemplos/estetica/fotos/abre.webp" width="1300" height="1512" fetchpriority="high" alt="Máscara de alginato lilás sendo retirada do rosto de uma cliente deitada"></picture>
+  <canvas id="gotas" aria-hidden="true"></canvas>
+</section>
+
+<section class="casa">
+  <div>
+    <h2>Três salas, nenhuma fila.</h2>
+    <p>A Orvalho atende uma pessoa por vez em cada sala. Você chega, toma uma água, conta como está a sua pele e só depois a gente escolhe o que fazer.</p>
+    <dl>
+      <div><dt>Agora</dt><dd id="aberto">Segunda a sábado</dd></div>
+      <div><dt>Endereço</dt><dd>Rua das Magnólias, 214, térreo</dd></div>
+      <div><dt>Primeira visita</dt><dd>Avaliação de 20 minutos, R$&nbsp;50. O valor desconta da primeira sessão.</dd></div>
+    </dl>
+  </div>
+  <img src="/exemplos/estetica/fotos/casa.webp" width="900" height="1125" loading="lazy" alt="Corredor da clínica com parede clara, arco no fundo e prateleira de produtos">
+</section>
+
+<section class="precos" id="precos">
+  <div class="vitrine" id="vitrine" aria-hidden="true"></div>
+  <div class="lista">
+    <h2>Procedimentos e preços</h2>
+    <p class="dica">Toque em um para marcar.</p>
+    <h3>Rosto</h3><ul id="l-rosto"></ul>
+    <h3>Corpo</h3><ul id="l-corpo"></ul>
+    <p class="pacote"><b>Quatro drenagens: R$&nbsp;500.</b> Avulsas, sairiam R$&nbsp;560. Valem por 60 dias.</p>
+  </div>
+</section>
+
+<section class="sessao" id="sessao">
+  <div class="sessao-cab"><h2>Uma limpeza de pele, minuto a&nbsp;minuto</h2><p>Arraste e veja o que acontece na sala.</p></div>
+  <div class="relogio">
+    <div class="telas" id="telas"></div>
+    <div class="hora">
+      <p class="minuto"><b id="minuto">0</b> min</p>
+      <div class="diz" aria-live="off"><h3 id="p-nome"></h3><p id="p-diz"></p></div>
+      <input type="range" id="tempo" min="0" max="75" step="1" value="0" aria-label="Minuto da sessão">
+      <div class="passos" id="passos"></div>
+    </div>
+  </div>
+</section>
+
+<section class="toque">
+  <h2>O que encosta na sua&nbsp;pele</h2>
+  <ul>
+    <li><img src="/exemplos/estetica/fotos/t-gel.webp" width="640" height="640" loading="lazy" alt="Gel transparente e esfoliante com grãos finos"><h3>Gel e esfoliante</h3><p>Limpam e tiram a pele solta. Grão fino, sem esfregar forte.</p></li>
+    <li><img src="/exemplos/estetica/fotos/t-argila.webp" width="640" height="640" loading="lazy" alt="Pote de argila verde"><h3>Argila verde</h3><p>Fica 15 minutos no rosto e sai com água morna, antes de secar.</p></li>
+    <li><img src="/exemplos/estetica/fotos/t-serum.webp" width="640" height="640" loading="lazy" alt="Frasco âmbar com conta-gotas"><h3>Sérum</h3><p>Poucas gotas, no fim. O nome e a marca vão anotados para você.</p></li>
+    <li><img src="/exemplos/estetica/fotos/t-creme.webp" width="640" height="640" loading="lazy" alt="Creme branco espalhado"><h3>Creme e protetor</h3><p>Ninguém sai sem protetor solar. Tem opção sem perfume.</p></li>
+  </ul>
+  <p class="nota">Usamos cosméticos e equipamentos regularizados na Anvisa. Quer ver o rótulo? É só pedir.</p>
+</section>
+
+<section class="equipe" id="equipe">
+  <h2>Quem atende</h2>
+  <ul id="pessoas"></ul>
+</section>
+
+<section class="franco">
+  <img src="/exemplos/estetica/fotos/rosto.webp" width="1300" height="1040" loading="lazy" alt="Rosto de perfil com a luz batendo na pele">
+  <div><h2>Aqui não tem foto de antes e&nbsp;depois.</h2><p>Cada pele responde de um jeito, e a foto de outra pessoa não diz como vai ser a sua. Na avaliação, a gente olha a sua pele, explica o que dá para fazer, quantas sessões costuma levar e quanto custa. Se não for caso para a gente, dizemos também.</p></div>
+</section>
+
+<section class="marcar" id="marcar">
+  <form id="ficha" novalidate>
+    <h2>Marcar horário</h2>
+    <fieldset><legend>Procedimento</legend><div class="opcoes" id="o-servico"></div></fieldset>
+    <fieldset><legend>Com quem</legend><div class="opcoes" id="o-quem"></div></fieldset>
+    <fieldset><legend>Dia</legend><div class="opcoes" id="o-dia"></div></fieldset>
+    <fieldset><legend>Hora</legend><div class="opcoes horas" id="o-hora"></div></fieldset>
+    <fieldset><legend>É a sua primeira vez aqui?</legend><div class="opcoes" id="o-vez"></div></fieldset>
+    <label class="campo">Seu nome<input id="f-nome" autocomplete="off" maxlength="40"></label>
+    <p class="cuidado">Tem alergia, usa remédio na pele ou está grávida? Conte na conversa antes da sessão.</p>
+  </form>
+  <aside class="conversa" aria-label="Mensagem que vai para o WhatsApp">
+    <div class="zap-topo"><span class="zap-foto" aria-hidden="true">O</span><p><b>Orvalho</b><span>WhatsApp da clínica</span></p></div>
+    <div class="zap-corpo"><p class="balao" id="balao"></p><p class="balao deles" id="resposta" hidden></p></div>
+    <div class="zap-pe"><p class="total" id="total"></p><button class="botao verde" type="submit" form="ficha">Enviar no WhatsApp</button><p class="aviso" id="aviso" role="status"></p></div>
+  </aside>
+</section>
+
+<section class="onde" id="onde">
+  <div class="mapa">
+    <svg viewBox="0 0 800 560" role="img" aria-label="Mapa: a clínica fica na Rua das Magnólias, entre a farmácia e o parque" preserveAspectRatio="xMidYMid slice">
+      <rect width="800" height="560" fill="#E3DFF0"/>
+      <path d="M0 330C120 300 190 360 250 470S330 560 330 560H0Z" fill="#B9C6A2"/>
+      <g fill="none" stroke="#FBFAFD"><path d="M-20 210C180 170 420 260 820 170" stroke-width="44"/><path d="M300-20C330 160 380 330 470 580" stroke-width="40"/><path d="M610-20C600 160 620 360 700 580" stroke-width="28"/><path d="M-20 80C120 90 220 70 310 60M430 440C540 420 640 430 820 380" stroke-width="22"/></g>
+      <g font-family="Figtree, sans-serif" font-weight="600" font-size="19" fill="#4B4263"><text x="62" y="452">Parque</text><text x="62" y="208" transform="rotate(-3 62 208)">Rua das Magnólias</text><text x="640" y="330">Farmácia</text><text transform="translate(396 330) rotate(70)">Av. Central</text></g>
+      <g transform="translate(505 206)"><path d="M0 0C-34-44-50-66-50-92A50 50 0 0 1 50-92C50-66 34-44 0 0Z" fill="#2A2140"/><text y="-78" text-anchor="middle" font-family="Hedvig Letters Serif, serif" font-size="46" fill="#CFC6EC">O</text></g>
+    </svg>
+  </div>
+  <div>
+    <h2>Onde fica</h2>
+    <p>Rua das Magnólias, 214, térreo, Jardim das Flores.<br>Entrada sem degrau. Duas vagas na frente.</p>
+    <table><caption class="so-leitor">Horário de funcionamento</caption><tbody id="horario"></tbody></table>
+    <button type="button" class="botao" id="rota">Traçar rota</button><p class="aviso" id="aviso-rota" role="status"></p>
+  </div>
+</section>
+
+<section class="duvidas">
+  <h2>Antes de vir</h2>
+  <div>
+    <details open><summary>Limpeza de pele dói?</summary><p>A extração incomoda em alguns pontos. Se doer, avise: a gente para, e dá para terminar em outro dia.</p></details>
+    <details><summary>Posso trabalhar depois?</summary><p>A pele pode ficar vermelha por algumas horas. Se tiver festa, foto ou reunião importante, marque com alguns dias de folga.</p></details>
+    <details><summary>Estou grávida. Posso fazer?</summary><p>Conte antes de marcar. Alguns procedimentos ficam para depois, e em outros a gente pede a liberação de quem acompanha a sua gravidez.</p></details>
+    <details><summary>Preciso levar alguma coisa?</summary><p>Venha com roupa confortável e, se puder, sem maquiagem. Traga o nome do que você usa na pele.</p></details>
+    <details><summary>E se eu precisar desmarcar?</summary><p>Avise até o dia anterior e a gente troca o horário sem cobrar.</p></details>
+    <details><summary>Vocês aplicam botox ou preenchimento?</summary><p>Não. Aqui fazemos estética sem agulha. Para injetáveis, procure um profissional de saúde habilitado.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="rodape" id="rodape"><canvas id="gotas-fim" aria-hidden="true"></canvas><p class="grande" aria-hidden="true"><span data-lente>Orvalho</span></p><p>Rua das Magnólias, 214, térreo. Segunda a sexta, 9h às 19h. Sábado, 9h às 14h.<br>Responsável técnica: Lívia Prado, esteticista e cosmetóloga.</p><a class="botao claro" href="#marcar">Marcar horário</a></div>
+  <div class="oferta">
+    <div><h2>Quer um site assim para a sua&nbsp;clínica?</h2><p>A Selari faz com as suas fotos, os seus preços e o seu WhatsApp.</p></div>
+    <a class="botao" href="https://wa.me/557999239401?text=Oi%2C%20vi%20o%20exemplo%20de%20site%20para%20est%C3%A9tica%20e%20quero%20um%20assim." target="_blank" rel="noopener">Quero um assim</a>
+    <p class="creditos">Site de exemplo feito pela <a href="/site-para-esteticista/">Selari</a>. Clínica, nomes, endereço e preços inventados. Fotos: Unsplash.</p>
+  </div>
+</footer>
+<script type="module" src="/exemplos/estetica/app.js"></script>
+<script src="/exemplos/estetica/contador.js" defer></script>
+</body>
+</html>
