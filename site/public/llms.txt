@@ -64,5 +64,6 @@ A Selari é feita para profissionais e pequenos comércios que hoje dependem só
 - [Meu negócio não aparece no Google](https://selari.com.br/blog/meu-negocio-nao-aparece-no-google/): o que conferir quando o perfil ou o site não aparece, na ordem, com as regras do Google e do Registro.br (22/12/2026)
 - [Link sem foto no WhatsApp](https://selari.com.br/blog/link-sem-foto-no-whatsapp/): medição própria com 81 sites de beleza (35 sem foto indicada, 14 fora do pedido, 32 certos), o que o WhatsApp pede e como arrumar (22/12/2026)
 - [Site "Não seguro"](https://selari.com.br/blog/site-nao-seguro/): o que significam os 3 avisos do Chrome e quem resolve (22/12/2026)
+- [Linktree ou site?](https://selari.com.br/blog/linktree-ou-site/): quando o link na bio basta e quando vale ter site. O Linktree não aceita domínio próprio em nenhum plano; os pagos custam R$ 210, R$ 432 ou R$ 1.128 por ano (R$ 630, R$ 1.296 e R$ 3.384 em 3 anos), contra R$ 597 uma vez e R$ 677 em 3 anos no site da Selari; o Instagram aceita até cinco links no perfil (páginas oficiais lidas em 24/12/2026).
 - [Política de privacidade](https://selari.com.br/privacidade/): como a Selari trata dados de visitantes e clientes.
 - [Exemplo de site entregue](https://nutricionistacamilakutzner.com/): Camila Kutzner, nutricionista em Joinville.
