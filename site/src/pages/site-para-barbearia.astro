@@ -2,6 +2,7 @@
 // Página de nicho: site para barbearia.
 // Fala com o dono ou a dona da barbearia (quem compra). Ainda não temos cliente barbearia: o site mostrado é o exemplo Três Cadeiras (public/exemplos/barbearia, com noindex) e está escrito que é exemplo.
 import Base from '../layouts/Base.astro';
+import { mensagemDaPagina } from '../data/mensagem';
 import '../styles/nova.css';
 import Campo from '../components/nova/Campo.astro';
 import Conta from '../components/nova/Conta.astro';
@@ -15,7 +16,7 @@ import Valor from '../components/nova/Valor.astro';
 import { unico } from '../data/oferta';
 import { zap } from '../data/site';
 
-const msg = 'Oi, tenho uma barbearia, vi a página da Selari e quero o meu site. O Instagram da barbearia é @';
+const msg = await mensagemDaPagina(Astro.url.pathname);
 // O cartaz da parede, numerado como os cartazes de corte
 const cartaz = [
   ['Os cortes que você faz', 'Com foto do seu trabalho, do degradê ao social.'],

@@ -1,6 +1,7 @@
 ---
 // Página inicial, no visual do vagalume 3D. Cada seção é uma peça de components/nova; os estilos estão em styles/nova.css.
 import Base from '../layouts/Base.astro';
+import { mensagemDaPagina } from '../data/mensagem';
 import '../styles/nova.css';
 import Campo from '../components/nova/Campo.astro';
 import Conta from '../components/nova/Conta.astro';
@@ -13,7 +14,7 @@ import Pesquisa from '../components/nova/Pesquisa.astro';
 import Valor from '../components/nova/Valor.astro';
 import { unico } from '../data/oferta';
 import { whatsapp } from '../data/site';
-const msg = 'Oi, vi o site da Selari e quero o meu. Meu Instagram é @';
+const msg = await mensagemDaPagina(Astro.url.pathname);
 
 const perfil = [
   { arte: 'placa', l: 230, a: 320, titulo: 'Endereço e mapa', texto: 'A pessoa vê onde você fica e chega pelo mapa.' },

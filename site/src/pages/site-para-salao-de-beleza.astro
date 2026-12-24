@@ -2,6 +2,7 @@
 // Página de nicho: site para salão.
 // Fala com a dona ou o dono do salão (quem compra). Ainda não temos cliente salão: o site mostrado é o exemplo Urucum (public/exemplos/salao, com noindex) e está escrito que é exemplo.
 import Base from '../layouts/Base.astro';
+import { mensagemDaPagina } from '../data/mensagem';
 import '../styles/nova.css';
 import Campo from '../components/nova/Campo.astro';
 import Conta from '../components/nova/Conta.astro';
@@ -15,7 +16,7 @@ import Valor from '../components/nova/Valor.astro';
 import { unico } from '../data/oferta';
 import { zap } from '../data/site';
 
-const msg = 'Oi, tenho um salão, vi a página da Selari e quero o meu site. O Instagram do salão é @';
+const msg = await mensagemDaPagina(Astro.url.pathname);
 // O que a cliente procura antes de marcar: cada bilhete colado no espelho
 const bilhetes = [
   ['O que você mais vende', 'Quem pesquisa “mechas” vê mechas primeiro.'],

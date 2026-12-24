@@ -3,6 +3,7 @@
 // Fala com a nutricionista (quem compra), não com o paciente.
 // Regras do CFN conferidas em 2026-12-05 (Código de Ética e de Conduta do Nutricionista, 2018, art. 58). O CFN discute um código novo: revisar esta página quando sair.
 import Base from '../layouts/Base.astro';
+import { mensagemDaPagina } from '../data/mensagem';
 import '../styles/nova.css';
 import Campo from '../components/nova/Campo.astro';
 import Conta from '../components/nova/Conta.astro';
@@ -14,7 +15,7 @@ import Passos from '../components/nova/Passos.astro';
 import Valor from '../components/nova/Valor.astro';
 import { unico } from '../data/oferta';
 
-const msg = 'Oi, sou nutricionista, vi a página da Selari e quero o meu site. Meu Instagram é @';
+const msg = await mensagemDaPagina(Astro.url.pathname);
 // O que a paciente procura antes de marcar: cada bilhete preso na geladeira
 const bilhetes = [
   ['Sua especialidade', 'Gestantes, esportiva, infantil: quem pesquisa vê que é com você.'],

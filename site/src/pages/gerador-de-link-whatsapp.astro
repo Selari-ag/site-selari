@@ -3,6 +3,7 @@
 // Tudo roda no aparelho de quem usa: o número e a mensagem não são enviados nem guardados.
 // Formato do link conferido em 22/12/2026 na Central de Ajuda do WhatsApp (faq.whatsapp.com/5913398998672934).
 import Base from '../layouts/Base.astro';
+import { mensagemDaPagina } from '../data/mensagem';
 import '../styles/nova.css';
 import '../styles/interna.css';
 import Capa from '../components/nova/Capa.astro';
@@ -110,7 +111,7 @@ const dadosGoogle = [
         {perguntas.map((q) => <details><summary>{q.p}</summary><p>{q.r}</p></details>)}
       </section>
 
-      <Chamada titulo="Quer mais que um link?" msg="Oi, usei o gerador de link da Selari e quero o meu site. Meu Instagram é @" origem="gerador-link" />
+      <Chamada titulo="Quer mais que um link?" msg={await mensagemDaPagina(Astro.url.pathname)} origem="gerador-link" />
     </div>
   </article>
 </Base>

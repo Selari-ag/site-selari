@@ -1,7 +1,8 @@
 ---
 import { zap } from '../data/site';
+import { mensagemDaPagina } from '../data/mensagem';
 ---
-<a class="zap-flutuante" id="zap-flutuante" data-zap="flutuante" href={zap("Oi, vi o site da Selari e quero o meu. Meu Instagram é @")} target="_blank" rel="noopener" aria-label="Quero meu site, falar no WhatsApp">
+<a class="zap-flutuante" id="zap-flutuante" data-zap="flutuante" href={zap(await mensagemDaPagina(Astro.url.pathname))} target="_blank" rel="noopener" aria-label="Quero meu site, falar no WhatsApp">
   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8L4 20z"/><path d="M9 10h6M9 13.5h4"/></svg>
   <span>Quero meu site</span>
 </a>

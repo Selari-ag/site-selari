@@ -1,5 +1,6 @@
 ---
 import { zap } from '../data/site';
+import { mensagemDaPagina } from '../data/mensagem';
 import { posts } from '../data/blog';
 // A aba Blog só aparece quando houver pelo menos um post publicado
 const temBlog = (await posts()).length > 0;
@@ -18,6 +19,6 @@ const noBlog = Astro.url.pathname.startsWith('/blog');
       <a href="/#duvidas">Dúvidas</a>
       {temBlog && <a class="menu-blog" href="/blog/" aria-current={noBlog ? 'page' : undefined}>Blog</a>}
     </nav>
-    <a class="btn btn-principal" data-zap="topo" href={zap("Oi, vi o site da Selari e quero o meu. Meu Instagram é @")} target="_blank" rel="noopener">Quero meu site</a>
+    <a class="btn btn-principal" data-zap="topo" href={zap(await mensagemDaPagina(Astro.url.pathname))} target="_blank" rel="noopener">Quero meu site</a>
   </div>
 </header>

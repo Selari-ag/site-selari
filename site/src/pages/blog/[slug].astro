@@ -2,6 +2,7 @@
 // Página de cada post do blog. O texto vem do arquivo .md em src/content/blog/.
 // No topo: título, data, data da coleta (quando houver) e a resposta curta. No fim: chamada para a Selari e "leia também" do mesmo tema.
 import Base from '../../layouts/Base.astro';
+import { mensagemDaPagina } from '../../data/mensagem';
 import '../../styles/nova.css';
 import '../../styles/interna.css';
 import Capa from '../../components/nova/Capa.astro';
@@ -120,7 +121,7 @@ const dadosGoogle = [
           </p>
         )}
 
-        <Chamada titulo="Quer um site sem dor de cabeça?" msg="Oi, li o blog da Selari e quero o meu site. Meu Instagram é @" origem={`blog-${post.id}`} />
+        <Chamada titulo="Quer um site sem dor de cabeça?" msg={await mensagemDaPagina(Astro.url.pathname)} origem={`blog-${post.id}`} />
 
         {tambem.length > 0 && (
           <nav class="tambem" aria-labelledby="h-tambem">
